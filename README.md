@@ -47,7 +47,7 @@ Trích xuất lại phần PDF cấp tỉnh khi có sổ tay mới: `python3 too
 
 ## Quản trị trên web (cách dễ nhất khi nhân sự thay đổi)
 
-Trang quản trị: https://mattransoag.github.io/danhbaso/admin.html (liên kết “Quản trị” ở chân trang danh bạ). Quản trị viên đăng nhập bằng token GitHub của chính mình, tìm liên hệ, sửa họ tên/chức vụ/Ban-đơn vị/cấp/số điện thoại/email/ghi chú, tải ảnh đại diện (ảnh tự cắt vuông, thu tối đa 512×512, nén WebP/JPEG trên trình duyệt rồi lưu vào `assets/avatars/`), thêm/xóa liên hệ, xem trước thẻ, rồi bấm **Lưu lên GitHub**. Trang tự tải bản mới nhất và gộp thay đổi để tránh ghi đè quản trị viên khác; nếu hai người cùng sửa một liên hệ, trang báo xung đột thay vì ghi đè. Dữ liệu ghi đồng bộ vào `data/contacts.json` và `assets/contacts-data.js`, mỗi lần lưu là commit có lịch sử để khôi phục. GitHub Pages cập nhật sau vài phút.
+Trang quản trị: https://mattransoag.github.io/danhbaso/admin.html (liên kết “Quản trị” ở chân trang danh bạ). Quản trị viên đăng nhập bằng token GitHub của chính mình, tìm liên hệ, sửa họ tên/chức vụ (ô chức vụ có danh sách xổ xuống gợi ý, vẫn tự nhập được)/Ban-đơn vị/cấp/số điện thoại/email/ghi chú, tải ảnh đại diện (ảnh tự cắt vuông, thu tối đa 512×512, nén WebP/JPEG trên trình duyệt rồi lưu vào `assets/avatars/`), thêm/xóa liên hệ, xem trước thẻ, rồi bấm **Lưu lên GitHub**. Trang tự tải bản mới nhất và gộp thay đổi để tránh ghi đè quản trị viên khác; nếu hai người cùng sửa một liên hệ, trang báo xung đột thay vì ghi đè. Dữ liệu ghi đồng bộ vào `data/contacts.json` và `assets/contacts-data.js`, mỗi lần lưu là commit có lịch sử để khôi phục. GitHub Pages cập nhật sau vài phút.
 
 ### Tạo token quản trị (mỗi quản trị viên tự tạo token của mình)
 
@@ -86,7 +86,7 @@ Trang là web tĩnh công khai: mọi số điện thoại trong `data/contacts.
 
 ## Form cấp xã gửi đề xuất, quản trị duyệt
 
-Trang form: `cap-nhat.html` (nút **Cập nhật nhân sự cấp xã** ở đầu trang danh bạ). Xã chọn đơn vị trong 102 xã, phường, đặc khu, xem danh sách MTTQ hiện tại của đơn vị mình, sửa họ tên/chức vụ/số điện thoại/email/ghi chú, thêm/xóa người, nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm **Gửi đề xuất cập nhật**. Đề xuất **chưa lên danh bạ ngay**: hệ thống lưu vào danh sách chờ duyệt, quản trị MTTQ tỉnh kiểm tra rồi duyệt mới hiển thị.
+Trang form: `cap-nhat.html` (nút **Cập nhật nhân sự cấp xã** ở đầu trang danh bạ). Xã chọn đơn vị trong 102 xã, phường, đặc khu, xem danh sách MTTQ hiện tại của đơn vị mình, sửa họ tên/chức vụ (ô chức vụ có danh sách xổ xuống gợi ý, vẫn tự nhập được)/số điện thoại/email/ghi chú, thêm/xóa người, nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm **Gửi đề xuất cập nhật**. Đề xuất **chưa lên danh bạ ngay**: hệ thống lưu vào danh sách chờ duyệt, quản trị MTTQ tỉnh kiểm tra rồi duyệt mới hiển thị.
 
 Luồng xử lý:
 
