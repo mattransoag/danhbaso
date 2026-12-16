@@ -28,11 +28,16 @@ function doGet() {
 }
 
 function doPost(e) {
-  var lock = LockService.getScriptLock();
+  var lock = null;
   try {
-    lock.waitLock(30000);
     var payload = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     var action = String(payload.action || 'submit');
+    // Chỉ khóa các lượt ghi (gửi/duyệt/từ chối) để chống ghi đồng thời.
+    // Lượt tải danh sách chờ duyệt chỉ đọc nên không phải xếp hàng sau lượt duyệt.
+    if (action === 'submit' || action === 'adminApprove' || action === 'adminReject') {
+      lock = LockService.getScriptLock();
+      lock.waitLock(30000);
+    }
     if (action === 'submit') return jsonOut_(submitProposal_(payload));
     if (action === 'adminList') return jsonOut_(adminList_(payload));
     if (action === 'adminApprove') return jsonOut_(adminApprove_(payload));
@@ -41,7 +46,9 @@ function doPost(e) {
   } catch (err) {
     return jsonOut_({ ok: false, message: String(err && err.message || err) });
   } finally {
-    try { lock.releaseLock(); } catch (ignore) {}
+    if (lock) {
+      try { lock.releaseLock(); } catch (ignore) {}
+    }
   }
 }
 
@@ -82,7 +89,8 @@ function submitProposal_(payload) {
 
 function adminList_(payload) {
   verifyAdmin_(payload.adminToken);
-  var rows = readProposals_();
+  // Chỉ đọc 7 cột hiển thị, không đọc cột JSON đề xuất nặng khi liệt kê.
+  var rows = readProposals_(proposalSheet_(), 7);
   return {
     ok: true,
     proposals: rows.filter(function (r) { return r.status === 'Chờ duyệt'; })
@@ -100,7 +108,9 @@ function adminApprove_(payload) {
   var contacts = validateContacts_(JSON.parse(found.proposal.contactsJson || '[]'));
 
   var token = getToken_();
-  var file = githubGetFile_('data/contacts.json', token);
+  // Đọc song song hai file dữ liệu để lấy nội dung + sha trong một lượt chờ.
+  var files = githubGetFiles_(['data/contacts.json', 'assets/contacts-data.js'], token);
+  var file = files[0], jsFile = files[1];
   var data = JSON.parse(file.text);
   var oldUnit = unitContacts_(data, unit);
   if (!oldUnit) throw new Error('Đơn vị không còn trong danh bạ cấp xã.');
@@ -136,25 +146,33 @@ function adminApprove_(payload) {
   var merged = insertUnitContacts_(others, newUnit, data.units || []);
   data.contacts = merged;
   data.totalContacts = merged.length;
+  // Đếm một lượt cho cả cấp và đơn vị, thay vì lọc lại toàn bộ theo từng đơn vị.
+  var levelCounts = {}, unitCounts = {};
+  merged.forEach(function (c) {
+    levelCounts[c.level] = (levelCounts[c.level] || 0) + 1;
+    var key = c.level + '|' + c.unit;
+    unitCounts[key] = (unitCounts[key] || 0) + 1;
+  });
   data.levels = [LEVEL_TINH, LEVEL_XA].map(function (level) {
-    return { name: level, count: merged.filter(function (c) { return c.level === level; }).length };
+    return { name: level, count: levelCounts[level] || 0 };
   });
   data.units = (data.units || []).map(function (u) {
-    return { name: u.name, level: u.level,
-      count: merged.filter(function (c) { return c.level === u.level && c.unit === u.name; }).length };
+    return { name: u.name, level: u.level, count: unitCounts[u.level + '|' + u.name] || 0 };
   });
   data.updatedAt = now;
 
   var message = 'Duyệt đề xuất cập nhật danh bạ ' + unit +
     ' (người gửi: ' + found.proposal.senderName + ', duyệt: ' + admin.login + ')';
+  // Ghi hai file tuần tự có chủ đích: mỗi lượt ghi tạo một commit trên cùng
+  // nhánh main, ghi song song dễ xung đột tham chiếu nhánh. Phần đọc ở trên
+  // đã song song nên tổng thời gian chờ vẫn giảm.
   githubPutFile_('data/contacts.json', JSON.stringify(data, null, 2) + '\n', file.sha, message, token);
-  var jsFile = githubGetFile_('assets/contacts-data.js', token);
   githubPutFile_('assets/contacts-data.js',
     'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n', jsFile.sha, message, token);
 
-  updateProposalRow_(found.row, 'Đã duyệt', admin.login, cleanText_(payload.note, 500));
+  updateProposalRow_(found.sheet, found.row, 'Đã duyệt', admin.login, cleanText_(payload.note, 500));
   return { ok: true, proposalId: found.proposal.id, status: 'approved', unit: unit,
-    totalContacts: data.totalContacts,
+    totalContacts: data.totalContacts, unitContacts: newUnit,
     message: 'Đã duyệt và đưa đề xuất ' + unit + ' lên danh bạ.' };
 }
 
@@ -164,7 +182,7 @@ function adminReject_(payload) {
   if (found.proposal.status !== 'Chờ duyệt') {
     throw new Error('Đề xuất này đã được xử lý (' + found.proposal.status + ').');
   }
-  updateProposalRow_(found.row, 'Từ chối', admin.login, cleanText_(payload.note, 500));
+  updateProposalRow_(found.sheet, found.row, 'Từ chối', admin.login, cleanText_(payload.note, 500));
   return { ok: true, proposalId: found.proposal.id, status: 'rejected',
     unit: found.proposal.unit, message: 'Đã từ chối đề xuất ' + found.proposal.unit + '.' };
 }
@@ -173,16 +191,18 @@ function adminReject_(payload) {
 function verifyAdmin_(adminToken) {
   var tok = String(adminToken || '').trim();
   if (!tok) throw new Error('Chưa đăng nhập quản trị.');
-  var userRes = UrlFetchApp.fetch('https://api.github.com/user', {
-    headers: githubHeaders_(tok), muteHttpExceptions: true
-  });
+  // Kiểm tra tài khoản và quyền ghi repo song song trong một lượt chờ.
+  var responses = UrlFetchApp.fetchAll([
+    { url: 'https://api.github.com/user',
+      headers: githubHeaders_(tok), muteHttpExceptions: true },
+    { url: 'https://api.github.com/repos/' + REPO,
+      headers: githubHeaders_(tok), muteHttpExceptions: true }
+  ]);
+  var userRes = responses[0], repoRes = responses[1];
   if (userRes.getResponseCode() !== 200) {
     throw new Error('Token quản trị không hợp lệ hoặc đã hết hạn.');
   }
   var user = JSON.parse(userRes.getContentText());
-  var repoRes = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO, {
-    headers: githubHeaders_(tok), muteHttpExceptions: true
-  });
   if (repoRes.getResponseCode() !== 200) throw new Error('Không kiểm tra được quyền repo.');
   var perms = (JSON.parse(repoRes.getContentText()) || {}).permissions || {};
   if (!perms.push && !perms.admin) {
@@ -213,55 +233,68 @@ function appendTextRow_(sheet, values) {
   range.setValues([values]);
 }
 
-function readProposals_() {
-  var sheet = proposalSheet_();
+function proposalFromRow_(v, row) {
+  return {
+    row: row,
+    id: String(v[0] || ''),
+    submittedAt: v[1] instanceof Date ? v[1].toISOString() : String(v[1] || ''),
+    status: String(v[2] || ''),
+    unit: String(v[3] || ''),
+    senderName: String(v[4] || ''),
+    senderPhone: String(v[5] || ''),
+    changes: String(v[6] || ''),
+    contactsJson: String(v[7] || ''),
+    baseHash: String(v[8] || ''),
+    reviewer: String(v[9] || ''),
+    reviewedAt: v[10] instanceof Date ? v[10].toISOString() : String(v[10] || ''),
+    reviewNote: String(v[11] || '')
+  };
+}
+
+function readProposals_(sheet, columns) {
+  sheet = sheet || proposalSheet_();
   var last = sheet.getLastRow();
   if (last < 2) return [];
-  var values = sheet.getRange(2, 1, last - 1, PROPOSAL_HEADERS.length).getValues();
+  var width = Math.min(columns || PROPOSAL_HEADERS.length, PROPOSAL_HEADERS.length);
+  var values = sheet.getRange(2, 1, last - 1, width).getValues();
   return values.map(function (v, i) {
-    return {
-      row: i + 2,
-      id: String(v[0] || ''),
-      submittedAt: v[1] instanceof Date ? v[1].toISOString() : String(v[1] || ''),
-      status: String(v[2] || ''),
-      unit: String(v[3] || ''),
-      senderName: String(v[4] || ''),
-      senderPhone: String(v[5] || ''),
-      changes: String(v[6] || ''),
-      contactsJson: String(v[7] || ''),
-      baseHash: String(v[8] || ''),
-      reviewer: String(v[9] || ''),
-      reviewedAt: v[10] instanceof Date ? v[10].toISOString() : String(v[10] || ''),
-      reviewNote: String(v[11] || '')
-    };
+    return proposalFromRow_(v, i + 2);
   }).filter(function (r) { return r.id; });
 }
 
 function publicProposal_(r) {
-  var contacts = [];
-  try { contacts = JSON.parse(r.contactsJson || '[]'); } catch (e) { contacts = []; }
+  // Trang quản trị chỉ cần thông tin hiển thị; không gửi kèm JSON liên hệ
+  // của đề xuất để danh sách nhẹ và tải nhanh hơn.
   return {
     id: r.id, submittedAt: r.submittedAt, status: r.status, unit: r.unit,
     senderName: r.senderName, senderPhone: r.senderPhone,
-    changes: r.changes, contacts: contacts
+    changes: r.changes
   };
 }
 
 function findProposal_(proposalId) {
   var id = cleanText_(proposalId, 80);
-  var rows = readProposals_();
-  for (var i = 0; i < rows.length; i++) {
-    if (rows[i].id === id) return { proposal: rows[i], row: rows[i].row };
+  var sheet = proposalSheet_();
+  var last = sheet.getLastRow();
+  if (last >= 2) {
+    // Tìm đúng một dòng theo mã đề xuất, không đọc toàn bộ Sheet.
+    var hit = sheet.getRange(2, 1, last - 1, 1)
+      .createTextFinder(id).matchEntireCell(true).findNext();
+    if (hit) {
+      var row = hit.getRow();
+      var values = sheet.getRange(row, 1, 1, PROPOSAL_HEADERS.length).getValues()[0];
+      return { proposal: proposalFromRow_(values, row), row: row, sheet: sheet };
+    }
   }
   throw new Error('Không tìm thấy đề xuất ' + id + '.');
 }
 
-function updateProposalRow_(row, status, reviewer, note) {
-  var sheet = proposalSheet_();
+function updateProposalRow_(sheet, row, status, reviewer, note) {
+  // Ghi theo hai khối ô thay vì bốn lượt ghi riêng lẻ; dùng lại Sheet đã mở.
   sheet.getRange(row, 3).setNumberFormat('@').setValue(status);
-  sheet.getRange(row, 10).setNumberFormat('@').setValue(reviewer);
-  sheet.getRange(row, 11).setValue(new Date());
-  sheet.getRange(row, 12).setNumberFormat('@').setValue(note || '');
+  var reviewRange = sheet.getRange(row, 10, 1, 3);
+  reviewRange.setNumberFormats([['@', 'yyyy-mm-dd hh:mm:ss', '@']]);
+  reviewRange.setValues([[reviewer, new Date(), note || '']]);
 }
 
 /* ---------- Dữ liệu danh bạ ---------- */
@@ -343,17 +376,32 @@ function getToken_() {
   return token;
 }
 
-function githubGetFile_(path, token) {
-  var res = UrlFetchApp.fetch(
-    'https://api.github.com/repos/' + REPO + '/contents/' + path + '?ref=' + BRANCH,
-    { headers: githubHeaders_(token), muteHttpExceptions: true }
-  );
+function githubFileRequest_(path, token) {
+  return {
+    url: 'https://api.github.com/repos/' + REPO + '/contents/' + path + '?ref=' + BRANCH,
+    headers: githubHeaders_(token),
+    muteHttpExceptions: true
+  };
+}
+
+function githubFileFromResponse_(res) {
   if (res.getResponseCode() !== 200) {
     throw new Error('Không đọc được dữ liệu danh bạ từ GitHub (' + res.getResponseCode() + ').');
   }
   var body = JSON.parse(res.getContentText());
   var bytes = Utilities.base64Decode(String(body.content || '').replace(/\s/g, ''));
   return { sha: body.sha, text: Utilities.newBlob(bytes).getDataAsString('UTF-8') };
+}
+
+function githubGetFile_(path, token) {
+  var req = githubFileRequest_(path, token);
+  return githubFileFromResponse_(UrlFetchApp.fetch(req.url, req));
+}
+
+// Đọc nhiều file song song bằng fetchAll; chỉ dùng cho lượt đọc an toàn.
+function githubGetFiles_(paths, token) {
+  var requests = paths.map(function (path) { return githubFileRequest_(path, token); });
+  return UrlFetchApp.fetchAll(requests).map(githubFileFromResponse_);
 }
 
 function githubPutFile_(path, text, sha, message, token) {
