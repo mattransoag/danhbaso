@@ -41,3 +41,33 @@ textarea{resize:vertical;min-height:44px}
   .panel{padding:16px}.panel-head{flex-direction:column}.panel-head .btn{width:100%}
 }
 @media(max-width:560px){.topbar-in{flex-direction:column}.back-btn{width:100%;text-align:center}}
+
+/* Hộp thoại xác nhận trong trang */
+html.dialog-open,body.dialog-open{overflow:hidden}
+.dialog-backdrop{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(36,18,8,.58);backdrop-filter:blur(3px)}
+.dialog-card{width:min(640px,100%);max-height:min(88vh,820px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.32);font-family:"Roboto",system-ui,-apple-system,"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--ink)}
+.dialog-head{background:linear-gradient(160deg,var(--red),var(--red2));color:#fff;border-bottom:5px solid var(--gold);padding:20px 24px 17px;border-radius:20px 20px 0 0}
+.dialog-eyebrow{margin:0 0 5px;color:#ffe9a8;text-transform:uppercase;letter-spacing:.05em;font-size:.78rem;font-weight:900}
+.dialog-head h2{margin:0;font-size:clamp(1.3rem,4vw,1.8rem);line-height:1.25}
+.dialog-body{padding:20px 24px 8px;line-height:1.6}.dialog-body>p{margin:0 0 14px}
+.dialog-details{border:1px solid var(--line);border-radius:14px;background:#fffdf7;padding:14px;margin:14px 0}
+.dialog-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:0}
+.dialog-meta dt{color:var(--muted);font-size:.82rem;font-weight:900;text-transform:uppercase;letter-spacing:.03em}
+.dialog-meta dd{margin:2px 0 0;font-weight:700;overflow-wrap:anywhere}
+.dialog-changes{margin-top:14px}.dialog-changes h3{margin:0 0 7px;color:var(--red);font-size:1rem}
+.dialog-changes pre{white-space:pre-wrap;font-family:inherit;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px;line-height:1.55;margin:0;overflow-wrap:anywhere}
+.dialog-input-label{margin-top:14px}.dialog-input{resize:vertical;min-height:84px;line-height:1.5}
+.dialog-actions{display:flex;justify-content:flex-end;gap:10px;padding:16px 24px 22px}
+.dialog-btn{min-height:48px;border:1px solid var(--line);border-radius:12px;padding:12px 18px;font:inherit;font-weight:900;cursor:pointer}
+.dialog-cancel{background:#fff;color:var(--ink)}
+.dialog-approve{background:var(--green);border-color:var(--green);color:#fff}
+.dialog-primary{background:var(--red);border-color:var(--red);color:#fff}
+.dialog-danger{background:#b3261e;border-color:#b3261e;color:#fff}
+@media(max-width:640px){
+  .dialog-backdrop{align-items:flex-end;padding:10px}
+  .dialog-card{max-height:94vh;border-radius:18px}
+  .dialog-head,.dialog-body,.dialog-actions{padding-left:18px;padding-right:18px}
+  .dialog-meta{grid-template-columns:1fr}
+  .dialog-actions{flex-direction:column-reverse}
+  .dialog-btn{width:100%}
+}

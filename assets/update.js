@@ -24,6 +24,85 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+
+  /* ---------- Hộp thoại trong trang ---------- */
+  var dialogState = null;
+  function closeDialog(result) {
+    if (!dialogState) return;
+    var state = dialogState;
+    dialogState = null;
+    document.removeEventListener("keydown", state.onKey, true);
+    state.backdrop.remove();
+    document.documentElement.classList.remove("dialog-open");
+    document.body.classList.remove("dialog-open");
+    if (state.returnFocus && document.contains(state.returnFocus)) state.returnFocus.focus();
+    state.resolve(result);
+  }
+  function showDialog(options) {
+    options = options || {};
+    if (dialogState) closeDialog(options.input ? null : false);
+    return new Promise(function (resolve) {
+      var returnFocus = document.activeElement;
+      var backdrop = document.createElement("div");
+      backdrop.className = "dialog-backdrop";
+      var tone = options.tone || "primary";
+      var inputHtml = options.input
+        ? '<label class="dialog-input-label" for="dialogInput">' + esc(options.inputLabel || "Nội dung") +
+          '</label><textarea id="dialogInput" class="dialog-input" rows="3" placeholder="' +
+          esc(options.inputPlaceholder || "") + '"></textarea>'
+        : "";
+      var detailsHtml = options.details
+        ? '<div class="dialog-details">' + options.details + "</div>" : "";
+      backdrop.innerHTML =
+        '<section class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" aria-describedby="dialogMessage">' +
+        '<div class="dialog-head"><p class="dialog-eyebrow">' + esc(options.eyebrow || "Ủy ban MTTQ Việt Nam tỉnh An Giang") + "</p>" +
+        '<h2 id="dialogTitle">' + esc(options.title || "Xác nhận") + "</h2></div>" +
+        '<div class="dialog-body"><p id="dialogMessage">' + esc(options.message || "") + "</p>" +
+        detailsHtml + inputHtml + "</div>" +
+        '<div class="dialog-actions">' +
+        (options.notice ? "" : '<button type="button" class="dialog-btn dialog-cancel" data-dialog-cancel>' + esc(options.cancelText || "Hủy") + "</button>") +
+        '<button type="button" class="dialog-btn dialog-confirm dialog-' + esc(tone) + '" data-dialog-confirm>' +
+        esc(options.confirmText || "Đồng ý") + "</button></div></section>";
+      document.body.appendChild(backdrop);
+      document.documentElement.classList.add("dialog-open");
+      document.body.classList.add("dialog-open");
+
+      function cancelValue() { return options.input ? null : false; }
+      function onKey(e) {
+        if (e.key === "Escape") { e.preventDefault(); closeDialog(cancelValue()); return; }
+        if (e.key !== "Tab") return;
+        var focusable = backdrop.querySelectorAll("button, textarea, input, select, a[href]");
+        if (!focusable.length) return;
+        var first = focusable[0], last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+      dialogState = { backdrop: backdrop, resolve: resolve, returnFocus: returnFocus, onKey: onKey };
+      document.addEventListener("keydown", onKey, true);
+      backdrop.addEventListener("mousedown", function (e) {
+        if (e.target === backdrop) closeDialog(cancelValue());
+      });
+      var cancelBtn = backdrop.querySelector("[data-dialog-cancel]");
+      if (cancelBtn) cancelBtn.addEventListener("click", function () { closeDialog(cancelValue()); });
+      backdrop.querySelector("[data-dialog-confirm]").addEventListener("click", function () {
+        if (options.input) {
+          var input = backdrop.querySelector("#dialogInput");
+          closeDialog(input ? input.value.trim() : "");
+        } else closeDialog(true);
+      });
+      var focusTarget = backdrop.querySelector("#dialogInput") ||
+        backdrop.querySelector("[data-dialog-cancel]") ||
+        backdrop.querySelector("[data-dialog-confirm]");
+      if (focusTarget) focusTarget.focus();
+    });
+  }
+  function showNotice(title, message, tone) {
+    return showDialog({
+      title: title, message: message, confirmText: "Đã hiểu",
+      notice: true, tone: tone || "primary"
+    });
+  }
+
   function cleanPhone(p) {
     p = String(p || "").replace(/[^\d+]/g, "");
     if (p.indexOf("+84") === 0) p = "0" + p.slice(3);
@@ -122,10 +201,18 @@
   rowsEl.addEventListener("click", function (e) {
     var btn = e.target.closest("[data-delete]");
     if (!btn) return;
-    var c = rows[Number(btn.dataset.delete)];
-    if (!confirm("Xóa " + (c.name || "người này") + " khỏi danh bạ đơn vị?")) return;
-    rows.splice(Number(btn.dataset.delete), 1);
-    renderRows();
+    var index = Number(btn.dataset.delete);
+    var c = rows[index];
+    showDialog({
+      eyebrow: "Cập nhật danh bạ cấp xã",
+      title: "Xóa người khỏi danh sách",
+      message: "Xóa " + (c.name || "người này") + " khỏi danh bạ đơn vị? Thay đổi chỉ được gửi khi đơn vị bấm Gửi đề xuất cập nhật và chờ tỉnh duyệt.",
+      cancelText: "Hủy", confirmText: "Xóa người này", tone: "danger"
+    }).then(function (ok) {
+      if (!ok) return;
+      rows.splice(index, 1);
+      renderRows();
+    });
   });
   document.getElementById("addBtn").addEventListener("click", function () {
     rows.push({ id: nextTempId--, name: "", title: "", phone: "", email: "", note: "" });

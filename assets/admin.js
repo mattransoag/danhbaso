@@ -108,6 +108,85 @@
     return api(contentsPath(path), { method: "PUT", body: body });
   }
 
+
+  /* ---------- Hộp thoại trong trang ---------- */
+  var dialogState = null;
+  function closeDialog(result) {
+    if (!dialogState) return;
+    var state = dialogState;
+    dialogState = null;
+    document.removeEventListener("keydown", state.onKey, true);
+    state.backdrop.remove();
+    document.documentElement.classList.remove("dialog-open");
+    document.body.classList.remove("dialog-open");
+    if (state.returnFocus && document.contains(state.returnFocus)) state.returnFocus.focus();
+    state.resolve(result);
+  }
+  function showDialog(options) {
+    options = options || {};
+    if (dialogState) closeDialog(options.input ? null : false);
+    return new Promise(function (resolve) {
+      var returnFocus = document.activeElement;
+      var backdrop = document.createElement("div");
+      backdrop.className = "dialog-backdrop";
+      var tone = options.tone || "primary";
+      var inputHtml = options.input
+        ? '<label class="dialog-input-label" for="dialogInput">' + esc(options.inputLabel || "Nội dung") +
+          '</label><textarea id="dialogInput" class="dialog-input" rows="3" placeholder="' +
+          esc(options.inputPlaceholder || "") + '"></textarea>'
+        : "";
+      var detailsHtml = options.details
+        ? '<div class="dialog-details">' + options.details + "</div>" : "";
+      backdrop.innerHTML =
+        '<section class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" aria-describedby="dialogMessage">' +
+        '<div class="dialog-head"><p class="dialog-eyebrow">' + esc(options.eyebrow || "Ủy ban MTTQ Việt Nam tỉnh An Giang") + "</p>" +
+        '<h2 id="dialogTitle">' + esc(options.title || "Xác nhận") + "</h2></div>" +
+        '<div class="dialog-body"><p id="dialogMessage">' + esc(options.message || "") + "</p>" +
+        detailsHtml + inputHtml + "</div>" +
+        '<div class="dialog-actions">' +
+        (options.notice ? "" : '<button type="button" class="dialog-btn dialog-cancel" data-dialog-cancel>' + esc(options.cancelText || "Hủy") + "</button>") +
+        '<button type="button" class="dialog-btn dialog-confirm dialog-' + esc(tone) + '" data-dialog-confirm>' +
+        esc(options.confirmText || "Đồng ý") + "</button></div></section>";
+      document.body.appendChild(backdrop);
+      document.documentElement.classList.add("dialog-open");
+      document.body.classList.add("dialog-open");
+
+      function cancelValue() { return options.input ? null : false; }
+      function onKey(e) {
+        if (e.key === "Escape") { e.preventDefault(); closeDialog(cancelValue()); return; }
+        if (e.key !== "Tab") return;
+        var focusable = backdrop.querySelectorAll("button, textarea, input, select, a[href]");
+        if (!focusable.length) return;
+        var first = focusable[0], last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+      dialogState = { backdrop: backdrop, resolve: resolve, returnFocus: returnFocus, onKey: onKey };
+      document.addEventListener("keydown", onKey, true);
+      backdrop.addEventListener("mousedown", function (e) {
+        if (e.target === backdrop) closeDialog(cancelValue());
+      });
+      var cancelBtn = backdrop.querySelector("[data-dialog-cancel]");
+      if (cancelBtn) cancelBtn.addEventListener("click", function () { closeDialog(cancelValue()); });
+      backdrop.querySelector("[data-dialog-confirm]").addEventListener("click", function () {
+        if (options.input) {
+          var input = backdrop.querySelector("#dialogInput");
+          closeDialog(input ? input.value.trim() : "");
+        } else closeDialog(true);
+      });
+      var focusTarget = backdrop.querySelector("#dialogInput") ||
+        backdrop.querySelector("[data-dialog-cancel]") ||
+        backdrop.querySelector("[data-dialog-confirm]");
+      if (focusTarget) focusTarget.focus();
+    });
+  }
+  function showNotice(title, message, tone) {
+    return showDialog({
+      title: title, message: message, confirmText: "Đã hiểu",
+      notice: true, tone: tone || "primary"
+    });
+  }
+
   function setStatus(id, msg, kind) {
     var el = $(id); if (!el) return;
     el.className = "status" + (kind ? " " + kind : "");
@@ -431,25 +510,53 @@
     var pr = null;
     proposals.forEach(function (x) { if (x.id === id) pr = x; });
     if (!pr) return;
-    var note = "";
-    if (approve) {
-      if (!window.confirm("Duyệt đề xuất của " + pr.unit + " và đưa lên danh bạ chính?")) return;
-    } else {
-      note = window.prompt("Lý do từ chối đề xuất của " + pr.unit + " (có thể để trống):", "");
-      if (note === null) return;
-    }
-    proposalBusy = true;
-    setStatus("proposalStatus", approve ? "Đang duyệt và đưa lên danh bạ…" : "Đang từ chối đề xuất…");
-    proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
-      .then(function (res) {
-        proposals = proposals.filter(function (x) { return x.id !== id; });
-        renderProposals();
-        setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
-          (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : ""), "ok");
-        if (approve && !isDirty()) return loadData();
-      }).catch(function (err) {
-        setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
-      }).then(function () { proposalBusy = false; });
+    var details = '<dl class="dialog-meta">' +
+      "<div><dt>Đơn vị</dt><dd>" + esc(pr.unit) + "</dd></div>" +
+      "<div><dt>Người gửi</dt><dd>" + esc(pr.senderName) + " · " + esc(pr.senderPhone) + "</dd></div>" +
+      "<div><dt>Thời gian gửi</dt><dd>" + esc(fmtTime(pr.submittedAt)) + "</dd></div>" +
+      "<div><dt>Mã đề xuất</dt><dd>" + esc(pr.id) + "</dd></div></dl>" +
+      '<div class="dialog-changes"><h3>Thay đổi đề xuất</h3><pre>' +
+      esc(pr.changes || "(không có mô tả thay đổi)") + "</pre></div>";
+    var ask = approve
+      ? showDialog({
+          eyebrow: "Đề xuất cấp xã chờ duyệt",
+          title: "Duyệt đề xuất của " + pr.unit,
+          message: "Thông tin dưới đây sẽ được đưa lên danh bạ chính. Anh kiểm tra lại trước khi duyệt.",
+          details: details,
+          cancelText: "Hủy",
+          confirmText: "Duyệt và lên danh bạ",
+          tone: "approve"
+        })
+      : showDialog({
+          eyebrow: "Đề xuất cấp xã chờ duyệt",
+          title: "Từ chối đề xuất của " + pr.unit,
+          message: "Đề xuất sẽ không được đưa lên danh bạ. Anh có thể ghi lý do để lưu trong hồ sơ xử lý.",
+          details: details,
+          input: true,
+          inputLabel: "Lý do từ chối (có thể để trống)",
+          inputPlaceholder: "Ví dụ: Số điện thoại chưa đúng, đề nghị đơn vị kiểm tra lại",
+          cancelText: "Hủy",
+          confirmText: "Từ chối đề xuất",
+          tone: "danger"
+        });
+    ask.then(function (answer) {
+      if (approve && answer !== true) return;
+      if (!approve && answer === null) return;
+      var note = approve ? "" : answer;
+      proposalBusy = true;
+      setStatus("proposalStatus", approve ? "Đang duyệt và đưa lên danh bạ…" : "Đang từ chối đề xuất…");
+      return proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
+        .then(function (res) {
+          proposals = proposals.filter(function (x) { return x.id !== id; });
+          renderProposals();
+          setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
+            (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : ""), "ok");
+          if (approve && !isDirty()) return loadData();
+        }).catch(function (err) {
+          setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
+          return showNotice("Chưa xử lý được đề xuất", err.message, "danger");
+        }).then(function () { proposalBusy = false; });
+    });
   }
 
   function init() {
@@ -468,12 +575,23 @@
     });
 
     $("logoutBtn").addEventListener("click", function () {
-      if (isDirty() && !window.confirm("Còn thay đổi chưa lưu lên GitHub. Đăng xuất sẽ mất các thay đổi này. Vẫn đăng xuất?")) return;
-      logout();
+      if (!isDirty()) { logout(); return; }
+      showDialog({
+        title: "Đăng xuất quản trị",
+        message: "Còn thay đổi chưa lưu lên GitHub. Đăng xuất sẽ mất các thay đổi này.",
+        cancelText: "Hủy", confirmText: "Đăng xuất", tone: "danger"
+      }).then(function (ok) { if (ok) logout(); });
     });
     $("reloadBtn").addEventListener("click", function () {
-      if (isDirty() && !window.confirm("Tải bản mới nhất sẽ bỏ các thay đổi chưa lưu trên màn hình. Tiếp tục?")) return;
-      loadData().catch(function (err) { setStatus("saveStatus", "Không tải được: " + esc(err.message), "err"); });
+      function reload() {
+        loadData().catch(function (err) { setStatus("saveStatus", "Không tải được: " + esc(err.message), "err"); });
+      }
+      if (!isDirty()) { reload(); return; }
+      showDialog({
+        title: "Tải bản mới nhất",
+        message: "Thao tác này sẽ bỏ các thay đổi chưa lưu trên màn hình.",
+        cancelText: "Hủy", confirmText: "Tải bản mới nhất", tone: "primary"
+      }).then(function (ok) { if (ok) reload(); });
     });
     $("saveBtn").addEventListener("click", save);
     $("proposalReloadBtn").addEventListener("click", loadProposals);
@@ -512,18 +630,27 @@
       e.preventDefault();
       var c = selected(); if (!c) return;
       var name = $("fName").value.trim(), unit = $("fUnit").value.trim();
-      if (!name || !unit) { window.alert("Cần nhập họ tên và Ban/đơn vị."); return; }
+      if (!name || !unit) { showNotice("Thiếu thông tin liên hệ", "Cần nhập họ tên và Ban/đơn vị."); return; }
       var email = $("fEmail").value.trim();
-      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { window.alert("Email chưa đúng định dạng."); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showNotice("Email chưa đúng", "Email chưa đúng định dạng. Anh kiểm tra lại địa chỉ email."); return; }
       var phone = normalizePhone($("fPhone").value);
-      if (phone && !/^0\d{9}$/.test(phone) &&
-          !window.confirm("Số " + phone + " không phải 10 chữ số bắt đầu bằng 0. Vẫn giữ số này theo nguồn?")) return;
-      c.name = name; c.title = $("fTitle").value.trim();
-      c.level = $("fLevel").value; c.unit = unit;
-      c.phone = phone; c.email = email; c.note = $("fNote").value.trim();
-      if (phone && /^0\d{9}$/.test(phone)) delete c.phoneWarning;
-      fillFilters(); openEditor(c);
-      setStatus("saveStatus", "Đã áp dụng thay đổi trên màn hình. Bấm “Lưu lên GitHub” để xuất bản.");
+      function applyEdit() {
+        c.name = name; c.title = $("fTitle").value.trim();
+        c.level = $("fLevel").value; c.unit = unit;
+        c.phone = phone; c.email = email; c.note = $("fNote").value.trim();
+        if (phone && /^0\d{9}$/.test(phone)) delete c.phoneWarning;
+        fillFilters(); openEditor(c);
+        setStatus("saveStatus", "Đã áp dụng thay đổi trên màn hình. Bấm “Lưu lên GitHub” để xuất bản.");
+      }
+      if (phone && !/^0\d{9}$/.test(phone)) {
+        showDialog({
+          title: "Kiểm tra số điện thoại",
+          message: "Số " + phone + " không phải 10 chữ số bắt đầu bằng 0. Anh vẫn giữ số này theo nguồn?",
+          cancelText: "Quay lại sửa", confirmText: "Giữ số này", tone: "primary"
+        }).then(function (ok) { if (ok) applyEdit(); });
+        return;
+      }
+      applyEdit();
     });
 
     $("cancelEditBtn").addEventListener("click", function () {
@@ -535,16 +662,22 @@
 
     $("deleteBtn").addEventListener("click", function () {
       var c = selected(); if (!c) return;
-      if (!window.confirm("Xóa liên hệ “" + (c.name || "chưa có tên") + "” khỏi danh bạ? Thay đổi chỉ xuất bản khi bấm Lưu lên GitHub, và vẫn khôi phục được từ lịch sử commit.")) return;
-      contacts = contacts.filter(function (x) { return x !== c; });
-      fillFilters(); openEditor(null);
-      setStatus("saveStatus", "Đã xóa trên màn hình. Bấm “Lưu lên GitHub” để xuất bản.");
+      showDialog({
+        title: "Xóa liên hệ",
+        message: "Xóa liên hệ “" + (c.name || "chưa có tên") + "” khỏi danh bạ? Thay đổi chỉ xuất bản khi bấm Lưu lên GitHub, và vẫn khôi phục được từ lịch sử commit.",
+        cancelText: "Hủy", confirmText: "Xóa liên hệ", tone: "danger"
+      }).then(function (ok) {
+        if (!ok) return;
+        contacts = contacts.filter(function (x) { return x !== c; });
+        fillFilters(); openEditor(null);
+        setStatus("saveStatus", "Đã xóa trên màn hình. Bấm “Lưu lên GitHub” để xuất bản.");
+      });
     });
 
     $("avatarFile").addEventListener("change", function () {
       var c = selected(), file = $("avatarFile").files[0];
       if (!c || !file) return;
-      if (!c.name.trim()) { window.alert("Nhập họ tên trước khi tải ảnh."); $("avatarFile").value = ""; return; }
+      if (!c.name.trim()) { showNotice("Chưa có họ tên", "Nhập họ tên trước khi tải ảnh."); $("avatarFile").value = ""; return; }
       setStatus("saveStatus", "Đang cắt và nén ảnh…");
       processImage(file).then(function (img) {
         var path = "assets/avatars/" + slugify(c.name) + "-" + String(c.id).replace(/[^a-zA-Z0-9]/g, "") +
