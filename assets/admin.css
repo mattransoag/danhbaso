@@ -21,7 +21,7 @@ button:hover:not(:disabled){filter:brightness(.97)}button:disabled{opacity:.5;cu
 .status{min-height:1.4em;font-weight:700;line-height:1.5}.status.ok{color:var(--green)}.status.err{color:#b3261e}
 .status a{color:var(--blue)}
 .toolbar{margin-bottom:16px}.who{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:1.02rem}
-.badge{background:#fff3d6;border:1px solid var(--gold);color:#6b4300;border-radius:999px;padding:3px 10px;font-weight:900;font-size:.86rem}
+.badge{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;align-self:center;min-height:28px;background:#fff3d6;border:1px solid var(--gold);color:#6b4300;border-radius:999px;padding:3px 10px;font-weight:900;font-size:.86rem;line-height:1.2;text-align:center;vertical-align:middle;white-space:nowrap;font-variant-numeric:tabular-nums}
 .toolbar-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
 .commit-label{margin-top:14px}
 .layout{display:grid;grid-template-columns:1fr 430px;gap:16px;align-items:start}
@@ -99,3 +99,14 @@ html.dialog-open,body.dialog-open{overflow:hidden}
   .dialog-actions{flex-direction:column-reverse}
   .dialog-btn{width:100%}
 }
+
+/* Tiến trình duyệt/tải đề xuất: phản hồi ngay, khóa bấm lặp */
+.spinner{display:inline-block;width:16px;height:16px;margin-right:8px;vertical-align:-3px;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+#proposalReloadBtn .spinner,.dialog-progress .spinner{border-color:rgba(179,0,27,.25);border-top-color:var(--red)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spinner{animation-duration:1.6s}}
+.dialog-progress{display:flex;align-items:center;gap:2px;margin:14px 0 4px;padding:12px 14px;border:1px solid var(--gold);border-radius:12px;background:#fff8e6;font-weight:800;line-height:1.5}
+.dialog-progress.err{border-color:#e5b4b4;background:#fff1f0;color:#b3261e}
+.dialog-btn:disabled{opacity:.75;cursor:wait}
+.proposal.is-processing{border-color:var(--gold);background:#fff8e6}
+.proposal.is-processing .proposal-actions button{cursor:wait}

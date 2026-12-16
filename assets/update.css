@@ -71,3 +71,9 @@ html.dialog-open,body.dialog-open{overflow:hidden}
   .dialog-actions{flex-direction:column-reverse}
   .dialog-btn{width:100%}
 }
+
+/* Tiến trình gửi đề xuất */
+.spinner{display:inline-block;width:17px;height:17px;margin-right:9px;vertical-align:-3px;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spinner{animation-duration:1.6s}}
+#submitBtn[aria-busy="true"]{opacity:.85;cursor:wait}
