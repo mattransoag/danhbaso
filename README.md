@@ -42,6 +42,30 @@ Cách 2 — cập nhật file Excel nguồn rồi trích xuất lại (khi thay 
 
 Trích xuất lại phần PDF cấp tỉnh khi có sổ tay mới: `python3 tools/extract_contacts.py` (cần `pdftotext`), sau đó chép `data/contacts.json` thành `data/contacts-pdf.json` và chạy lại lệnh gộp Excel ở trên.
 
+## Quản trị trên web (cách dễ nhất khi nhân sự thay đổi)
+
+Trang quản trị: https://mattransoag.github.io/danhbaso/admin.html (liên kết “Quản trị” ở chân trang danh bạ). Quản trị viên đăng nhập bằng token GitHub của chính mình, tìm liên hệ, sửa họ tên/chức vụ/Ban-đơn vị/cấp/số điện thoại/email/ghi chú, tải ảnh đại diện (ảnh tự cắt vuông, thu tối đa 512×512, nén WebP/JPEG trên trình duyệt rồi lưu vào `assets/avatars/`), thêm/xóa liên hệ, xem trước thẻ, rồi bấm **Lưu lên GitHub**. Trang tự tải bản mới nhất và gộp thay đổi để tránh ghi đè quản trị viên khác; nếu hai người cùng sửa một liên hệ, trang báo xung đột thay vì ghi đè. Dữ liệu ghi đồng bộ vào `data/contacts.json` và `assets/contacts-data.js`, mỗi lần lưu là commit có lịch sử để khôi phục. GitHub Pages cập nhật sau vài phút.
+
+### Tạo token quản trị (mỗi quản trị viên tự tạo token của mình)
+
+1. Đăng nhập GitHub bằng tài khoản được cấp quyền ghi repo `mattransoag/danhbaso` (chủ repo hoặc collaborator quyền Write — xem mục thêm quản trị viên dưới đây).
+2. Vào **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+3. Đặt tên dễ nhớ, ví dụ `Quan tri danh ba MTTQ`; chọn thời hạn (nên 90 ngày, hết hạn tạo lại).
+4. **Repository access: Only select repositories** → chọn đúng repo `mattransoag/danhbaso`.
+5. **Permissions → Repository permissions → Contents: Read and write**. Các quyền còn lại để **No access**.
+6. Bấm **Generate token**, chép token (chỉ hiện một lần), dán vào trang quản trị. Token chỉ lưu trong phiên trình duyệt (sessionStorage); đóng thẻ hoặc bấm Đăng xuất là xóa. **Không** gửi token qua chat/Zalo/email, không ghi token vào file hay mã nguồn, không dùng chung token của người khác.
+
+### Thêm quản trị viên
+
+Chủ repo vào repo `mattransoag/danhbaso` → **Settings → Collaborators → Add people**, mời tài khoản GitHub của cán bộ phụ trách với quyền **Write**. Người được mời chấp nhận lời mời, tự tạo token như trên và đăng nhập trang quản trị. Người xem thường không có quyền ghi nên không sửa được, dù mở được trang quản trị.
+
+### Thu hồi quyền
+
+- Thu hồi token: GitHub **Settings → Developer settings → Fine-grained tokens** → chọn token → **Delete/Revoke**. Token bị lộ phải thu hồi ngay và tạo token mới.
+- Gỡ quản trị viên: repo **Settings → Collaborators** → xóa người đó; token của họ lập tức mất quyền ghi repo này.
+- Khôi phục dữ liệu sai: xem lịch sử commit của repo, hoàn nguyên (revert) commit cập nhật sai hoặc lấy lại `data/contacts.json` ở commit trước.
+
+
 ## Chạy thử cục bộ
 
 ```bash
@@ -51,8 +75,8 @@ python3 -m http.server 8000
 
 ## Đưa lên GitHub Pages (tài khoản mattransoag)
 
-1. Đưa toàn bộ thư mục này lên repo `danh-ba-so`, nhánh `main` (giữ nguyên cấu trúc `index.html`, `assets/`, `data/`, `tools/`).
+1. Đưa toàn bộ thư mục này lên repo `danhbaso`, nhánh `main` (giữ nguyên cấu trúc `index.html`, `assets/`, `data/`, `tools/`).
 2. Vào repo → **Settings → Pages** → **Source: Deploy from a branch**, nhánh `main`, thư mục `/ (root)`, bấm **Save**.
-3. Trang có địa chỉ `https://mattransoag.github.io/danh-ba-so/`. Mỗi lần cập nhật dữ liệu, đẩy (push) thay đổi lên nhánh `main`, Pages tự xuất bản lại.
+3. Trang có địa chỉ `https://mattransoag.github.io/danhbaso/`. Mỗi lần cập nhật dữ liệu, đẩy (push) thay đổi lên nhánh `main`, Pages tự xuất bản lại.
 
 Trang là web tĩnh công khai: mọi số điện thoại trong `data/contacts.json` và `assets/contacts-data.js` đều xem/tải được qua link. Chỉ đưa lên khi đã được xác nhận phạm vi công khai.

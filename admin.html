@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quản trị danh bạ MTTQ Việt Nam tỉnh An Giang</title>
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div>
+      <p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
+      <h1>QUẢN TRỊ DANH BẠ</h1>
+      <p class="sub">Cập nhật thông tin và hình ảnh · Repo mattransoag/danhbaso</p>
+    </div>
+    <a class="back" href="index.html">← Xem danh bạ</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="loginPanel" class="panel login">
+    <h2>Đăng nhập quản trị</h2>
+    <p>Dán <b>GitHub fine-grained personal access token</b> chỉ cấp quyền <b>Contents: Read and write</b> cho repo <b>mattransoag/danhbaso</b>. Token chỉ lưu trong phiên trình duyệt này (sessionStorage), không ghi vào mã nguồn hay repo. Đóng thẻ trình duyệt hoặc bấm Đăng xuất là token bị xóa.</p>
+    <form id="loginForm">
+      <label for="token">Token GitHub</label>
+      <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" required>
+      <button type="submit" id="loginBtn" class="primary">Kiểm tra quyền và đăng nhập</button>
+    </form>
+    <p class="hint">Chưa có token? Xem hướng dẫn tạo token trong README của repo. Không gửi token qua chat, Zalo hay email cho người khác.</p>
+    <p id="loginStatus" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="adminPanel" hidden>
+    <div class="panel toolbar">
+      <div class="who">
+        <span>Đang đăng nhập: <b id="accountName"></b></span>
+        <span id="dirtyBadge" class="badge" hidden></span>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" id="reloadBtn">Tải bản mới nhất</button>
+        <button type="button" id="addBtn" class="primary">+ Thêm liên hệ</button>
+        <button type="button" id="saveBtn" class="save" disabled>Lưu lên GitHub</button>
+        <button type="button" id="logoutBtn" class="danger-outline">Đăng xuất</button>
+      </div>
+      <label class="commit-label" for="commitNote">Nội dung cập nhật (ghi vào lịch sử GitHub)</label>
+      <input id="commitNote" type="text" maxlength="120" placeholder="Ví dụ: Cập nhật nhân sự xã Gò Quao tháng 12/2026">
+      <p id="saveStatus" class="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="layout">
+      <section class="panel list-panel" aria-label="Danh sách liên hệ">
+        <div class="filters">
+          <label class="sr" for="q">Tìm liên hệ</label>
+          <input id="q" type="search" placeholder="Tìm họ tên, chức vụ, đơn vị, số điện thoại…" autocomplete="off">
+          <label class="sr" for="levelFilter">Lọc theo cấp</label>
+          <select id="levelFilter"><option value="">Tất cả các cấp</option></select>
+          <label class="sr" for="unitFilter">Lọc theo đơn vị</label>
+          <select id="unitFilter"><option value="">Tất cả đơn vị</option></select>
+          <span id="count" role="status"></span>
+        </div>
+        <div id="list"></div>
+        <button type="button" id="moreBtn" class="more" hidden>Hiện thêm</button>
+      </section>
+
+      <section class="panel editor" aria-label="Chỉnh sửa liên hệ">
+        <h2 id="editorTitle">Chọn một liên hệ để sửa</h2>
+        <form id="editForm" hidden>
+          <div class="avatar-row">
+            <div id="avatarPreview" class="avatar-preview" aria-hidden="true"></div>
+            <div>
+              <label for="avatarFile">Hình ảnh đại diện</label>
+              <input id="avatarFile" type="file" accept="image/*">
+              <p class="hint">Ảnh được cắt vuông, thu tối đa 512×512 và nén ngay trên trình duyệt trước khi tải lên <code>assets/avatars/</code>.</p>
+              <button type="button" id="removeAvatarBtn" class="danger-outline" hidden>Gỡ ảnh khỏi thẻ</button>
+            </div>
+          </div>
+          <label for="fName">Họ và tên *</label>
+          <input id="fName" required maxlength="120">
+          <label for="fTitle">Chức vụ</label>
+          <input id="fTitle" maxlength="300">
+          <label for="fLevel">Cấp *</label>
+          <select id="fLevel" required></select>
+          <label for="fUnit">Ban / đơn vị *</label>
+          <input id="fUnit" required maxlength="160" list="unitList" placeholder="Chọn hoặc gõ tên đơn vị mới">
+          <datalist id="unitList"></datalist>
+          <label for="fPhone">Số điện thoại</label>
+          <input id="fPhone" inputmode="tel" maxlength="20" placeholder="0912345678">
+          <label for="fEmail">Email</label>
+          <input id="fEmail" type="email" maxlength="120" placeholder="ten@donvi.gov.vn">
+          <label for="fNote">Ghi chú</label>
+          <textarea id="fNote" rows="3" maxlength="500"></textarea>
+          <div class="form-actions">
+            <button type="submit" class="primary">Áp dụng thay đổi</button>
+            <button type="button" id="cancelEditBtn">Hủy sửa</button>
+            <button type="button" id="deleteBtn" class="danger">Xóa liên hệ</button>
+          </div>
+          <p class="hint">“Áp dụng thay đổi” mới sửa trên màn hình. Bấm <b>Lưu lên GitHub</b> ở trên để xuất bản; trang danh bạ cập nhật sau khi GitHub Pages dựng lại (thường vài phút).</p>
+        </form>
+        <div id="previewBox" hidden>
+          <h3>Xem trước thẻ</h3>
+          <div id="cardPreview"></div>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p>Trang quản trị chỉ hoạt động với tài khoản GitHub có quyền ghi repo mattransoag/danhbaso. Mọi thay đổi đều có lịch sử commit để khôi phục khi cần.</p>
+</footer>
+<script src="assets/admin.js"></script>
+</body>
+</html>
