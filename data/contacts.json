@@ -4,11 +4,11 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 617,
+  "totalContacts": 616,
   "levels": [
     {
       "name": "Cấp tỉnh",
-      "count": 66
+      "count": 65
     },
     {
       "name": "Cấp xã, phường, đặc khu",
@@ -19,7 +19,7 @@
     {
       "name": "Ban Thường trực",
       "level": "Cấp tỉnh",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Văn phòng",
@@ -646,17 +646,6 @@
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
       "sourceRow": 10
-    },
-    {
-      "id": 10,
-      "name": "Bùi Vũ Tấn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh An Giang",
-      "unit": "Ban Thường trực",
-      "level": "Cấp tỉnh",
-      "phone": "0913993895",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 12
     },
     {
       "id": 12,
@@ -7365,5 +7354,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-16T16:07:45.569Z"
+  "updatedAt": "2026-12-16T16:09:08.832Z"
 }
