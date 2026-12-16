@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cập nhật nhân sự cấp xã — Danh bạ MTTQ An Giang</title>
-<meta name="description" content="Form cho 102 xã, phường, đặc khu tự cập nhật danh bạ MTTQ Việt Nam tỉnh An Giang.">
+<meta name="description" content="Form cho 102 xã, phường, đặc khu gửi đề xuất cập nhật danh bạ MTTQ Việt Nam tỉnh An Giang.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;subset=vietnamese,latin&amp;display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
       <div>
         <p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
         <h1>CẬP NHẬT NHÂN SỰ CẤP XÃ</h1>
-        <p class="sub">102 xã, phường, đặc khu tự cập nhật danh bạ đơn vị mình</p>
+        <p class="sub">102 xã, phường, đặc khu gửi đề xuất cập nhật danh bạ đơn vị mình</p>
       </div>
     </div>
     <a class="back-btn" href="index.html">← Về danh bạ</a>
@@ -33,18 +33,15 @@
     <ol>
       <li>Chọn đúng xã, phường hoặc đặc khu.</li>
       <li>Sửa họ tên, chức vụ, số điện thoại; thêm hoặc xóa người khi nhân sự thay đổi.</li>
-      <li>Nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm <b>Gửi cập nhật</b>. Gửi thành công là danh bạ tự cập nhật, không cần chờ duyệt.</li>
+      <li>Nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm <b>Gửi đề xuất cập nhật</b>.</li>
+      <li>Đề xuất được gửi tới Ủy ban MTTQ Việt Nam tỉnh An Giang kiểm tra. Sau khi được duyệt, thông tin mới hiển thị trên danh bạ.</li>
     </ol>
-    <p class="warn" id="configWarn" hidden>Form chưa được kích hoạt dịch vụ nhận cập nhật. Anh Khánh cần triển khai Google Apps Script và dán địa chỉ dịch vụ vào <code>assets/update-config.js</code> theo hướng dẫn trong README.</p>
   </section>
 
   <section class="panel">
     <div class="grid2">
       <label>Xã, phường, đặc khu *
         <select id="unitSelect" required></select>
-      </label>
-      <label>Mã xác thực đơn vị (nếu được cấp)
-        <input id="unitCode" type="password" autocomplete="off" placeholder="Để trống nếu chưa được cấp mã">
       </label>
       <label>Họ tên người gửi *
         <input id="senderName" autocomplete="name" placeholder="Ví dụ: Nguyễn Văn A" required>
@@ -71,7 +68,7 @@
     <h2>Xem trước thay đổi</h2>
     <div id="preview" class="preview">Chưa có thay đổi.</div>
     <label class="confirm"><input type="checkbox" id="confirmBox"> Tôi xác nhận thông tin trên đúng với nhân sự hiện tại của đơn vị.</label>
-    <button type="button" class="btn primary big" id="submitBtn">Gửi cập nhật</button>
+    <button type="button" class="btn primary big" id="submitBtn">Gửi đề xuất cập nhật</button>
     <p id="status" class="status" role="status" aria-live="polite"></p>
   </section>
 </main>

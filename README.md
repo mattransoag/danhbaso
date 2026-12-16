@@ -7,7 +7,7 @@ Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phư
 - Nguồn 1: `DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf` — Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang 2025–2030 (157 liên hệ cấp tỉnh).
 - Nguồn 2: file Excel danh bạ lãnh đạo MTTQ và các cơ quan trực thuộc. Bộ gộp chỉ nạp 6 sheet: Mặt trận tỉnh - Ban Công tác xã; Chủ tịch Mặt trận xã; UBND xã; Đảng ủy xã - Phường - Đặc khu; Tỉnh ủy (Các ban Đảng); Văn phòng UBND. Một số sheet ghi cập nhật 09/7/2025.
 - Theo yêu cầu anh Khánh ngày 16/12/2026, đã loại toàn bộ các sở, ban, ngành (sheet Sở - Ban - Ngành, 172 liên hệ) khỏi website; công cụ gộp không nạp sheet này khi chạy lại. Văn phòng UBND tỉnh (6 liên hệ) giữ lại từ sheet riêng Văn phòng UBND.
-- Thống kê hiện tại: **709 liên hệ** (MTTQ tỉnh 159; MTTQ 102 xã, phường, đặc khu 550), chỉ gồm hệ thống MTTQ tỉnh và MTTQ cấp xã theo yêu cầu anh Khánh ngày 16/12/2026.
+- Thống kê hiện tại: **618 liên hệ** (MTTQ tỉnh 68 gồm Ban Thường trực, Văn phòng và 4 ban chuyên môn; MTTQ 102 xã, phường, đặc khu 550), chỉ gồm hệ thống MTTQ tỉnh và MTTQ cấp xã theo yêu cầu anh Khánh ngày 16/12/2026.
 - `data/contacts-pdf.json`: dữ liệu gốc trích từ PDF.
 - `data/contacts.json`: dữ liệu đã gộp, khử trùng (họ tên, chức vụ, đơn vị, cấp, số điện thoại, ghi chú, nguồn).
 - `assets/contacts-data.js`: bản dữ liệu nhúng để trang chạy cả khi mở file trực tiếp và trên GitHub Pages.
@@ -83,25 +83,36 @@ python3 -m http.server 8000
 
 Trang là web tĩnh công khai: mọi số điện thoại trong `data/contacts.json` và `assets/contacts-data.js` đều xem/tải được qua link. Chỉ đưa lên khi đã được xác nhận phạm vi công khai.
 
-## Form xã tự cập nhật nhân sự (gửi là tự cập nhật)
+## Form cấp xã gửi đề xuất, quản trị duyệt
 
-Trang form: `cap-nhat.html` (nút **Cập nhật nhân sự cấp xã** ở đầu trang danh bạ). Xã chọn đơn vị trong 102 xã, phường, đặc khu, xem danh sách MTTQ hiện tại của đơn vị mình, sửa họ tên/chức vụ/số điện thoại/email/ghi chú, thêm/xóa người, nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm **Gửi cập nhật**. Gửi thành công là danh bạ tự cập nhật, không chờ duyệt.
+Trang form: `cap-nhat.html` (nút **Cập nhật nhân sự cấp xã** ở đầu trang danh bạ). Xã chọn đơn vị trong 102 xã, phường, đặc khu, xem danh sách MTTQ hiện tại của đơn vị mình, sửa họ tên/chức vụ/số điện thoại/email/ghi chú, thêm/xóa người, nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm **Gửi đề xuất cập nhật**. Đề xuất **chưa lên danh bạ ngay**: hệ thống lưu vào danh sách chờ duyệt, quản trị MTTQ tỉnh kiểm tra rồi duyệt mới hiển thị.
 
-GitHub Pages là web tĩnh nên form không chứa token GitHub. Form gửi tới Google Apps Script trung gian (`tools/apps-script-cap-nhat-danh-ba.gs`). Apps Script kiểm tra dữ liệu, chỉ thay liên hệ thuộc đúng đơn vị xã gửi, giữ nguyên MTTQ tỉnh và đơn vị khác, ghi lại `data/contacts.json` + `assets/contacts-data.js` đúng định dạng `levels`/`units`, ghi nhật ký thay đổi. Nếu danh bạ đơn vị vừa được người khác sửa, form báo tải lại để tránh ghi đè.
+Luồng xử lý:
+
+1. Xã gửi đề xuất qua `cap-nhat.html`.
+2. Google Apps Script trung gian (`tools/apps-script-cap-nhat-danh-ba.gs`) kiểm tra dữ liệu, tính thay đổi thêm/sửa/xóa và lưu đề xuất vào Google Sheet **De xuat cap xa** với trạng thái **Chờ duyệt** (đơn vị, người gửi, số điện thoại người gửi, thời gian, nội dung thay đổi, dữ liệu đề xuất). Danh bạ chính không thay đổi ở bước này.
+3. Quản trị đăng nhập `admin.html` bằng token GitHub như thường lệ, xem mục **Đề xuất cấp xã chờ duyệt**, bấm **Duyệt và lên danh bạ** hoặc **Từ chối** (ghi lý do nếu cần).
+4. Khi duyệt, Apps Script kiểm tra lại quyền ghi repo của token quản trị, đối chiếu danh bạ đơn vị chưa bị sửa sau khi xã gửi (tránh ghi đè), chỉ thay liên hệ thuộc đúng đơn vị đề xuất, giữ nguyên MTTQ tỉnh và đơn vị khác, ghi `data/contacts.json` + `assets/contacts-data.js` đúng định dạng `levels`/`units`, đánh dấu đề xuất **Đã duyệt** kèm người duyệt/thời gian. Từ chối chỉ đánh dấu **Từ chối**, không đụng danh bạ.
+5. GitHub Pages xuất bản lại sau vài phút; lịch sử commit giữ để khôi phục khi cần.
+
+GitHub Pages là web tĩnh nên form không chứa token GitHub. Token dịch vụ ghi danh bạ chỉ nằm trong Script Properties của Apps Script; token quản trị chỉ gửi kèm yêu cầu duyệt để kiểm tra quyền, không lưu ở dịch vụ.
 
 ### Kích hoạt một lần (anh Khánh làm)
 
-1. Tạo token GitHub riêng cho Apps Script: GitHub **Settings → Developer settings → Fine-grained tokens → Generate new token**, Repository access **Only select repositories → mattransoag/danhbaso**, Repository permissions **Contents: Read and write**. Không gửi token qua chat/Zalo/email.
-2. Vào https://script.google.com → **New project**, đặt tên `Cap nhat danh ba MTTQ An Giang`, xóa mã mẫu, dán toàn bộ nội dung `tools/apps-script-cap-nhat-danh-ba.gs`, bấm lưu.
-3. Trong Apps Script: **Project Settings → Script Properties → Add script property**, thêm `GITHUB_TOKEN` = token vừa tạo.
-4. Tùy chọn ghi nhật ký: tạo Google Sheet, chép ID trong địa chỉ Sheet, thêm Script Property `LOG_SHEET_ID` = ID đó. Nhật ký ghi vào trang tính `Nhat ky cap nhat` gồm thời gian, đơn vị, người gửi, số điện thoại người gửi, số người trước/sau.
+1. Tạo Google Sheet mới để lưu đề xuất chờ duyệt, chép **ID của Sheet** trong địa chỉ (phần giữa `/d/` và `/edit`).
+2. Tạo token GitHub riêng cho Apps Script: GitHub **Settings → Developer settings → Fine-grained tokens → Generate new token**, Repository access **Only select repositories → mattransoag/danhbaso**, Repository permissions **Contents: Read and write**. Không gửi token qua chat/Zalo/email.
+3. Vào https://script.google.com → **New project**, đặt tên `De xuat cap nhat danh ba MTTQ An Giang`, xóa mã mẫu, dán toàn bộ nội dung `tools/apps-script-cap-nhat-danh-ba.gs`, bấm lưu.
+4. Trong Apps Script: **Project Settings → Script Properties → Add script property**, thêm `GITHUB_TOKEN` = token vừa tạo và `PROPOSAL_SHEET_ID` = ID Google Sheet ở bước 1. (Nếu đã có `LOG_SHEET_ID` từ bản cũ, dịch vụ dùng chung Sheet đó khi chưa đặt `PROPOSAL_SHEET_ID`.)
 5. Bấm **Deploy → New deployment → Web app**: Execute as **Me**, Who has access **Anyone**, bấm **Deploy**, cấp quyền khi Google hỏi, chép **Web app URL** dạng `https://script.google.com/macros/s/.../exec`.
-6. Mở `assets/update-config.js`, dán URL vào `endpoint`, đưa file lên GitHub. Từ lúc này xã gửi form là danh bạ tự cập nhật.
-7. Thử một xã trước: sửa một thông tin nhỏ, gửi, chờ GitHub Pages xuất bản ít phút, kiểm tra trang danh bạ và lịch sử commit. Sửa mã Apps Script sau này phải **Deploy → Manage deployments → Edit → New version** thì URL mới chạy mã mới.
+6. Mở `assets/update-config.js`, dán URL vào `endpoint`, đưa file lên GitHub. Từ lúc này xã gửi được đề xuất và trang quản trị tải được danh sách chờ duyệt.
+7. Thử một xã trước: gửi một đề xuất nhỏ, mở `admin.html` kiểm tra mục chờ duyệt, bấm duyệt, chờ GitHub Pages xuất bản ít phút, kiểm tra trang danh bạ và lịch sử commit. Sửa mã Apps Script sau này phải **Deploy → Manage deployments → Edit → New version** thì URL mới chạy mã mới.
 
-### Mã xác thực từng xã (nên bật)
+### Quy trình duyệt thường xuyên
 
-Mặc định chưa có mã thì ai mở được form cũng gửi cập nhật được cho bất kỳ xã nào. Rủi ro: người ngoài gửi sai dữ liệu; lịch sử commit GitHub khôi phục được, nhưng nên cấp mã riêng từng xã. Cách bật: thêm Script Property `UNIT_CODES_JSON` dạng `{"Xã Gò Quao":"ma-rieng-1","Phường Rạch Giá":"ma-rieng-2"}` rồi gửi mã riêng cho từng xã qua kênh nội bộ. Xã nhập mã vào ô **Mã xác thực đơn vị** khi gửi. Đơn vị chưa có trong `UNIT_CODES_JSON` vẫn gửi không cần mã, nên cấp đủ 102 mã khi chính thức triển khai.
+- Quản trị mở `admin.html`, đăng nhập, xem mục **Đề xuất cấp xã chờ duyệt** (tự tải khi đăng nhập, bấm **Tải đề xuất chờ duyệt** để làm mới).
+- Đối chiếu đơn vị, người gửi và từng dòng thêm/sửa/xóa. Đúng thì **Duyệt và lên danh bạ**; sai/thiếu căn cứ thì **Từ chối** kèm lý do, đề nghị xã gửi lại.
+- Nếu hệ thống báo danh bạ đơn vị đã thay đổi sau khi xã gửi, không duyệt bản cũ: đề nghị xã tải lại form, xem bản mới nhất và gửi đề xuất mới.
+- Google Sheet **De xuat cap xa** là sổ theo dõi: trạng thái Chờ duyệt/Đã duyệt/Từ chối, người duyệt và thời gian duyệt đều ghi tại đây.
 
 ## Thống kê lượt truy cập
 
