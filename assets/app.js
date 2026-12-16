@@ -134,3 +134,111 @@
   });
   render();
 })();
+
+(function () {
+  "use strict";
+  var TOKEN_KEY = "danhbaso_admin_token";
+  var API = "https://api.github.com";
+  var REPO_PATH = "/repos/mattransoag/danhbaso";
+  var openBtn = document.getElementById("adminLoginOpen");
+  var modal = document.getElementById("adminLoginModal");
+  var closeBtn = document.getElementById("adminLoginClose");
+  var form = document.getElementById("adminLoginForm");
+  var tokenInput = document.getElementById("adminToken");
+  var submitBtn = document.getElementById("adminLoginSubmit");
+  var status = document.getElementById("adminLoginStatus");
+  if (!openBtn || !modal || !form) return;
+
+  function savedToken() {
+    try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
+  }
+  if (savedToken()) openBtn.textContent = "Vào quản trị";
+
+  function setStatus(message, kind) {
+    status.textContent = message || "";
+    status.className = "login-status" + (kind ? " " + kind : "");
+  }
+  function openModal() {
+    modal.hidden = false;
+    document.body.classList.add("login-open");
+    setStatus("");
+    window.setTimeout(function () { tokenInput.focus(); }, 30);
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.classList.remove("login-open");
+    tokenInput.value = "";
+    setStatus("");
+    openBtn.focus();
+  }
+  function github(path, token) {
+    return fetch(API + path, {
+      headers: {
+        "Accept": "application/vnd.github+json",
+        "Authorization": "Bearer " + token,
+        "X-GitHub-Api-Version": "2022-11-28"
+      }
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        var json = null;
+        try { json = text ? JSON.parse(text) : null; } catch (e) { /* giữ null */ }
+        if (!res.ok) {
+          var err = new Error((json && json.message) || ("GitHub API lỗi " + res.status));
+          err.status = res.status;
+          throw err;
+        }
+        return json;
+      });
+    });
+  }
+  function verifyToken(token) {
+    return github("/user", token).then(function (user) {
+      return github(REPO_PATH, token).then(function (repo) {
+        var perms = repo.permissions || {};
+        if (!perms.push && !perms.admin) {
+          throw new Error("Tài khoản " + user.login + " chưa có quyền ghi repo mattransoag/danhbaso. Kiểm tra token đã chọn đúng repo và Contents: Read and write.");
+        }
+        return user;
+      });
+    });
+  }
+
+  openBtn.addEventListener("click", function () {
+    if (savedToken()) { window.location.href = "admin.html"; return; }
+    openModal();
+  });
+  closeBtn.addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) {
+    if (e.target.hasAttribute("data-close-login")) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var token = tokenInput.value.trim();
+    if (!token) { setStatus("Anh dán Token GitHub vào ô trên rồi bấm Đăng nhập.", "err"); return; }
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Đang kiểm tra…";
+    setStatus("Đang kiểm tra token và quyền ghi repo…");
+    verifyToken(token).then(function (user) {
+      try { sessionStorage.setItem(TOKEN_KEY, token); } catch (err) { /* phiên riêng tư */ }
+      tokenInput.value = "";
+      setStatus("Đăng nhập thành công: " + user.login + ". Đang mở trang quản trị…", "ok");
+      window.location.href = "admin.html";
+    }).catch(function (err) {
+      var message = err && err.status === 401
+        ? "Token không đúng, đã hết hạn hoặc đã bị thu hồi. Tạo token mới rồi dán lại."
+        : "Đăng nhập chưa được: " + (err.message || "không kiểm tra được token.");
+      setStatus(message, "err");
+      tokenInput.select();
+    }).then(function () {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Đăng nhập";
+    });
+  });
+
+  if (typeof window !== "undefined") {
+    window.DanhBaLogin = { verifyToken: verifyToken, tokenKey: TOKEN_KEY };
+  }
+})();
