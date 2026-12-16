@@ -1,0 +1,1309 @@
+{
+  "source": "Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang, giai đoạn 2025–2030",
+  "generatedFrom": "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
+  "totalContacts": 157,
+  "units": [
+    {
+      "name": "Ban Thường trực",
+      "count": 9
+    },
+    {
+      "name": "Văn phòng",
+      "count": 19
+    },
+    {
+      "name": "Ban Tổ chức, Kiểm tra",
+      "count": 11
+    },
+    {
+      "name": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "count": 9
+    },
+    {
+      "name": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "count": 13
+    },
+    {
+      "name": "Ban Công tác Hội quần chúng",
+      "count": 5
+    },
+    {
+      "name": "Ban Công tác Công đoàn",
+      "count": 23
+    },
+    {
+      "name": "Ban Công tác Phụ nữ",
+      "count": 17
+    },
+    {
+      "name": "Ban Công tác Nông dân",
+      "count": 19
+    },
+    {
+      "name": "Ban Công tác Cựu chiến binh",
+      "count": 12
+    },
+    {
+      "name": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "count": 20
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Trần Thị Thanh Hương",
+      "title": "Ủy viên Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Phó Bí thư Tỉnh ủy, Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang",
+      "unit": "Ban Thường trực",
+      "phone": "0918823446",
+      "sourcePage": 9,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Lê Thanh Việt",
+      "title": "Ủy viên Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Ủy viên Ban Thường vụ Tỉnh ủy, Phó Chủ tịch Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh",
+      "unit": "Ban Thường trực",
+      "phone": "0913787789",
+      "sourcePage": 9,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Ngô Phương Vũ",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Kiêm Chánh Văn phòng",
+      "unit": "Ban Thường trực",
+      "phone": "0889666833",
+      "sourcePage": 9,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Hà Minh Trang",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Kiêm Trưởng Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn Giáo",
+      "unit": "Ban Thường trực",
+      "phone": "0914932707",
+      "sourcePage": 9,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Đỗ Trần Thịnh",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Liên đoàn Lao động tỉnh",
+      "unit": "Ban Thường trực",
+      "phone": "0913885185",
+      "sourcePage": 9,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Trương Thanh Thúy Ủy",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội LHPN tỉnh",
+      "unit": "Ban Thường trực",
+      "phone": "0918502888",
+      "sourcePage": 10,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Nguyễn Văn Cọp Ủy",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội Nông dân tỉnh",
+      "unit": "Ban Thường trực",
+      "phone": "0919017411",
+      "sourcePage": 10,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Lê Hoàng Vũ Ủy",
+      "title": "Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội Cựu Chiến binh tỉnh",
+      "unit": "Ban Thường trực",
+      "phone": "0918412779",
+      "sourcePage": 10,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Phan Duy Bằng Ủy",
+      "title": "Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Bí thư Tỉnh đoàn",
+      "unit": "Ban Thường trực",
+      "phone": "0973456357",
+      "sourcePage": 10,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Ngô Phương Vũ",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Kiêm Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0889666833",
+      "sourcePage": 13,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Trần Hoàn Kiếm",
+      "title": "Phó Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0974174152",
+      "sourcePage": 13,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Nguyễn Đức Dục Thanh",
+      "title": "Phó Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0964707272",
+      "sourcePage": 13,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Lê Tuân",
+      "title": "Phó Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0968737880",
+      "sourcePage": 13,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Mai Ánh Nguyệt",
+      "title": "Phó Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0918295252",
+      "sourcePage": 13,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Nguyễn Thị Trúc Linh",
+      "title": "Phó Chánh Văn phòng",
+      "unit": "Văn phòng",
+      "phone": "0949943509",
+      "sourcePage": 13,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Trương Mỹ Ngọc",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0834000338",
+      "sourcePage": 13,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Vũ Duy Khánh",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0946771313",
+      "sourcePage": 13,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Phạm Thị Hồng",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0907484279",
+      "sourcePage": 13,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Nguyễn Thị Thái Giang",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0945827607",
+      "sourcePage": 13,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Đồng Thanh Loan",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0944588255",
+      "sourcePage": 14,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Nguyễn Thị Thu Thảo",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0913422993",
+      "sourcePage": 14,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Chiêm Thị Tú Uyên",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0859296692",
+      "sourcePage": 14,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Lê Thị Mỹ Linh",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0946144946",
+      "sourcePage": 14,
+      "sourceOrder": 14
+    },
+    {
+      "name": "Nguyễn Thị Mai Em",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0971839009",
+      "sourcePage": 14,
+      "sourceOrder": 15
+    },
+    {
+      "name": "Lâm Sơn Bình",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0886718800",
+      "sourcePage": 14,
+      "sourceOrder": 16
+    },
+    {
+      "name": "Phan Kiều Oanh",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0942885855",
+      "sourcePage": 14,
+      "sourceOrder": 17
+    },
+    {
+      "name": "Trần Trịnh Thanh Thảo",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0939090955",
+      "sourcePage": 14,
+      "sourceOrder": 18
+    },
+    {
+      "name": "Phan Thị Mỹ Linh",
+      "title": "Chuyên viên",
+      "unit": "Văn phòng",
+      "phone": "0917906103",
+      "sourcePage": 14,
+      "sourceOrder": 19
+    },
+    {
+      "name": "Hồ Thị Hồng Phướng",
+      "title": "Phó Bí thư Tỉnh đoàn, Kiêm Trưởng Ban Tổ chức - Kiểm tra Cơ quan Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0979644324",
+      "sourcePage": 17,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Nguyễn Quốc Toàn",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0919720636",
+      "sourcePage": 17,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Lư Trung Duy",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0946164164",
+      "sourcePage": 17,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Trương Hoàng Hải Duy",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0906797899",
+      "sourcePage": 17,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Lê Thị Mỹ Hạnh",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0979247909",
+      "sourcePage": 17,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Trần Thị Lài",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0976502109",
+      "sourcePage": 17,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Dương Thị Thơ",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0915754137",
+      "sourcePage": 17,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Lương Thanh Tú",
+      "title": "Chuyên viên",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0919544726",
+      "sourcePage": 17,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Đỗ Trần Phương Quý",
+      "title": "Chuyên viên",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0939086666",
+      "sourcePage": 17,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Võ Lầu Duy Nhật",
+      "title": "Chuyên viên",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0919424667",
+      "sourcePage": 17,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Lê Thị Kiều Diễm",
+      "title": "Chuyên viên",
+      "unit": "Ban Tổ chức, Kiểm tra",
+      "phone": "0914674767",
+      "sourcePage": 17,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Thái Thị Duy Ngân",
+      "title": "Phó Chủ tịch Hội Liên hiệp phụ nữ tỉnh, kiêm Trưởng Ban Dân chủ, giám sát và phản biện xã hội",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0918660196",
+      "sourcePage": 20,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Trần Hải Đăng",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0909858554",
+      "sourcePage": 20,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Nguyễn Ngọc Phương Trang",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0939678635",
+      "sourcePage": 20,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Nguyễn Kim Yến",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0919754063",
+      "sourcePage": 20,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Nguyễn Thị Thu Trang",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0948363974",
+      "sourcePage": 20,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Thái Kim Hằng",
+      "title": "Chuyên viên chính",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0946779499",
+      "sourcePage": 20,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Danh Thanh Tròn",
+      "title": "Chuyên viên",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0912068620",
+      "sourcePage": 20,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Lê Thị Nguyệt Thu",
+      "title": "Chuyên viên",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0917266081",
+      "sourcePage": 20,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Lê Minh An",
+      "title": "Chuyên viên",
+      "unit": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "phone": "0918779947",
+      "sourcePage": 20,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Hà Minh Trang",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Kiêm Trưởng Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn Giáo",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0914932707",
+      "sourcePage": 23,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Trần Thanh Phong",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0939975454",
+      "sourcePage": 23,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Ngô Đức Tín",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0918626409",
+      "sourcePage": 23,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Lại Chí Nguyện",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0898726726",
+      "sourcePage": 23,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Trương Thị Ánh Loan",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0939125927",
+      "sourcePage": 23,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Chau Bol",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0908878644",
+      "sourcePage": 23,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Nguyễn Thị Ngọc Dung",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0919286206",
+      "sourcePage": 23,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Nguyễn Việt Thịnh",
+      "title": "Chuyên viên chính",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0983862173",
+      "sourcePage": 23,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Nguyễn Thị Kim Quyên",
+      "title": "Chuyên viên",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0942677469",
+      "sourcePage": 23,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Lê Thị Thanh Mộng",
+      "title": "Chuyên viên",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0917554474",
+      "sourcePage": 23,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Nguyễn Hoàng Tú",
+      "title": "Chuyên viên",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0389808741",
+      "sourcePage": 23,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Chau Vanh Nak",
+      "title": "Chuyên viên",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0987494188",
+      "sourcePage": 23,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Huỳnh Thị Thu Vân",
+      "title": "Chuyên viên",
+      "unit": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "phone": "0973111453",
+      "sourcePage": 23,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Phan Tùng Lâm",
+      "title": "Phó Chủ tịch Hội Nông dân kiêm Trưởng Ban",
+      "unit": "Ban Công tác Hội quần chúng",
+      "phone": "0919424777",
+      "sourcePage": 25,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Phạm Thị Mỹ Tiên",
+      "title": "Phó trưởng ban",
+      "unit": "Ban Công tác Hội quần chúng",
+      "phone": "0968953817",
+      "sourcePage": 25,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Huỳnh Ngọc Minh",
+      "title": "Phó trưởng ban",
+      "unit": "Ban Công tác Hội quần chúng",
+      "phone": "0918436570",
+      "sourcePage": 25,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Nguyễn Lê Linh Châu",
+      "title": "Phó trưởng ban",
+      "unit": "Ban Công tác Hội quần chúng",
+      "phone": "0982265999",
+      "sourcePage": 25,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Nguyễn Thị Mai Uyên",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Hội quần chúng",
+      "phone": "0917727606",
+      "sourcePage": 25,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Đỗ Trần Thịnh",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Liên đoàn Lao động tỉnh",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0913885185",
+      "sourcePage": 29,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Nguyễn Nhật Tiến",
+      "title": "Phó Chủ tịch Liên đoàn lao động tỉnh kiêm Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0913643145",
+      "sourcePage": 29,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Phạm Văn Đằng",
+      "title": "Phó Chủ tịch Liên đoàn lao động tỉnh",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0912233373",
+      "sourcePage": 29,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Nguyễn Thị Xuân Đào",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0914028052",
+      "sourcePage": 29,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Tô Minh Lắm",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0904267627",
+      "sourcePage": 29,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Trần Kim Loan",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0919304927",
+      "sourcePage": 29,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Triệu Thị Kiều Oanh",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0988992113",
+      "sourcePage": 29,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Phương Văn Thuận",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0919828035",
+      "sourcePage": 29,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Nguyễn Cẩm Loan",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0947422433",
+      "sourcePage": 29,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Hồ Văn Thông Em",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0358839679",
+      "sourcePage": 29,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Võ Thị Kim Ngân",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0948675994",
+      "sourcePage": 29,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Hứa Văn Phụng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0913625386",
+      "sourcePage": 30,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Nguyễn Hữu Duy",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0918659565",
+      "sourcePage": 30,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Hồng Huy Dũng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0918240751",
+      "sourcePage": 30,
+      "sourceOrder": 14
+    },
+    {
+      "name": "Nguyễn Thị Nhựt An",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0946866477",
+      "sourcePage": 30,
+      "sourceOrder": 15
+    },
+    {
+      "name": "Đoàn Quang Vương",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0949777377",
+      "sourcePage": 30,
+      "sourceOrder": 16
+    },
+    {
+      "name": "Phạm Thị Chuỗi",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0949857795",
+      "sourcePage": 30,
+      "sourceOrder": 17
+    },
+    {
+      "name": "Trần Thị Kim Yến",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0948200330",
+      "sourcePage": 30,
+      "sourceOrder": 18
+    },
+    {
+      "name": "Nguyễn Thị Hồng Xiêm",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0939112303",
+      "sourcePage": 30,
+      "sourceOrder": 19
+    },
+    {
+      "name": "Trần Thị Thúy Hạnh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0853224959",
+      "sourcePage": 30,
+      "sourceOrder": 20
+    },
+    {
+      "name": "Lâm Quốc Việt",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0945638898",
+      "sourcePage": 30,
+      "sourceOrder": 21
+    },
+    {
+      "name": "Huỳnh Cẩm Tú",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0906719259",
+      "sourcePage": 30,
+      "sourceOrder": 22
+    },
+    {
+      "name": "Đào Công Trận",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Công đoàn",
+      "phone": "0942435495",
+      "sourcePage": 30,
+      "sourceOrder": 23
+    },
+    {
+      "name": "Trương Thanh Thúy",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang, Chủ tịch Hội LHPN tỉnh",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0918502888",
+      "sourcePage": 33,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Nguyễn Thị Quyến",
+      "title": "Phó Chủ tịch Hội Liên hiệp phụ nữ tỉnh, kiêm Trưởng Ban",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0913783016",
+      "sourcePage": 33,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Thái Thị Duy Ngân",
+      "title": "Phó Chủ tịch Hội Liên hiệp phụ nữ tỉnh, kiêm Trưởng Ban Dân chủ, giám sát và phản biện xã hội",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0918660196",
+      "sourcePage": 33,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Lê Thị Ngọc Dung",
+      "title": "Phó Chủ tịch Hội Liên hiệp phụ nữ tỉnh",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0919148811",
+      "sourcePage": 33,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Phạm Thị Yến Ly",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0919635577",
+      "sourcePage": 33,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Vi Thị Kiệt",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0919926629",
+      "sourcePage": 33,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Nguyễn Thị Phương Linh",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0945756505",
+      "sourcePage": 33,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Lê Nguyễn Ngọc Hạnh",
+      "title": "Phó Trưởng ban",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0912931301",
+      "sourcePage": 33,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Vũ Thị Hằng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0988110007",
+      "sourcePage": 33,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Hoàng Thị Ngọc Thơ",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0963040060",
+      "sourcePage": 33,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Phan Thị Thu Hồng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0919918458",
+      "sourcePage": 34,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Ngô Thanh Nga",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0942311040",
+      "sourcePage": 34,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Lý Thị Bích Liễu",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0944005011",
+      "sourcePage": 34,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Nguyễn Thị Thanh Giang",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0394566667",
+      "sourcePage": 34,
+      "sourceOrder": 14
+    },
+    {
+      "name": "Som Bath Phi Ni Ra",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0939194963",
+      "sourcePage": 34,
+      "sourceOrder": 15
+    },
+    {
+      "name": "Nguyễn Thị Kim Ngân",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0947746399",
+      "sourcePage": 34,
+      "sourceOrder": 16
+    },
+    {
+      "name": "Phạm Thị Trà My",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Phụ nữ",
+      "phone": "0912114366",
+      "sourcePage": 34,
+      "sourceOrder": 17
+    },
+    {
+      "name": "Nguyễn Văn Cọp",
+      "title": "Tỉnh ủy viên, Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội Nông dân tỉnh",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0919017411",
+      "sourcePage": 37,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Lâm Quốc Toàn",
+      "title": "Phó Chủ tịch Hội Nông dân tỉnh kiêm Trưởng Ban Công tác Nông dân",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0944912399",
+      "sourcePage": 37,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Phan Tùng Lâm",
+      "title": "Phó Chủ tịch Hội Nông dân tỉnh kiêm Trưởng Ban Công tác Hội Quần chúng",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0919424777",
+      "sourcePage": 37,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Hà Phi Hùng",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0983817417",
+      "sourcePage": 37,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Ngô Hoàng Trọng",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0987514134",
+      "sourcePage": 37,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Nguyễn Văn Phẳng",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0949609949",
+      "sourcePage": 37,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Nguyễn Tiến Nhân",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0918688112",
+      "sourcePage": 37,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Nguyễn Ngọc Dung",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0908500888",
+      "sourcePage": 37,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Nguyễn Thị Trang",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0978808489",
+      "sourcePage": 37,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Trần Quốc Việt",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0973999930",
+      "sourcePage": 37,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Trần Anh Thư",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0961506015",
+      "sourcePage": 38,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Huỳnh Thị Mỹ Hạnh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0949849814",
+      "sourcePage": 38,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Võ Thị Ngọc Nữa",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0946002113",
+      "sourcePage": 38,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Trần Thị Thúy Hằng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0919133371",
+      "sourcePage": 38,
+      "sourceOrder": 14
+    },
+    {
+      "name": "Thời Minh Huy",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0919072760",
+      "sourcePage": 38,
+      "sourceOrder": 15
+    },
+    {
+      "name": "Nguyễn Thị Thùy Linh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0914253778",
+      "sourcePage": 38,
+      "sourceOrder": 16
+    },
+    {
+      "name": "Trần Đình Trọng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0906717107",
+      "sourcePage": 38,
+      "sourceOrder": 17
+    },
+    {
+      "name": "Nguyễn Hoàng Nhựt Quang",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0903794843",
+      "sourcePage": 38,
+      "sourceOrder": 18
+    },
+    {
+      "name": "Nguyễn Thanh Vân",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Nông dân",
+      "phone": "0824008286",
+      "sourcePage": 38,
+      "sourceOrder": 19
+    },
+    {
+      "name": "Lê Hoàng Vũ",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội Cựu Chiến binh tỉnh",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0918412779",
+      "sourcePage": 41,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Nguyễn Hữu Thanh",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh tỉnh kiêm Trưởng Ban Công tác Cựu chiến binh",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0906991119",
+      "sourcePage": 41,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Hồ Văn Đấu",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh tỉnh",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0915048444",
+      "sourcePage": 41,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Đặng Đức Hiển",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0964683232",
+      "sourcePage": 41,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Nguyễn Thị Thu Thủy",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0973287871",
+      "sourcePage": 41,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Nguyễn Văn Tâm",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0917673368",
+      "sourcePage": 41,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Đào Thanh Tùng",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0913104091",
+      "sourcePage": 41,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Nguyễn Văn Nhân",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0853799909",
+      "sourcePage": 41,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Lê Hoàng Hai",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0983832331",
+      "sourcePage": 41,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Đào Đức Hưng",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0986545778",
+      "sourcePage": 41,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Võ Minh Tuấn",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0917392424",
+      "sourcePage": 42,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Phùng Lan Phương",
+      "title": "Cán sự",
+      "unit": "Ban Công tác Cựu chiến binh",
+      "phone": "0815949919",
+      "sourcePage": 42,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Phan Duy Bằng",
+      "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang, Bí thư Tỉnh đoàn",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0973456357",
+      "sourcePage": 45,
+      "sourceOrder": 1
+    },
+    {
+      "name": "Thị Phương Hồng",
+      "title": "Phó Bí thư Tỉnh đoàn, Kiêm Trưởng Ban Công tác Đoàn và Thanh thiếu nhi",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0857830781",
+      "sourcePage": 45,
+      "sourceOrder": 2
+    },
+    {
+      "name": "Hồ Thị Hồng Phướng",
+      "title": "Phó Bí thư Tỉnh đoàn, Kiêm Trưởng Ban Tổ chức - Kiểm tra Cơ quan Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0979644324",
+      "sourcePage": 45,
+      "sourceOrder": 3
+    },
+    {
+      "name": "Dư Phạm Hữu Khuyến",
+      "title": "Phó Bí thư Tỉnh đoàn",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0834565383",
+      "sourcePage": 45,
+      "sourceOrder": 4
+    },
+    {
+      "name": "Cao Hữu Phước",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0949262777",
+      "sourcePage": 45,
+      "sourceOrder": 5
+    },
+    {
+      "name": "Mai Hoài Thương",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0919141802",
+      "sourcePage": 45,
+      "sourceOrder": 6
+    },
+    {
+      "name": "Võ Văn Tánh",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0941703504",
+      "sourcePage": 45,
+      "sourceOrder": 7
+    },
+    {
+      "name": "Nguyễn Văn Hải",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0948771911",
+      "sourcePage": 45,
+      "sourceOrder": 8
+    },
+    {
+      "name": "Lâm Tuấn Kiệt",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0944944644",
+      "sourcePage": 45,
+      "sourceOrder": 9
+    },
+    {
+      "name": "Nguyễn Phượng Thư",
+      "title": "Phó Trưởng Ban",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0909112235",
+      "sourcePage": 45,
+      "sourceOrder": 10
+    },
+    {
+      "name": "Nguyễn Thị Đỉnh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0833535565",
+      "sourcePage": 46,
+      "sourceOrder": 11
+    },
+    {
+      "name": "Lê Thuý Huỳnh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "03721896648",
+      "sourcePage": 46,
+      "sourceOrder": 12
+    },
+    {
+      "name": "Nguyễn Thị Kim Kha",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0942357364",
+      "sourcePage": 46,
+      "sourceOrder": 13
+    },
+    {
+      "name": "Võ Thị Thu Diểm",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0822333172",
+      "sourcePage": 46,
+      "sourceOrder": 14
+    },
+    {
+      "name": "Nguỵ Yến Linh",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0376819820",
+      "sourcePage": 46,
+      "sourceOrder": 15
+    },
+    {
+      "name": "Nguyễn Ngọc Kim Yến",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0945046746",
+      "sourcePage": 46,
+      "sourceOrder": 16
+    },
+    {
+      "name": "Trà Hữu Nghĩa",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0327427912",
+      "sourcePage": 46,
+      "sourceOrder": 17
+    },
+    {
+      "name": "Trần Thị Kim Yến",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0945362845",
+      "sourcePage": 46,
+      "sourceOrder": 18
+    },
+    {
+      "name": "Nguyễn Thị Hão",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0919424948",
+      "sourcePage": 46,
+      "sourceOrder": 19
+    },
+    {
+      "name": "Lê Phan Đình Quí",
+      "title": "Chuyên viên",
+      "unit": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "phone": "0918196958",
+      "sourcePage": 46,
+      "sourceOrder": 20
+    }
+  ]
+}
