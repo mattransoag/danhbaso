@@ -8,7 +8,16 @@
   var empty = document.getElementById("empty"), count = document.getElementById("count");
   var toast = document.getElementById("toast"), moreBtn = document.getElementById("more");
   var activeUnit = "", activeLevel = "", shown = 120, PAGE = 120;
-  document.getElementById("totalBox").innerHTML = "<b>" + contacts.length + "</b>liên hệ";
+  document.getElementById("totalBox").innerHTML = "<b>" + contacts.length.toLocaleString("vi-VN") + "</b>liên hệ";
+  (function(){
+    var bar=document.getElementById("statsBar"); if(!bar)return;
+    var tinh=0,xa=0;
+    levels.forEach(function(l){ if(/xã/i.test(l.name)) xa=l.count; else tinh+=l.count; });
+    bar.innerHTML='<div class="stat"><b>'+contacts.length.toLocaleString("vi-VN")+'</b><span>Tổng liên hệ</span></div>'+
+      '<div class="stat"><b>'+tinh.toLocaleString("vi-VN")+'</b><span>Cấp tỉnh</span></div>'+
+      '<div class="stat"><b>'+xa.toLocaleString("vi-VN")+'</b><span>Cấp xã, phường, đặc khu</span></div>'+
+      '<div class="stat"><b>102</b><span>Xã, phường, đặc khu</span></div>';
+  })();
 
   function fold(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/\s+/g," ").trim();}
   function fmt(p){return p.length===10?p.slice(0,4)+" "+p.slice(4,7)+" "+p.slice(7):p;}
