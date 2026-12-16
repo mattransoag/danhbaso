@@ -5,7 +5,9 @@ Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phư
 ## Dữ liệu
 
 - Nguồn 1: `DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf` — Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang 2025–2030 (157 liên hệ cấp tỉnh).
-- Nguồn 2: file Excel danh bạ lãnh đạo MTTQ và các cơ quan trực thuộc, 7 sheet: Mặt trận tỉnh - Ban Công tác xã; Chủ tịch Mặt trận xã; UBND xã; Đảng ủy xã - Phường - Đặc khu; Sở - Ban - Ngành; Tỉnh ủy (Các ban Đảng); Văn phòng UBND. Một số sheet ghi cập nhật 09/7/2025.
+- Nguồn 2: file Excel danh bạ lãnh đạo MTTQ và các cơ quan trực thuộc. Bộ gộp chỉ nạp 6 sheet: Mặt trận tỉnh - Ban Công tác xã; Chủ tịch Mặt trận xã; UBND xã; Đảng ủy xã - Phường - Đặc khu; Tỉnh ủy (Các ban Đảng); Văn phòng UBND. Một số sheet ghi cập nhật 09/7/2025.
+- Theo yêu cầu anh Khánh ngày 16/12/2026, đã loại toàn bộ các sở, ban, ngành (sheet Sở - Ban - Ngành, 172 liên hệ) khỏi website; công cụ gộp không nạp sheet này khi chạy lại. Văn phòng UBND tỉnh (6 liên hệ) giữ lại từ sheet riêng Văn phòng UBND.
+- Thống kê hiện tại: **709 liên hệ** (MTTQ tỉnh 159; MTTQ 102 xã, phường, đặc khu 550), chỉ gồm hệ thống MTTQ tỉnh và MTTQ cấp xã theo yêu cầu anh Khánh ngày 16/12/2026.
 - `data/contacts-pdf.json`: dữ liệu gốc trích từ PDF.
 - `data/contacts.json`: dữ liệu đã gộp, khử trùng (họ tên, chức vụ, đơn vị, cấp, số điện thoại, ghi chú, nguồn).
 - `assets/contacts-data.js`: bản dữ liệu nhúng để trang chạy cả khi mở file trực tiếp và trên GitHub Pages.
