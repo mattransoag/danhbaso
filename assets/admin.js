@@ -240,7 +240,7 @@
       $("loginPanel").hidden = true;
       $("adminPanel").hidden = false;
       $("accountName").textContent = account.login;
-      return loadData();
+      return loadData().then(function () { return loadProposals(); });
     });
   }
 
@@ -248,6 +248,7 @@
     token = ""; account = null; baseData = null; contacts = []; pendingAvatars = {};
     try { sessionStorage.removeItem(TOKEN_KEY); } catch (e) { /* bỏ qua */ }
     $("token").value = "";
+    proposals = []; renderProposals();
     $("adminPanel").hidden = true;
     $("loginPanel").hidden = false;
     setStatus("loginStatus", "Đã đăng xuất, token đã xóa khỏi phiên trình duyệt.", "ok");
@@ -364,6 +365,93 @@
     }).then(function () { busy = false; refreshDirty(); });
   }
 
+
+  /* ---------- Đề xuất cấp xã chờ duyệt ---------- */
+  var proposals = [], proposalBusy = false;
+  function proposalEndpoint() {
+    return (window.UPDATE_CONFIG && window.UPDATE_CONFIG.endpoint) || "";
+  }
+  function proposalApi(action, extra) {
+    var endpoint = proposalEndpoint();
+    if (!endpoint) {
+      return Promise.reject(new Error("Chưa cấu hình địa chỉ dịch vụ đề xuất trong assets/update-config.js (xem README)."));
+    }
+    var body = Object.assign({ action: action, adminToken: token }, extra || {});
+    return fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(body)
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res || !res.ok) throw new Error((res && res.message) || "Dịch vụ đề xuất chưa xác nhận.");
+      return res;
+    });
+  }
+  function fmtTime(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    return isNaN(d) ? iso : d.toLocaleString("vi-VN");
+  }
+  function renderProposals() {
+    var badge = $("proposalCount");
+    badge.hidden = !proposals.length;
+    badge.textContent = proposals.length + " chờ duyệt";
+    $("proposalList").innerHTML = proposals.map(function (pr) {
+      return '<article class="proposal">' +
+        "<h3>" + esc(pr.unit) + "</h3>" +
+        '<p class="meta">Người gửi: <b>' + esc(pr.senderName) + "</b> · " + esc(pr.senderPhone) +
+        " · Gửi lúc " + esc(fmtTime(pr.submittedAt)) + " · Mã " + esc(pr.id) + "</p>" +
+        "<pre>" + esc(pr.changes || "(không có mô tả thay đổi)") + "</pre>" +
+        '<div class="proposal-actions">' +
+        '<button type="button" class="save" data-approve="' + esc(pr.id) + '">Duyệt và lên danh bạ</button>' +
+        '<button type="button" class="danger-outline" data-reject="' + esc(pr.id) + '">Từ chối</button>' +
+        "</div></article>";
+    }).join("") || '<p class="hint">Chưa có đề xuất cấp xã nào chờ duyệt.</p>';
+  }
+  function loadProposals() {
+    if (proposalBusy) return Promise.resolve();
+    if (!proposalEndpoint()) {
+      setStatus("proposalStatus", "Chưa kích hoạt dịch vụ nhận đề xuất cấp xã. Triển khai Google Apps Script và dán địa chỉ dịch vụ vào assets/update-config.js theo README.", "err");
+      renderProposals();
+      return Promise.resolve();
+    }
+    proposalBusy = true;
+    setStatus("proposalStatus", "Đang tải đề xuất chờ duyệt…");
+    return proposalApi("adminList").then(function (res) {
+      proposals = res.proposals || [];
+      renderProposals();
+      setStatus("proposalStatus", proposals.length
+        ? "Có " + proposals.length + " đề xuất chờ duyệt."
+        : "Chưa có đề xuất cấp xã nào chờ duyệt.", "ok");
+    }).catch(function (err) {
+      setStatus("proposalStatus", "Chưa tải được đề xuất: " + esc(err.message), "err");
+    }).then(function () { proposalBusy = false; });
+  }
+  function decideProposal(id, approve) {
+    if (proposalBusy) return;
+    var pr = null;
+    proposals.forEach(function (x) { if (x.id === id) pr = x; });
+    if (!pr) return;
+    var note = "";
+    if (approve) {
+      if (!window.confirm("Duyệt đề xuất của " + pr.unit + " và đưa lên danh bạ chính?")) return;
+    } else {
+      note = window.prompt("Lý do từ chối đề xuất của " + pr.unit + " (có thể để trống):", "");
+      if (note === null) return;
+    }
+    proposalBusy = true;
+    setStatus("proposalStatus", approve ? "Đang duyệt và đưa lên danh bạ…" : "Đang từ chối đề xuất…");
+    proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
+      .then(function (res) {
+        proposals = proposals.filter(function (x) { return x.id !== id; });
+        renderProposals();
+        setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
+          (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : ""), "ok");
+        if (approve && !isDirty()) return loadData();
+      }).catch(function (err) {
+        setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
+      }).then(function () { proposalBusy = false; });
+  }
+
   function init() {
     if (!$("loginForm")) return;
 
@@ -388,6 +476,12 @@
       loadData().catch(function (err) { setStatus("saveStatus", "Không tải được: " + esc(err.message), "err"); });
     });
     $("saveBtn").addEventListener("click", save);
+    $("proposalReloadBtn").addEventListener("click", loadProposals);
+    $("proposalList").addEventListener("click", function (e) {
+      var ap = e.target.closest("[data-approve]"), rj = e.target.closest("[data-reject]");
+      if (ap) decideProposal(ap.getAttribute("data-approve"), true);
+      else if (rj) decideProposal(rj.getAttribute("data-reject"), false);
+    });
 
     $("q").addEventListener("input", function () { shown = PAGE; renderList(); });
     $("levelFilter").addEventListener("change", function () { shown = PAGE; fillFilters(); renderList(); });

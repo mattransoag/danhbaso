@@ -58,3 +58,13 @@ button,input,select,textarea{font-family:inherit}code{font-family:inherit}
 .credit{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);color:var(--ink)}
 .credit b{color:var(--red)}
 @media(max-width:640px){.brand{gap:12px}.logo{width:60px;height:60px;flex-basis:60px}.org{font-size:.74rem}h1{font-size:1.4rem}}
+
+/* Đề xuất cấp xã chờ duyệt */
+.proposals{margin-bottom:16px}.proposals h2{margin:0;color:var(--red)}
+.proposals-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.proposal{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:#fffdf7}
+.proposal h3{margin:0 0 4px;color:var(--red)}
+.proposal .meta{color:var(--muted);font-size:.92rem;line-height:1.5}
+.proposal pre{white-space:pre-wrap;font-family:inherit;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;line-height:1.55;margin:10px 0}
+.proposal-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+@media(max-width:640px){.proposals-head{flex-direction:column}}

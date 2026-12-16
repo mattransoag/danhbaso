@@ -12,8 +12,6 @@
   var rows = [];
   var nextTempId = -1;
 
-  if (!config.endpoint) document.getElementById("configWarn").hidden = false;
-
   units.forEach(function (u) {
     var o = document.createElement("option");
     o.value = u.name;
@@ -157,30 +155,27 @@
     }
     if (!diffLines().length) return setStatus("Chưa có thay đổi nào để gửi.", false);
     if (!document.getElementById("confirmBox").checked) return setStatus("Tích xác nhận thông tin đúng trước khi gửi.", false);
-    if (!config.endpoint) return setStatus("Form chưa được kích hoạt dịch vụ nhận cập nhật. Liên hệ anh Khánh để triển khai Apps Script.", false);
+    if (!config.endpoint) return setStatus("Form đang tạm ngưng nhận đề xuất. Vui lòng liên hệ Ủy ban MTTQ Việt Nam tỉnh An Giang.", false);
 
     var payload = {
+      action: "submit",
       unit: unitSelect.value,
-      unitCode: document.getElementById("unitCode").value.trim(),
       senderName: senderName,
       senderPhone: senderPhone,
       baseHash: baseHash(),
+      changes: diffLines(),
       contacts: contacts
     };
     btn.disabled = true;
-    setStatus("Đang gửi cập nhật…", true);
+    setStatus("Đang gửi đề xuất cập nhật…", true);
     fetch(config.endpoint, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(payload)
     }).then(function (r) { return r.json(); }).then(function (res) {
-      if (!res || !res.ok) throw new Error((res && res.message) || "Dịch vụ chưa xác nhận cập nhật.");
-      setStatus("Đã cập nhật danh bạ " + payload.unit + " thành công. Trang danh bạ sẽ hiện bản mới sau ít phút.", true);
-      original = contacts.map(function (c, idx) {
-        return Object.assign({}, c, { id: c.id || (1000000 + idx) });
-      });
-      rows = original.map(function (c) { return Object.assign({}, c); });
-      renderRows();
+      if (!res || !res.ok) throw new Error((res && res.message) || "Chưa nhận được xác nhận gửi đề xuất.");
+      setStatus("Đã gửi đề xuất cập nhật " + payload.unit + ". Ủy ban MTTQ Việt Nam tỉnh An Giang sẽ kiểm tra và duyệt trước khi thông tin hiển thị trên danh bạ." + (res.proposalId ? " Mã đề xuất: " + res.proposalId + "." : ""), true);
+      document.getElementById("confirmBox").checked = false;
     }).catch(function (err) {
       setStatus("Chưa gửi được: " + err.message + " Kiểm tra mạng rồi bấm Gửi lại, dữ liệu đã nhập vẫn còn trên màn hình.", false);
     }).finally(function () { btn.disabled = false; });
