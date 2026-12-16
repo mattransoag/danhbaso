@@ -105,7 +105,7 @@ Mặc định chưa có mã thì ai mở được form cũng gửi cập nhật 
 
 ## Thống kê lượt truy cập
 
-Trang danh bạ và trang cập nhật cấp xã gắn bộ đếm CounterAPI (không cần tài khoản/khóa, không cookie quảng cáo, không thu thập thông tin cá nhân). Chân trang hiện tổng lượt của từng trang; mở `thong-ke.html` xem tổng lượt, 24 giờ, 7 ngày, 30 ngày và lượt theo trang. Số liệu bắt đầu tính từ khi bộ đếm được đưa lên GitHub Pages.
+Trang danh bạ và trang cập nhật cấp xã gắn bộ đếm Abacus `abacus.jasoncameron.dev` (miễn phí, không cần tài khoản/khóa bí mật, không cookie quảng cáo, không thu thập thông tin cá nhân; bộ đếm CounterAPI cũ trả lỗi nên đã thay). Mỗi lượt mở trang tăng khóa theo trang, khóa tổng `any` và khóa theo ngày giờ Việt Nam `any-YYYY-MM-DD` trong namespace `mattransoag-danhbaso`. Chân trang hiện tổng lượt của từng trang; mở `thong-ke.html` xem tổng lượt, hôm nay, 7 ngày gần nhất, 30 ngày gần nhất và lượt theo trang. Số liệu bắt đầu tính từ khi bộ đếm Abacus được đưa lên GitHub Pages. Lưu ý: khóa bộ đếm là công khai, ai biết namespace cũng đọc/tăng được, chỉ dùng để tham khảo lượt truy cập.
 
 ## Mẫu Excel gửi cơ sở cập nhật
 
