@@ -61,6 +61,11 @@ PHONE_OVERRIDES = {
     },
 }
 
+# Quyết định của anh Khánh (16/12/2026): bỏ toàn bộ các sở, ban, ngành khỏi
+# website. Sheet "Sở - Ban - Ngành" không được nạp khi chạy lại bộ gộp.
+# Văn phòng UBND tỉnh vẫn giữ, lấy từ sheet riêng "Văn phòng UBND".
+EXCLUDED_SHEETS = {"Sở - Ban - Ngành", "Đảng ủy xã - Phường - Đặc khu", "UBND xã ", "Tỉnh ủy (Các ban Đảng)", "Văn phòng UBND"}
+
 def add(sheet, row, name, title, unit, level, raw_phone, note=""):
     name, title, unit = clean(name), clean(title), clean(unit)
     st = stats.setdefault(sheet, Counter())
@@ -173,24 +178,6 @@ def parse_dang_uy(wb, cmap):
             t = f"{t} {unit_suffix(unit)}"
         add(sheet, i, name, t, unit, COMM, phone, note or "")
 
-def agency_unit(title, section):
-    if section != "SỞ, BAN, NGÀNH TỈNH":
-        return {"HỘI ĐỒNG NHÂN DÂN TỈNH": "Hội đồng nhân dân tỉnh",
-                "LÃNH ĐẠO UBND TỈNH": "Lãnh đạo UBND tỉnh"}[section]
-    t = re.sub(r"^Tỉnh ủy viên,\s*", "", clean(title))
-    t = re.sub(r"^(Phó\s+)?(Giám đốc|Hiệu trưởng|Chánh|Phó Chánh|Trưởng [Bb]an|Phó Trưởng [Bb]an)(\s+phụ trách)?\s+", "", t)
-    t = t.replace("Ủy ban nhân dân tỉnh", "UBND tỉnh")
-    return t[:1].upper() + t[1:]
-
-def parse_so_ban_nganh(wb):
-    sheet = "Sở - Ban - Ngành"; ws = wb[sheet]; section = ""
-    for i in range(5, ws.max_row + 1):
-        a, name, title, phone, note = (ws.cell(i, j).value for j in range(1, 6))
-        if clean(a) in ("I", "II", "III"):
-            section = clean(name); continue
-        if not clean(name): continue
-        add(sheet, i, name, title, agency_unit(title, section), PROV, phone, note or "")
-
 def parse_tinh_uy(wb):
     sheet = "Tỉnh ủy (Các ban Đảng)"; ws = wb[sheet]
     for i in range(5, ws.max_row + 1):
@@ -232,7 +219,8 @@ def main():
     parse_mttq(wb, cmap)
     parse_chu_tich(wb, cmap)
     parse_ubnd(wb, cmap)
-    parse_so_ban_nganh(wb)
+    # Không nạp sheet "Sở - Ban - Ngành" (EXCLUDED_SHEETS): anh Khánh yêu cầu
+    # bỏ các sở ngành khỏi danh bạ ngày 16/12/2026.
     parse_tinh_uy(wb)
     parse_vp_ubnd(wb)
 
@@ -295,7 +283,9 @@ def main():
     lines = ["# Kiểm tra trích xuất danh bạ", "",
              f"Tổng bản ghi sau khử trùng: {len(contacts)} "
              f"(Cấp tỉnh: {out['levels'][0]['count']}; Cấp xã, phường, đặc khu: {out['levels'][1]['count']})",
-             f"Đơn vị cấp xã/phường/đặc khu: {len(communes)}", "",
+             f"Đơn vị cấp xã/phường/đặc khu: {len(communes)}",
+             "Đã loại toàn bộ sheet Sở - Ban - Ngành theo yêu cầu anh Khánh ngày 16/12/2026; "
+             "Văn phòng UBND tỉnh giữ lại từ sheet riêng Văn phòng UBND.", "",
              "## Theo nguồn (trước → sau khử trùng)", "",
              "| Nguồn | Bản ghi trích | Trùng đã bỏ | Giữ lại | Dòng bỏ qua |",
              "|---|---:|---:|---:|---:|"]
@@ -303,7 +293,7 @@ def main():
         lines.append(f"| {sheet} | {st['raw']} | {st['dup']} | {st['kept']} | {st['skipped']} |")
     lines += ["", "Khử trùng: cùng họ tên + cùng số điện thoại + cùng đơn vị chỉ giữ 1 thẻ "
               "(ưu tiên nguồn ghi trước: PDF cấp tỉnh, Đảng ủy xã, Mặt trận xã, Chủ tịch Mặt trận xã, "
-              "UBND xã, Sở-Ban-Ngành, Tỉnh ủy, Văn phòng UBND). Kiêm nhiệm khác đơn vị/chức vụ hoặc khác số được giữ riêng.",
+              "UBND xã, Tỉnh ủy, Văn phòng UBND). Kiêm nhiệm khác đơn vị/chức vụ hoặc khác số được giữ riêng.",
               "", "## Theo cấp và đơn vị", ""]
     for level in (PROV, COMM):
         lines.append(f"### {level} ({sum(u['count'] for u in units if u['level'] == level)})")
