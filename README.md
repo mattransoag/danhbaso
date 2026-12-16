@@ -10,7 +10,8 @@ Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phư
 - Thống kê hiện tại: **618 liên hệ** (MTTQ tỉnh 68 gồm Ban Thường trực, Văn phòng và 4 ban chuyên môn; MTTQ 102 xã, phường, đặc khu 550), chỉ gồm hệ thống MTTQ tỉnh và MTTQ cấp xã theo yêu cầu anh Khánh ngày 16/12/2026.
 - `data/contacts-pdf.json`: dữ liệu gốc trích từ PDF.
 - `data/contacts.json`: dữ liệu đã gộp, khử trùng (họ tên, chức vụ, đơn vị, cấp, số điện thoại, ghi chú, nguồn).
-- `assets/contacts-data.js`: bản dữ liệu nhúng để trang chạy cả khi mở file trực tiếp và trên GitHub Pages.
+- `assets/contacts-data.js`: bản dữ liệu nhúng dự phòng khi mạng lỗi hoặc mở file trực tiếp.
+- `assets/contacts-loader.js`: trang chính và form cấp xã luôn tải `data/contacts.json` mới nhất với mã thời gian và `cache: "no-store"` để liên hệ vừa xóa/sửa không hiện lại do bộ nhớ đệm; chỉ dùng bản nhúng khi tải JSON lỗi. Trang quản trị tải/ghi qua GitHub API với `cache: "no-store"`.
 - `data/kiem-tra-trich-xuat.md`: thống kê trước/sau khử trùng theo nguồn, số lượng theo cấp/đơn vị, số bất thường và trường hợp cần rà soát.
 - Số điện thoại trong Excel mất số 0 đầu được chuẩn hóa thành `0xxxxxxxxx` khi đủ 9 chữ số bắt đầu bằng 3/5/7/8/9. Số bất thường giữ nguyên theo nguồn, gắn cảnh báo trên thẻ và liệt kê trong file kiểm tra, không tự sửa.
 
