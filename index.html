@@ -8,19 +8,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;subset=vietnamese,latin&amp;display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/logo-mttq.png">
+<link rel="apple-touch-icon" href="assets/logo-mttq.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-in">
-    <div>
-      <p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
-      <h1>DANH BẠ ĐIỆN THOẠI</h1>
-      <p class="sub">Cấp tỉnh · 102 xã, phường, đặc khu</p>
+    <div class="brand">
+      <img class="logo" src="assets/logo-mttq.png" alt="Biểu trưng Mặt trận Tổ quốc Việt Nam" width="92" height="92">
+      <div>
+        <p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
+        <h1>DANH BẠ ĐIỆN THOẠI</h1>
+        <p class="sub">Cấp tỉnh · 102 xã, phường, đặc khu</p>
+      </div>
     </div>
     <div class="total" id="totalBox" aria-label="Tổng số liên hệ"></div>
   </div>
 </header>
+<section class="wrap stats" id="statsBar" aria-label="Thống kê danh bạ"></section>
 <div class="wrap layout">
   <aside class="sidebar" aria-label="Cây đơn vị hai cấp">
     <label class="sr" for="unitQ">Tìm Ban, đơn vị</label>
@@ -45,6 +51,7 @@
 <footer class="wrap foot">
   <p>Nguồn: Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang 2025–2030 và danh bạ lãnh đạo MTTQ, các cơ quan trực thuộc, 102 xã, phường, đặc khu (cập nhật 09/7/2025 ở một số sheet).</p>
   <p>Số 33 đường Trần Hưng Đạo, phường Rạch Giá, tỉnh An Giang · Điện thoại cơ quan: <a href="tel:+842973862063">(0297) 3862063</a> · <a href="admin.html">Quản trị</a></p>
+  <p class="credit">Thiết kế và phát triển bởi <b>Vũ Duy Khánh</b>, Chuyên viên Ủy ban MTTQ Việt Nam tỉnh An Giang</p>
 </footer>
 <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
 <script src="assets/contacts-data.js"></script>
