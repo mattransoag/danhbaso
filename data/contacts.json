@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 618,
+  "totalContacts": 619,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 550
+      "count": 551
     }
   ],
   "units": [
@@ -49,7 +49,7 @@
     {
       "name": "Đặc khu Kiên Hải",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Đặc khu Phú Quốc",
@@ -1315,8 +1315,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0772111935",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 657
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 657,
+      "email": "",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
     },
     {
       "id": 70,
@@ -1326,8 +1329,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918550499",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 658
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 658,
+      "email": "",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
     },
     {
       "id": 71,
@@ -1337,8 +1343,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0829889694",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 659
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 659,
+      "email": "",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
     },
     {
       "id": 72,
@@ -1348,8 +1357,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0941411451",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 660
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 660,
+      "email": "",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
     },
     {
       "id": 73,
@@ -1359,8 +1371,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911142938",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 661
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 661,
+      "email": "",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
+    },
+    {
+      "id": 619,
+      "name": "Vũ Khánh",
+      "title": "Chuyên viên",
+      "unit": "Đặc khu Kiên Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0946771313",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-16T15:50:50.513Z",
+      "updatedBy": "Vũ Khánh"
     },
     {
       "id": 74,
@@ -7359,5 +7387,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-16T15:02:53.386Z"
+  "updatedAt": "2026-12-16T15:50:50.513Z"
 }
