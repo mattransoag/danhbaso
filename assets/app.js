@@ -1,6 +1,6 @@
-(function () {
+function initDanhBa(data) {
   "use strict";
-  var data = window.CONTACTS_DATA || { contacts: [], units: [], levels: [] };
+  data = data || { contacts: [], units: [], levels: [] };
   var contacts = data.contacts || [], units = data.units || [], levels = data.levels || [];
   var q = document.getElementById("q"), unitQ = document.getElementById("unitQ");
   var levelSel = document.getElementById("level"), unitSel = document.getElementById("unit");
@@ -133,6 +133,17 @@
       try{document.execCommand("copy");done();}catch(err){showToast("Số điện thoại: "+fmt(phone));}ta.remove();}
   });
   render();
+}
+
+(function () {
+  "use strict";
+  var countEl = document.getElementById("count");
+  if (countEl) countEl.textContent = "Đang tải dữ liệu mới nhất…";
+  var ready = window.CONTACTS_DATA_PROMISE ||
+    Promise.resolve(window.CONTACTS_DATA || { contacts: [], units: [], levels: [] });
+  ready.then(initDanhBa).catch(function () {
+    initDanhBa({ contacts: [], units: [], levels: [] });
+  });
 })();
 
 (function () {

@@ -82,6 +82,7 @@
     };
     if (options.body) headers["Content-Type"] = "application/json";
     return fetch(API + path, {
+      cache: "no-store",
       method: options.method || "GET",
       headers: headers,
       body: options.body ? JSON.stringify(options.body) : undefined

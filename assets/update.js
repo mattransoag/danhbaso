@@ -1,7 +1,7 @@
-(function () {
+function initCapNhat(data) {
   "use strict";
   var LEVEL = "Cấp xã, phường, đặc khu";
-  var data = window.CONTACTS_DATA || { contacts: [], units: [] };
+  data = data || { contacts: [], units: [] };
   var config = window.UPDATE_CONFIG || {};
   var units = (data.units || []).filter(function (u) { return u.level === LEVEL; });
   var unitSelect = document.getElementById("unitSelect");
@@ -299,5 +299,34 @@
     });
   });
 
-  if (units.length) loadUnit();
+  if (units.length) {
+    loadUnit();
+    unitSelect.disabled = false;
+    document.getElementById("addBtn").disabled = false;
+    document.getElementById("submitBtn").disabled = false;
+    setStatus("Đã tải danh sách mới nhất của đơn vị.", true);
+  } else {
+    setStatus("Chưa tải được danh sách đơn vị. Kiểm tra mạng rồi tải lại trang.", false);
+  }
+}
+
+(function () {
+  "use strict";
+  var unitSelect = document.getElementById("unitSelect");
+  var addBtn = document.getElementById("addBtn");
+  var submitBtn = document.getElementById("submitBtn");
+  var statusEl = document.getElementById("status");
+  // Khóa gửi tới khi có dữ liệu mới nhất, tránh xã sửa trên danh sách cũ.
+  if (unitSelect) unitSelect.disabled = true;
+  if (addBtn) addBtn.disabled = true;
+  if (submitBtn) submitBtn.disabled = true;
+  if (statusEl) {
+    statusEl.textContent = "Đang tải danh sách mới nhất…";
+    statusEl.className = "status ok";
+  }
+  var ready = window.CONTACTS_DATA_PROMISE ||
+    Promise.resolve(window.CONTACTS_DATA || { contacts: [], units: [] });
+  ready.then(initCapNhat).catch(function () {
+    initCapNhat({ contacts: [], units: [] });
+  });
 })();
