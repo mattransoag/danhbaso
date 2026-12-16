@@ -54,7 +54,8 @@
     }else{
       phoneLine='<div class="phone warn">Chưa có số điện thoại</div>';
     }
-    return '<article class="card"><div class="avatar" aria-hidden="true">'+esc(initials(c.name).toUpperCase())+'</div>'+
+    var avatarImg=c.avatar?'<img src="'+esc(c.avatar)+'" alt="" loading="lazy" onerror="this.remove()">':"";
+    return '<article class="card"><div class="avatar" aria-hidden="true">'+esc(initials(c.name).toUpperCase())+avatarImg+'</div>'+
       '<div class="card-body"><div class="name">'+esc(c.name)+'</div>'+
       '<div class="title">'+esc(c.title)+'</div>'+phoneLine+
       (c.phoneWarning?'<div class="warn">Số cần rà soát theo nguồn gốc</div>':"")+
