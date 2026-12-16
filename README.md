@@ -1,16 +1,46 @@
 # Danh bạ số MTTQ Việt Nam tỉnh An Giang
 
-Website tĩnh tra cứu danh bạ điện thoại Cơ quan Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang, giai đoạn 2025–2030. Giao diện/chức năng theo mẫu danh bạ số của Đồng Nai (https://mattranso.github.io/danhbaso/): tìm kiếm, lọc theo Ban/đơn vị, thẻ liên hệ, bấm gọi và sao chép số; nhận diện và dữ liệu của An Giang.
-
-> Đối chiếu mẫu Đồng Nai: đầu trang nền đỏ, tiêu đề DANH BẠ ĐIỆN THOẠI; bố cục 2 cột gồm cây đơn vị có ô tìm đơn vị bên trái, danh sách thả xuống lọc đơn vị và ô tìm tên/chức vụ bên phải; thẻ liên hệ 2 thẻ/hàng nhóm theo đơn vị, ảnh tròn, họ tên đỏ đậm, chức vụ, số điện thoại đầy đủ, đơn vị màu xanh, nút Gọi và Zalo. Bản An Giang dùng cây 11 Ban/đơn vị theo mục lục sổ tay, ảnh tròn chữ cái đầu họ tên (chưa có ảnh cá nhân), nút Mail chỉ hiện khi dữ liệu có email thật (sổ tay PDF không có email nên không hiện), không có nút Đăng nhập vì trang tĩnh công khai không có xác thực phía máy chủ. Chưa gắn biểu trưng vì chưa có file biểu trưng chính thức trong thư mục dự án; không vẽ logo giả.
+Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phường, đặc khu của tỉnh An Giang. Giao diện/chức năng theo mẫu danh bạ số của Đồng Nai (https://mattranso.github.io/danhbaso/): đầu trang nền đỏ, cây đơn vị 2 cấp bên trái, lọc theo cấp/đơn vị và tìm kiếm không dấu bên phải, thẻ liên hệ có nút Gọi, Zalo, sao chép số; nhận diện và dữ liệu của An Giang. Trang hiện 120 thẻ đầu tiên, bấm **Xem thêm liên hệ** để hiện tiếp, để tải nhanh với dữ liệu lớn.
 
 ## Dữ liệu
 
-- Nguồn: `DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf` (47 trang).
-- `data/contacts.json`: dữ liệu có cấu trúc (họ tên, chức vụ, Ban/đơn vị, số điện thoại, trang nguồn).
-- `data/kiem-tra-trich-xuat.md`: số lượng theo Ban/đơn vị và bản ghi cần rà soát.
-- `assets/contacts-data.js`: bản dữ liệu nhúng để trang chạy cả khi mở file trực tiếp.
-- Trích xuất lại: `python3 tools/extract_contacts.py` (cần `pdftotext`).
+- Nguồn 1: `DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf` — Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang 2025–2030 (157 liên hệ cấp tỉnh).
+- Nguồn 2: file Excel danh bạ lãnh đạo MTTQ và các cơ quan trực thuộc, 7 sheet: Mặt trận tỉnh - Ban Công tác xã; Chủ tịch Mặt trận xã; UBND xã; Đảng ủy xã - Phường - Đặc khu; Sở - Ban - Ngành; Tỉnh ủy (Các ban Đảng); Văn phòng UBND. Một số sheet ghi cập nhật 09/7/2025.
+- `data/contacts-pdf.json`: dữ liệu gốc trích từ PDF.
+- `data/contacts.json`: dữ liệu đã gộp, khử trùng (họ tên, chức vụ, đơn vị, cấp, số điện thoại, ghi chú, nguồn).
+- `assets/contacts-data.js`: bản dữ liệu nhúng để trang chạy cả khi mở file trực tiếp và trên GitHub Pages.
+- `data/kiem-tra-trich-xuat.md`: thống kê trước/sau khử trùng theo nguồn, số lượng theo cấp/đơn vị, số bất thường và trường hợp cần rà soát.
+- Số điện thoại trong Excel mất số 0 đầu được chuẩn hóa thành `0xxxxxxxxx` khi đủ 9 chữ số bắt đầu bằng 3/5/7/8/9. Số bất thường giữ nguyên theo nguồn, gắn cảnh báo trên thẻ và liệt kê trong file kiểm tra, không tự sửa.
+
+## Cập nhật khi nhân sự thay đổi
+
+Cách 1 — sửa trực tiếp dữ liệu web (nhanh nhất cho vài thay đổi):
+
+1. Mở `data/contacts.json`, tìm liên hệ theo họ tên.
+2. Thêm liên hệ: chép một khối `{ ... }` trong mảng `contacts`, sửa `id` (số chưa dùng), `name`, `title`, `unit`, `level` (`Cấp tỉnh` hoặc `Cấp xã, phường, đặc khu`), `phone` (10 chữ số, bắt đầu bằng 0), `note`, `source`.
+3. Sửa liên hệ: đổi `name`/`title`/`phone`/`unit` tại chỗ. Xóa liên hệ: xóa cả khối của người đó.
+4. Cập nhật `totalContacts`, `levels` và `units` (số lượng từng cấp/đơn vị) cho khớp; thêm đơn vị mới thì thêm một mục vào `units` đúng `level`.
+5. Đồng bộ sang `assets/contacts-data.js`: file này là một dòng `window.CONTACTS_DATA = { ... };` chứa cùng nội dung JSON. Cách chắc chắn: chạy đoạn lệnh ở mục dưới để sinh lại từ `data/contacts.json`.
+6. Mở trang kiểm tra tìm kiếm/lọc, rồi đẩy lên GitHub (mục dưới). GitHub Pages tự cập nhật sau ít phút.
+
+Sinh lại `assets/contacts-data.js` từ `data/contacts.json`:
+
+```bash
+python3 - <<'PY'
+import json, pathlib
+d = json.load(open("data/contacts.json", encoding="utf-8"))
+pathlib.Path("assets/contacts-data.js").write_text(
+    "window.CONTACTS_DATA = " + json.dumps(d, ensure_ascii=False) + ";\n", encoding="utf-8")
+PY
+```
+
+Cách 2 — cập nhật file Excel nguồn rồi trích xuất lại (khi thay đổi nhiều):
+
+1. Sửa file Excel danh bạ, giữ nguyên tên sheet và cấu trúc cột.
+2. Chạy `python3 tools/merge_excel_contacts.py "đường-dẫn-file-excel.xlsx"` (cần `openpyxl`: `pip install openpyxl`). Lệnh này gộp lại PDF cấp tỉnh + Excel, khử trùng, ghi đè `data/contacts.json`, `assets/contacts-data.js` và `data/kiem-tra-trich-xuat.md`.
+3. Đọc `data/kiem-tra-trich-xuat.md` kiểm tra số bất thường/trùng lặp, mở trang kiểm tra, rồi đẩy lên GitHub.
+
+Trích xuất lại phần PDF cấp tỉnh khi có sổ tay mới: `python3 tools/extract_contacts.py` (cần `pdftotext`), sau đó chép `data/contacts.json` thành `data/contacts-pdf.json` và chạy lại lệnh gộp Excel ở trên.
 
 ## Chạy thử cục bộ
 
@@ -21,13 +51,8 @@ python3 -m http.server 8000
 
 ## Đưa lên GitHub Pages (tài khoản mattransoag)
 
-1. Tạo repo mới, ví dụ `danh-ba-so` (hoặc dùng repo đã có), đưa toàn bộ thư mục này lên nhánh `main`.
-2. Vào repo → **Settings → Pages**.
-3. **Build and deployment → Source: Deploy from a branch**, chọn nhánh `main`, thư mục `/ (root)`, bấm **Save**.
-4. Chờ GitHub xuất bản, trang sẽ có địa chỉ dạng `https://mattransoag.github.io/danh-ba-so/`.
+1. Đưa toàn bộ thư mục này lên repo `danh-ba-so`, nhánh `main` (giữ nguyên cấu trúc `index.html`, `assets/`, `data/`, `tools/`).
+2. Vào repo → **Settings → Pages** → **Source: Deploy from a branch**, nhánh `main`, thư mục `/ (root)`, bấm **Save**.
+3. Trang có địa chỉ `https://mattransoag.github.io/danh-ba-so/`. Mỗi lần cập nhật dữ liệu, đẩy (push) thay đổi lên nhánh `main`, Pages tự xuất bản lại.
 
 Trang là web tĩnh công khai: mọi số điện thoại trong `data/contacts.json` và `assets/contacts-data.js` đều xem/tải được qua link. Chỉ đưa lên khi đã được xác nhận phạm vi công khai.
-
-## Cập nhật danh bạ
-
-Sửa `data/contacts.json`, sau đó đồng bộ `assets/contacts-data.js` (hoặc chạy lại bộ trích xuất từ PDF mới), kiểm tra tìm kiếm/lọc rồi mới đẩy lên GitHub.

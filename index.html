@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Danh bạ điện thoại MTTQ Việt Nam tỉnh An Giang</title>
-<meta name="description" content="Danh bạ điện thoại Cơ quan Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang, giai đoạn 2025–2030.">
+<meta name="description" content="Danh bạ điện thoại MTTQ Việt Nam tỉnh An Giang: cấp tỉnh và 102 xã, phường, đặc khu.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -13,31 +13,34 @@
     <div>
       <p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
       <h1>DANH BẠ ĐIỆN THOẠI</h1>
-      <p class="sub">Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang · Giai đoạn 2025–2030</p>
+      <p class="sub">Cấp tỉnh · 102 xã, phường, đặc khu</p>
     </div>
     <div class="total" id="totalBox" aria-label="Tổng số liên hệ"></div>
   </div>
 </header>
 <div class="wrap layout">
-  <aside class="sidebar" aria-label="Cây Ban, đơn vị">
+  <aside class="sidebar" aria-label="Cây đơn vị hai cấp">
     <label class="sr" for="unitQ">Tìm Ban, đơn vị</label>
-    <input id="unitQ" type="search" placeholder="Tìm Ban / đơn vị…" autocomplete="off">
-    <nav id="tree" aria-label="Danh sách Ban, đơn vị"></nav>
+    <input id="unitQ" type="search" placeholder="Tìm đơn vị, xã, phường, đặc khu…" autocomplete="off">
+    <nav id="tree" aria-label="Danh sách đơn vị"></nav>
   </aside>
   <main class="main">
     <div class="filters">
-      <label class="sr" for="unit">Lọc theo Ban, đơn vị</label>
-      <select id="unit"><option value="">Tất cả Ban / đơn vị</option></select>
+      <label class="sr" for="level">Lọc theo cấp</label>
+      <select id="level"><option value="">Tất cả các cấp</option></select>
+      <label class="sr" for="unit">Lọc theo đơn vị</label>
+      <select id="unit"><option value="">Tất cả đơn vị</option></select>
       <label class="sr" for="q">Tìm theo họ tên hoặc chức vụ</label>
-      <input id="q" type="search" placeholder="Tìm theo họ tên, chức vụ, số điện thoại…" autocomplete="off">
+      <input id="q" type="search" placeholder="Tìm họ tên, chức vụ, đơn vị, số điện thoại…" autocomplete="off">
       <span id="count" role="status" aria-live="polite"></span>
     </div>
     <section id="results" aria-label="Danh sách liên hệ"></section>
-    <p id="empty" class="empty" hidden>Không tìm thấy liên hệ phù hợp. Thử từ khóa ngắn hơn hoặc chọn “Tất cả Ban / đơn vị”.</p>
+    <button type="button" id="more" class="more" hidden>Xem thêm liên hệ</button>
+    <p id="empty" class="empty" hidden>Không tìm thấy liên hệ phù hợp. Thử từ khóa ngắn hơn hoặc chọn “Tất cả các cấp”.</p>
   </main>
 </div>
 <footer class="wrap foot">
-  <p>Nguồn: Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang, giai đoạn 2025–2030.</p>
+  <p>Nguồn: Sổ tay Danh bạ điện thoại Cơ quan Ủy ban MTTQ Việt Nam tỉnh An Giang 2025–2030 và danh bạ lãnh đạo MTTQ, các cơ quan trực thuộc, 102 xã, phường, đặc khu (cập nhật 09/7/2025 ở một số sheet).</p>
   <p>Số 33 đường Trần Hưng Đạo, phường Rạch Giá, tỉnh An Giang · Điện thoại cơ quan: <a href="tel:+842973862063">(0297) 3862063</a></p>
 </footer>
 <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
