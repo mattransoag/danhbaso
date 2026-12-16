@@ -560,14 +560,15 @@
   "contacts": [
     {
       "id": 1,
-      "name": "Trần Thị Thanh Hương",
-      "title": "Ủy viên Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Phó Bí thư Tỉnh ủy, Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang",
+      "name": "Lâm Minh Thành",
+      "title": "Ủy viên Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Phó Bí thư Thường trực Tỉnh ủy, Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang",
       "unit": "Ban Thường trực",
       "level": "Cấp tỉnh",
       "phone": "0918823446",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 9
+      "sourceRow": 9,
+      "email": ""
     },
     {
       "id": 2,
@@ -7357,5 +7358,6 @@
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 68
     }
-  ]
+  ],
+  "updatedAt": "2026-12-16T15:02:53.386Z"
 }
