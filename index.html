@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="assets/logo-mttq.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-stats-page="danhbaso">
 <header class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
@@ -26,6 +26,7 @@
     <div class="top-actions">
       <div class="total" id="totalBox" aria-label="Tổng số liên hệ"></div>
       <button type="button" class="admin-login-btn" id="adminLoginOpen">Đăng nhập quản trị</button>
+      <a class="admin-login-btn" href="cap-nhat.html" style="text-decoration:none;text-align:center">Cập nhật nhân sự cấp xã</a>
     </div>
   </div>
 </header>
@@ -73,11 +74,13 @@
   </main>
 </div>
 <footer class="wrap foot">
-  <p>Số 33 đường Trần Hưng Đạo, phường Rạch Giá, tỉnh An Giang · Điện thoại cơ quan: <a href="tel:+842973862063">(0297) 3862063</a> · <a href="admin.html">Quản trị</a></p>
+  <p>Số 33 đường Trần Hưng Đạo, phường Rạch Giá, tỉnh An Giang · Điện thoại cơ quan: <a href="tel:+842973862063">(0297) 3862063</a> · <a href="admin.html">Quản trị</a> · <a href="thong-ke.html">Thống kê truy cập</a></p>
+  <p>Tổng lượt truy cập trang danh bạ: <b data-visit-count>…</b></p>
   <p class="credit">Thiết kế và phát triển bởi <b>Vũ Duy Khánh</b>, Chuyên viên Ủy ban MTTQ Việt Nam tỉnh An Giang</p>
 </footer>
 <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
 <script src="assets/contacts-data.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/stats.js"></script>
 </body>
 </html>

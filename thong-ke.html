@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thống kê lượt truy cập — Danh bạ MTTQ An Giang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;subset=vietnamese,latin&amp;display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/logo-mttq.png">
+<link rel="stylesheet" href="assets/update.css">
+<style>
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stat-card{background:#fff;border:1px solid #ead9b8;border-top:4px solid #c8102e;border-radius:12px;padding:18px}
+.stat-card b{display:block;font-size:2rem;color:#c8102e}
+.stat-card span{color:#555}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+  <div class="brand">
+    <img class="logo" src="assets/logo-mttq.png" alt="Biểu trưng Mặt trận Tổ quốc Việt Nam" width="84" height="84">
+    <div><p class="org">Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang</p>
+    <h1>THỐNG KÊ LƯỢT TRUY CẬP</h1>
+    <p class="sub">Danh bạ điện thoại MTTQ tỉnh và 102 xã, phường, đặc khu</p></div>
+  </div>
+  <a class="back-btn" href="index.html">← Về danh bạ</a>
+</div></header>
+<main class="wrap page">
+  <section class="panel">
+    <div class="stats-grid">
+      <div class="stat-card"><b id="statsTotal">…</b><span>Tổng lượt truy cập</span></div>
+      <div class="stat-card"><b id="statsToday">…</b><span>24 giờ qua</span></div>
+      <div class="stat-card"><b id="stats7d">…</b><span>7 ngày qua</span></div>
+      <div class="stat-card"><b id="stats30d">…</b><span>30 ngày qua</span></div>
+      <div class="stat-card"><b id="statsHome">…</b><span>Trang danh bạ</span></div>
+      <div class="stat-card"><b id="statsUpdate">…</b><span>Trang cập nhật cấp xã</span></div>
+    </div>
+    <p class="muted">Bộ đếm chỉ ghi nhận số lượt mở trang, không thu thập họ tên, số điện thoại hay thông tin cá nhân, không dùng cookie quảng cáo. Số liệu bắt đầu tính từ khi bộ đếm được đưa lên trang.</p>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p class="credit">Thiết kế và phát triển bởi <b>Vũ Duy Khánh</b>, Chuyên viên Ủy ban MTTQ Việt Nam tỉnh An Giang</p>
+</footer>
+<script src="assets/stats.js"></script>
+</body>
+</html>
