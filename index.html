@@ -23,9 +23,33 @@
         <p class="sub">Cấp tỉnh · 102 xã, phường, đặc khu</p>
       </div>
     </div>
-    <div class="total" id="totalBox" aria-label="Tổng số liên hệ"></div>
+    <div class="top-actions">
+      <div class="total" id="totalBox" aria-label="Tổng số liên hệ"></div>
+      <button type="button" class="admin-login-btn" id="adminLoginOpen">Đăng nhập quản trị</button>
+    </div>
   </div>
 </header>
+<div class="login-modal" id="adminLoginModal" hidden>
+  <div class="login-backdrop" data-close-login></div>
+  <section class="login-dialog" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <button type="button" class="login-close" id="adminLoginClose" aria-label="Đóng hộp đăng nhập">×</button>
+    <p class="login-kicker">MTTQ Việt Nam tỉnh An Giang</p>
+    <h2 id="adminLoginTitle">Đăng nhập quản trị</h2>
+    <p class="login-intro">Dán Token GitHub để sửa thông tin, thêm hình ảnh. Token chỉ lưu trong phiên trình duyệt này.</p>
+    <ol class="login-steps">
+      <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo token GitHub</a>.</li>
+      <li>Repository access: chọn <b>Only select repositories</b> → <b>mattransoag/danhbaso</b>.</li>
+      <li>Repository permissions → <b>Contents: Read and write</b>, tạo token rồi dán vào ô dưới.</li>
+    </ol>
+    <form id="adminLoginForm">
+      <label for="adminToken">Token GitHub</label>
+      <input id="adminToken" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" required>
+      <button type="submit" class="login-submit" id="adminLoginSubmit">Đăng nhập</button>
+    </form>
+    <p class="login-status" id="adminLoginStatus" role="status" aria-live="polite"></p>
+    <p class="login-note">Không gửi token qua chat, Zalo hay email. Đóng thẻ trình duyệt hoặc đăng xuất trong trang quản trị là token bị xóa.</p>
+  </section>
+</div>
 <section class="wrap stats" id="statsBar" aria-label="Thống kê danh bạ"></section>
 <div class="wrap layout">
   <aside class="sidebar" aria-label="Cây đơn vị hai cấp">
