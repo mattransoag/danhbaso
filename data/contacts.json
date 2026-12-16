@@ -5,124 +5,582 @@
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
   "totalContacts": 709,
-  "levels": {
-    "Cấp tỉnh": 159,
-    "Cấp xã, phường, đặc khu": 550
-  },
+  "levels": [
+    {
+      "name": "Cấp tỉnh",
+      "count": 159
+    },
+    {
+      "name": "Cấp xã, phường, đặc khu",
+      "count": 550
+    }
+  ],
   "units": [
-    "Ban Công tác Công đoàn",
-    "Ban Công tác Cựu chiến binh",
-    "Ban Công tác Hội quần chúng",
-    "Ban Công tác Nông dân",
-    "Ban Công tác Phụ nữ",
-    "Ban Công tác Đoàn và Thanh thiếu nhi",
-    "Ban Dân chủ, Giám sát và Phản biện xã hội",
-    "Ban Thường trực",
-    "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
-    "Ban Tổ chức, Kiểm tra",
-    "Phường Bình Đức",
-    "Phường Chi Lăng",
-    "Phường Châu Đốc",
-    "Phường Hà Tiên",
-    "Phường Long Phú",
-    "Phường Long Xuyên",
-    "Phường Mỹ Thới",
-    "Phường Rạch Giá",
-    "Phường Thới Sơn",
-    "Phường Tân Châu",
-    "Phường Tô Châu",
-    "Phường Tịnh Biên",
-    "Phường Vĩnh Thông",
-    "Phường Vĩnh Tế",
-    "Văn phòng",
-    "Xã An Biên",
-    "Xã An Châu",
-    "Xã An Cư",
-    "Xã An Minh",
-    "Xã An Phú",
-    "Xã Ba Chúc",
-    "Xã Bình An",
-    "Xã Bình Giang",
-    "Xã Bình Hòa",
-    "Xã Bình Mỹ",
-    "Xã Bình Sơn",
-    "Xã Bình Thạnh Đông",
-    "Xã Châu Phong",
-    "Xã Châu Phú",
-    "Xã Châu Thành",
-    "Xã Chợ Mới",
-    "Xã Chợ Vàm",
-    "Xã Cô Tô",
-    "Xã Cù Lao Giêng",
-    "Xã Cần Đăng",
-    "Xã Giang Thành",
-    "Xã Giồng Riềng",
-    "Xã Gò Quao",
-    "Xã Hòa Hưng",
-    "Xã Hòa Lạc",
-    "Xã Hòa Thuận",
-    "Xã Hòa Điền",
-    "Xã Hòn Nghệ",
-    "Xã Hòn Đất",
-    "Xã Hội An",
-    "Xã Khánh Bình",
-    "Xã Kiên Lương",
-    "Xã Long Kiến",
-    "Xã Long Thạnh",
-    "Xã Long Điền",
-    "Xã Mỹ Hoà Hưng",
-    "Xã Mỹ Thuận",
-    "Xã Mỹ Đức",
-    "Xã Ngọc Chúc",
-    "Xã Nhơn Hội",
-    "Xã Nhơn Mỹ",
-    "Xã Núi Cấm",
-    "Xã Phú An",
-    "Xã Phú Hòa",
-    "Xã Phú Hữu",
-    "Xã Phú Lâm",
-    "Xã Phú Tân",
-    "Xã Sơn Hải",
-    "Xã Sơn Kiên",
-    "Xã Thoại Sơn",
-    "Xã Thạnh Hưng",
-    "Xã Thạnh Lộc",
-    "Xã Thạnh Mỹ Tây",
-    "Xã Thạnh Đông",
-    "Xã Tiên Hải",
-    "Xã Tri Tôn",
-    "Xã Tân An",
-    "Xã Tân Hiệp",
-    "Xã Tân Hội",
-    "Xã Tân Thạnh",
-    "Xã Tây Phú",
-    "Xã Tây Yên",
-    "Xã U Minh Thượng",
-    "Xã Vân Khánh",
-    "Xã Vĩnh An",
-    "Xã Vĩnh Bình",
-    "Xã Vĩnh Gia",
-    "Xã Vĩnh Hanh",
-    "Xã Vĩnh Hòa",
-    "Xã Vĩnh Hòa Hưng",
-    "Xã Vĩnh Hậu",
-    "Xã Vĩnh Phong",
-    "Xã Vĩnh Thuận",
-    "Xã Vĩnh Thạnh Trung",
-    "Xã Vĩnh Trạch",
-    "Xã Vĩnh Tuy",
-    "Xã Vĩnh Xương",
-    "Xã Vĩnh Điều",
-    "Xã Óc Eo",
-    "Xã Ô Lâm",
-    "Xã Đông Hòa",
-    "Xã Đông Hưng",
-    "Xã Đông Thái",
-    "Xã Định Hòa",
-    "Xã Định Mỹ",
-    "Đặc khu Kiên Hải",
-    "Đặc khu Phú Quốc",
-    "Đặc khu Thổ Châu"
+    {
+      "name": "Ban Thường trực",
+      "level": "Cấp tỉnh",
+      "count": 11
+    },
+    {
+      "name": "Văn phòng",
+      "level": "Cấp tỉnh",
+      "count": 19
+    },
+    {
+      "name": "Ban Tổ chức, Kiểm tra",
+      "level": "Cấp tỉnh",
+      "count": 11
+    },
+    {
+      "name": "Ban Dân chủ, Giám sát và Phản biện xã hội",
+      "level": "Cấp tỉnh",
+      "count": 9
+    },
+    {
+      "name": "Ban Tuyên giáo, Công tác xã hội, Dân tộc và Tôn giáo",
+      "level": "Cấp tỉnh",
+      "count": 13
+    },
+    {
+      "name": "Ban Công tác Hội quần chúng",
+      "level": "Cấp tỉnh",
+      "count": 5
+    },
+    {
+      "name": "Ban Công tác Công đoàn",
+      "level": "Cấp tỉnh",
+      "count": 23
+    },
+    {
+      "name": "Ban Công tác Phụ nữ",
+      "level": "Cấp tỉnh",
+      "count": 17
+    },
+    {
+      "name": "Ban Công tác Nông dân",
+      "level": "Cấp tỉnh",
+      "count": 19
+    },
+    {
+      "name": "Ban Công tác Cựu chiến binh",
+      "level": "Cấp tỉnh",
+      "count": 12
+    },
+    {
+      "name": "Ban Công tác Đoàn và Thanh thiếu nhi",
+      "level": "Cấp tỉnh",
+      "count": 20
+    },
+    {
+      "name": "Đặc khu Kiên Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Đặc khu Phú Quốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Đặc khu Thổ Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 4
+    },
+    {
+      "name": "Phường Bình Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Châu Đốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Chi Lăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Long Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Rạch Giá",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Phường Thới Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Tịnh Biên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Phường Vĩnh Thông",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã An Biên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã An Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã An Minh",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Ba Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 7
+    },
+    {
+      "name": "Xã Bình An",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Bình Giang",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Bình Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 7
+    },
+    {
+      "name": "Xã Bình Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Bình Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Châu Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Châu Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Chợ Vàm",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Cô Tô",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Cù Lao Giêng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Định Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Định Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 4
+    },
+    {
+      "name": "Xã Đông Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Giồng Riềng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Gò Quao",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Hòa Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Hòa Lạc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Hòa Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 7
+    },
+    {
+      "name": "Xã Hòn Đất",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Hòn Nghệ",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Hội An",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Khánh Bình",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Kiên Lương",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Long Kiến",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Long Thạnh",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Mỹ Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Mỹ Hoà Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Mỹ Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Nhơn Hội",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Nhơn Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Núi Cấm",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Phú Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Phú Hữu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Phú Tân",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Sơn Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Sơn Kiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Tân An",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Tân Hiệp",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Tân Hội",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Tân Thạnh",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Tây Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Thạnh Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Thạnh Lộc",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Thạnh Mỹ Tây",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Thoại Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Tiên Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Tri Tôn",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã U Minh Thượng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vân Khánh",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh An",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Bình",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Điều",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Hậu",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Vĩnh Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 6
+    },
+    {
+      "name": "Xã Vĩnh Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Thạnh Trung",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Trạch",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Tuy",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    },
+    {
+      "name": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "count": 5
+    }
   ],
   "contacts": [
     {
