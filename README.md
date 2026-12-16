@@ -82,3 +82,23 @@ python3 -m http.server 8000
 3. Trang có địa chỉ `https://mattransoag.github.io/danhbaso/`. Mỗi lần cập nhật dữ liệu, đẩy (push) thay đổi lên nhánh `main`, Pages tự xuất bản lại.
 
 Trang là web tĩnh công khai: mọi số điện thoại trong `data/contacts.json` và `assets/contacts-data.js` đều xem/tải được qua link. Chỉ đưa lên khi đã được xác nhận phạm vi công khai.
+
+## Form xã tự cập nhật nhân sự (gửi là tự cập nhật)
+
+Trang form: `cap-nhat.html` (nút **Cập nhật nhân sự cấp xã** ở đầu trang danh bạ). Xã chọn đơn vị trong 102 xã, phường, đặc khu, xem danh sách MTTQ hiện tại của đơn vị mình, sửa họ tên/chức vụ/số điện thoại/email/ghi chú, thêm/xóa người, nhập họ tên và số điện thoại người gửi, xem trước thay đổi rồi bấm **Gửi cập nhật**. Gửi thành công là danh bạ tự cập nhật, không chờ duyệt.
+
+GitHub Pages là web tĩnh nên form không chứa token GitHub. Form gửi tới Google Apps Script trung gian (`tools/apps-script-cap-nhat-danh-ba.gs`). Apps Script kiểm tra dữ liệu, chỉ thay liên hệ thuộc đúng đơn vị xã gửi, giữ nguyên MTTQ tỉnh và đơn vị khác, ghi lại `data/contacts.json` + `assets/contacts-data.js` đúng định dạng `levels`/`units`, ghi nhật ký thay đổi. Nếu danh bạ đơn vị vừa được người khác sửa, form báo tải lại để tránh ghi đè.
+
+### Kích hoạt một lần (anh Khánh làm)
+
+1. Tạo token GitHub riêng cho Apps Script: GitHub **Settings → Developer settings → Fine-grained tokens → Generate new token**, Repository access **Only select repositories → mattransoag/danhbaso**, Repository permissions **Contents: Read and write**. Không gửi token qua chat/Zalo/email.
+2. Vào https://script.google.com → **New project**, đặt tên `Cap nhat danh ba MTTQ An Giang`, xóa mã mẫu, dán toàn bộ nội dung `tools/apps-script-cap-nhat-danh-ba.gs`, bấm lưu.
+3. Trong Apps Script: **Project Settings → Script Properties → Add script property**, thêm `GITHUB_TOKEN` = token vừa tạo.
+4. Tùy chọn ghi nhật ký: tạo Google Sheet, chép ID trong địa chỉ Sheet, thêm Script Property `LOG_SHEET_ID` = ID đó. Nhật ký ghi vào trang tính `Nhat ky cap nhat` gồm thời gian, đơn vị, người gửi, số điện thoại người gửi, số người trước/sau.
+5. Bấm **Deploy → New deployment → Web app**: Execute as **Me**, Who has access **Anyone**, bấm **Deploy**, cấp quyền khi Google hỏi, chép **Web app URL** dạng `https://script.google.com/macros/s/.../exec`.
+6. Mở `assets/update-config.js`, dán URL vào `endpoint`, đưa file lên GitHub. Từ lúc này xã gửi form là danh bạ tự cập nhật.
+7. Thử một xã trước: sửa một thông tin nhỏ, gửi, chờ GitHub Pages xuất bản ít phút, kiểm tra trang danh bạ và lịch sử commit. Sửa mã Apps Script sau này phải **Deploy → Manage deployments → Edit → New version** thì URL mới chạy mã mới.
+
+### Mã xác thực từng xã (nên bật)
+
+Mặc định chưa có mã thì ai mở được form cũng gửi cập nhật được cho bất kỳ xã nào. Rủi ro: người ngoài gửi sai dữ liệu; lịch sử commit GitHub khôi phục được, nhưng nên cấp mã riêng từng xã. Cách bật: thêm Script Property `UNIT_CODES_JSON` dạng `{"Xã Gò Quao":"ma-rieng-1","Phường Rạch Giá":"ma-rieng-2"}` rồi gửi mã riêng cho từng xã qua kênh nội bộ. Xã nhập mã vào ô **Mã xác thực đơn vị** khi gửi. Đơn vị chưa có trong `UNIT_CODES_JSON` vẫn gửi không cần mã, nên cấp đủ 102 mã khi chính thức triển khai.
