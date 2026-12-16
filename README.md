@@ -1,6 +1,6 @@
 # Danh bạ số MTTQ Việt Nam tỉnh An Giang
 
-Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phường, đặc khu của tỉnh An Giang. Giao diện/chức năng theo mẫu danh bạ số của Đồng Nai (https://mattranso.github.io/danhbaso/): đầu trang nền đỏ, cây đơn vị 2 cấp bên trái, lọc theo cấp/đơn vị và tìm kiếm không dấu bên phải, thẻ liên hệ có nút Gọi, Zalo, sao chép số; nhận diện và dữ liệu của An Giang. Trang hiện 120 thẻ đầu tiên, bấm **Xem thêm liên hệ** để hiện tiếp, để tải nhanh với dữ liệu lớn.
+Website tĩnh tra cứu danh bạ điện thoại cấp tỉnh và 102 xã, phường, đặc khu của tỉnh An Giang. Giao diện/chức năng theo mẫu danh bạ số của Đồng Nai (https://mattransoag.github.io/danhbaso/): đầu trang nền đỏ, cây đơn vị 2 cấp bên trái, lọc theo cấp/đơn vị và tìm kiếm không dấu bên phải, thẻ liên hệ có nút Gọi, Zalo, sao chép số; nhận diện và dữ liệu của An Giang. Trang hiện 120 thẻ đầu tiên, bấm **Xem thêm liên hệ** để hiện tiếp, để tải nhanh với dữ liệu lớn.
 
 ## Dữ liệu
 
