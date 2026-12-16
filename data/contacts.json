@@ -4,11 +4,11 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 619,
+  "totalContacts": 617,
   "levels": [
     {
       "name": "Cấp tỉnh",
-      "count": 68
+      "count": 66
     },
     {
       "name": "Cấp xã, phường, đặc khu",
@@ -19,7 +19,7 @@
     {
       "name": "Ban Thường trực",
       "level": "Cấp tỉnh",
-      "count": 11
+      "count": 9
     },
     {
       "name": "Văn phòng",
@@ -637,17 +637,6 @@
       "sourceRow": 10
     },
     {
-      "id": 8,
-      "name": "Lê Hoàng Vũ",
-      "title": "Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Chủ tịch Hội Cựu Chiến binh tỉnh",
-      "unit": "Ban Thường trực",
-      "level": "Cấp tỉnh",
-      "phone": "0918412779",
-      "note": "",
-      "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 10
-    },
-    {
       "id": 9,
       "name": "Phan Duy Bằng",
       "title": "Phó Chủ tịch ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Bí thư Tỉnh đoàn",
@@ -668,17 +657,6 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 12
-    },
-    {
-      "id": 11,
-      "name": "Bùi Văn Tặng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh An Giang",
-      "unit": "Ban Thường trực",
-      "level": "Cấp tỉnh",
-      "phone": "0903746698",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 14
     },
     {
       "id": 12,
@@ -7387,5 +7365,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-16T15:50:50.513Z"
+  "updatedAt": "2026-12-16T16:07:45.569Z"
 }
