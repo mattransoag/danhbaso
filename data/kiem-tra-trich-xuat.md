@@ -1,7 +1,8 @@
 # Kiểm tra trích xuất danh bạ
 
-Tổng bản ghi sau khử trùng: 1566 (Cấp tỉnh: 398; Cấp xã, phường, đặc khu: 1168)
+Tổng bản ghi sau khử trùng: 1400 (Cấp tỉnh: 232; Cấp xã, phường, đặc khu: 1168)
 Đơn vị cấp xã/phường/đặc khu: 102
+Đã loại toàn bộ sheet Sở - Ban - Ngành theo yêu cầu anh Khánh ngày 16/12/2026; Văn phòng UBND tỉnh giữ lại từ sheet riêng Văn phòng UBND.
 
 ## Theo nguồn (trước → sau khử trùng)
 
@@ -12,15 +13,14 @@ Tổng bản ghi sau khử trùng: 1566 (Cấp tỉnh: 398; Cấp xã, phường
 | Mặt trận tỉnh - Ban Công tác xã | 557 | 8 | 549 | 57 |
 | Chủ tịch Mặt trận xã | 102 | 99 | 3 | 0 |
 | UBND xã  | 306 | 95 | 211 | 0 |
-| Sở - Ban - Ngành | 172 | 0 | 172 | 0 |
 | Tỉnh ủy (Các ban Đảng) | 67 | 0 | 67 | 0 |
-| Văn phòng UBND | 6 | 6 | 0 | 0 |
+| Văn phòng UBND | 6 | 0 | 6 | 0 |
 
-Khử trùng: cùng họ tên + cùng số điện thoại + cùng đơn vị chỉ giữ 1 thẻ (ưu tiên nguồn ghi trước: PDF cấp tỉnh, Đảng ủy xã, Mặt trận xã, Chủ tịch Mặt trận xã, UBND xã, Sở-Ban-Ngành, Tỉnh ủy, Văn phòng UBND). Kiêm nhiệm khác đơn vị/chức vụ hoặc khác số được giữ riêng.
+Khử trùng: cùng họ tên + cùng số điện thoại + cùng đơn vị chỉ giữ 1 thẻ (ưu tiên nguồn ghi trước: PDF cấp tỉnh, Đảng ủy xã, Mặt trận xã, Chủ tịch Mặt trận xã, UBND xã, Tỉnh ủy, Văn phòng UBND). Kiêm nhiệm khác đơn vị/chức vụ hoặc khác số được giữ riêng.
 
 ## Theo cấp và đơn vị
 
-### Cấp tỉnh (398)
+### Cấp tỉnh (232)
 - Ban Thường trực: 11
 - Văn phòng: 19
 - Ban Tổ chức, Kiểm tra: 11
@@ -32,39 +32,8 @@ Khử trùng: cùng họ tên + cùng số điện thoại + cùng đơn vị ch
 - Ban Công tác Nông dân: 19
 - Ban Công tác Cựu chiến binh: 12
 - Ban Công tác Đoàn và Thanh thiếu nhi: 20
-- Hội đồng nhân dân tỉnh: 21
-- Lãnh đạo UBND tỉnh: 7
-- Văn phòng UBND tỉnh: 6
-- Sở Y tế: 8
-- Sở Giáo dục và Đào tạo: 8
-- Sở Văn hóa và Thể thao: 6
-- Sở Khoa học và Công nghệ: 7
-- Sở Du lịch: 5
-- Sở Tài chính: 9
-- Sở Xây dựng: 10
-- Sở Công Thương: 5
-- Sở Nông nghiệp và Môi trường: 8
-- Sở Nội vụ: 5
-- Sở Tư pháp: 6
-- Sở Dân tộc và Tôn giáo: 4
-- Thanh tra tỉnh: 6
-- Quản lý Khu Kinh tế tỉnh: 3
-- Quản lý Khu Kinh tế Phú Quốc: 4
-- Trung tâm phát triển quỹ đất tỉnh: 2
-- Ban Quản lý dự án đầu tư Xây dựng - Giao thông: 4
-- Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và Phát triển nông thôn An Giang: 2
-- Trung Tâm Xúc tiến Đầu tư, Thương mại và Du lịch: 6
-- Vườn Quốc gia U Minh Thượng, An Giang: 3
-- Vườn Quốc gia Phú Quốc, An Giang: 3
-- Trường Cao đẳng sư phạm Kiên Giang: 4
-- Trường Cao đẳng Kiên Giang: 4
-- Trường Cao đẳng Nghề Kiên Giang: 1
-- Trường Cao đẳng Nghề An Giang: 3
-- Trường Cao đẳng Y tế An Giang: 2
-- Ban Quản lý dự án tỉnh: 5
-- Ban quản lý di tích văn hóa Óc Eo, An Giang: 2
-- Ban quản lý Khu du lịch quốc gia Núi Sam, An Giang: 3
 - Tỉnh ủy và các Ban Đảng: 67
+- Văn phòng UBND tỉnh: 6
 
 ### Cấp xã, phường, đặc khu (1168)
 - Đặc khu Kiên Hải: 11
@@ -261,3 +230,8 @@ Khử trùng: cùng họ tên + cùng số điện thoại + cùng đơn vị ch
 - Mặt trận tỉnh - Ban Công tác xã dòng 699: dòng VP trống tên/số
 - Mặt trận tỉnh - Ban Công tác xã dòng 706: dòng VP trống tên/số
 - Mặt trận tỉnh - Ban Công tác xã dòng 713: dòng VP trống tên/số
+
+
+## Thu hẹp phạm vi 16/12/2026
+
+Theo yêu cầu anh Khánh, website chỉ lấy hệ thống MTTQ tỉnh và MTTQ 102 xã, phường, đặc khu: 709 liên hệ (cấp tỉnh 159; cấp xã 550 trên 102 đơn vị). Đã loại Đảng ủy cấp xã, UBND cấp xã, Tỉnh ủy/Ban Đảng, Văn phòng UBND tỉnh và Sở-Ban-Ngành.
