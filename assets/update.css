@@ -77,3 +77,5 @@ html.dialog-open,body.dialog-open{overflow:hidden}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spinner{animation-duration:1.6s}}
 #submitBtn[aria-busy="true"]{opacity:.85;cursor:wait}
+
+.title-combobox{margin-top:7px}.title-combobox-input{margin-top:0}

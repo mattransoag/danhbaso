@@ -141,12 +141,13 @@ function initCapNhat(data) {
       return '<div class="row" data-index="' + i + '">' +
         '<div class="row-grid">' +
         '<label>Họ tên *<input data-field="name" value="' + esc(c.name) + '" autocomplete="off"></label>' +
-        '<label>Chức vụ *<input data-field="title" value="' + esc(c.title) + '" autocomplete="off"></label>' +
+        '<label>Chức vụ *<input data-field="title" data-title-suggestions value="' + esc(c.title) + '" autocomplete="off" placeholder="Chọn chức vụ hoặc tự nhập"></label>' +
         '<label>Số điện thoại *<input data-field="phone" inputmode="tel" value="' + esc(c.phone) + '" autocomplete="off"></label>' +
         '<label>Email<input data-field="email" type="email" value="' + esc(c.email || "") + '" autocomplete="off"></label>' +
         '<label class="wide">Ghi chú<input data-field="note" value="' + esc(c.note || "") + '" autocomplete="off"></label>' +
         '</div><div class="row-actions"><button type="button" class="delete-btn" data-delete="' + i + '">Xóa người này</button></div></div>';
     }).join("") || '<p class="muted">Đơn vị chưa có người trong danh bạ. Bấm Thêm người.</p>';
+    if (window.TitleSuggestions) window.TitleSuggestions.attachAll(rowsEl);
     renderPreview();
   }
 

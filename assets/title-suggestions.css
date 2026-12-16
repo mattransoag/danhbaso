@@ -1,0 +1,110 @@
+/* Danh sách xổ xuống chọn chức vụ, dùng chung quản trị và form cấp xã. */
+.title-combobox {
+  position: relative;
+  display: block;
+  width: 100%;
+  font-weight: 400;
+}
+.title-combobox-input {
+  padding-right: 46px !important;
+}
+.title-combobox-toggle {
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #8a5a00;
+  cursor: pointer;
+  transform: translateY(-50%);
+  -webkit-tap-highlight-color: transparent;
+}
+.title-combobox-toggle:hover,
+.title-combobox-toggle:focus-visible,
+.title-combobox.is-open .title-combobox-toggle {
+  background: #fff3cf;
+  outline: none;
+}
+.title-combobox-toggle span {
+  width: 10px;
+  height: 10px;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform .16s ease;
+}
+.title-combobox.is-open .title-combobox-toggle span {
+  transform: translateY(2px) rotate(225deg);
+}
+.title-suggestions {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: 0;
+  z-index: 80;
+  display: block;
+  max-height: min(340px, 52vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border: 1.5px solid #e3c98f;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 18px 42px rgba(88, 45, 0, .2);
+  scrollbar-width: thin;
+}
+.title-suggestions[hidden] { display: none; }
+.title-combobox.is-up .title-suggestions {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+.title-suggestion {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #2b2118;
+  font: inherit;
+  font-size: .96rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.title-suggestion:hover,
+.title-suggestion.is-active {
+  background: #fff0c7;
+  color: #7a100d;
+}
+.title-suggestions-empty {
+  display: block;
+  padding: 12px;
+  color: #75685a;
+  font-size: .94rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+@media (max-width: 640px) {
+  .title-suggestions {
+    max-height: min(320px, 48vh);
+    border-radius: 13px;
+  }
+  .title-suggestion {
+    min-height: 48px;
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
