@@ -227,7 +227,9 @@
     statusEl.className = "status " + (ok ? "ok" : "err");
   }
 
+  var submitting = false;
   document.getElementById("submitBtn").addEventListener("click", function () {
+    if (submitting) return;
     var btn = this;
     var senderName = document.getElementById("senderName").value.trim();
     var senderPhone = cleanPhone(document.getElementById("senderPhone").value);
@@ -253,19 +255,48 @@
       changes: diffLines(),
       contacts: contacts
     };
+    // Phản hồi ngay trong nút, khóa bấm lặp và khóa đổi đơn vị trong lúc gửi.
+    submitting = true;
+    var btnText = btn.textContent;
     btn.disabled = true;
-    setStatus("Đang gửi đề xuất cập nhật…", true);
+    btn.setAttribute("aria-busy", "true");
+    btn.innerHTML = '<span class="spinner" aria-hidden="true"></span>Đang gửi đề xuất…';
+    unitSelect.disabled = true;
+    document.getElementById("addBtn").disabled = true;
+    setStatus("Đang gửi đề xuất cập nhật, đơn vị chờ trong giây lát…", true);
+    var slowTimer = setTimeout(function () {
+      setStatus("Vẫn đang gửi, đơn vị chờ thêm và không bấm lại. Gửi xong hệ thống sẽ hiện mã đề xuất tại đây.", true);
+    }, 5000);
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var abortTimer = controller ? setTimeout(function () { controller.abort(); }, 60000) : null;
     fetch(config.endpoint, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload)
+      body: JSON.stringify(payload),
+      signal: controller ? controller.signal : undefined
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res || !res.ok) throw new Error((res && res.message) || "Chưa nhận được xác nhận gửi đề xuất.");
       setStatus("Đã gửi đề xuất cập nhật " + payload.unit + ". Ủy ban MTTQ Việt Nam tỉnh An Giang sẽ kiểm tra và duyệt trước khi thông tin hiển thị trên danh bạ." + (res.proposalId ? " Mã đề xuất: " + res.proposalId + "." : ""), true);
       document.getElementById("confirmBox").checked = false;
+      btn.innerHTML = "Đã gửi đề xuất";
     }).catch(function (err) {
-      setStatus("Chưa gửi được: " + err.message + " Kiểm tra mạng rồi bấm Gửi lại, dữ liệu đã nhập vẫn còn trên màn hình.", false);
-    }).finally(function () { btn.disabled = false; });
+      var msg = err && err.name === "AbortError"
+        ? "Dịch vụ phản hồi quá chậm, chưa rõ đề xuất đã tới nơi chưa. Đơn vị liên hệ MTTQ tỉnh kiểm tra trước khi gửi lại để tránh trùng đề xuất."
+        : "Chưa gửi được: " + err.message + " Kiểm tra mạng rồi bấm Gửi lại, dữ liệu đã nhập vẫn còn trên màn hình.";
+      setStatus(msg, false);
+      btn.textContent = btnText;
+    }).finally(function () {
+      clearTimeout(slowTimer);
+      if (abortTimer) clearTimeout(abortTimer);
+      submitting = false;
+      btn.disabled = false;
+      btn.removeAttribute("aria-busy");
+      if (btn.textContent === "Đã gửi đề xuất") {
+        setTimeout(function () { if (!submitting) btn.textContent = btnText; }, 3000);
+      }
+      unitSelect.disabled = false;
+      document.getElementById("addBtn").disabled = false;
+    });
   });
 
   if (units.length) loadUnit();

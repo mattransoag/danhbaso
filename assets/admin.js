@@ -112,7 +112,7 @@
   /* ---------- Hộp thoại trong trang ---------- */
   var dialogState = null;
   function closeDialog(result) {
-    if (!dialogState) return;
+    if (!dialogState || dialogState.busy) return;
     var state = dialogState;
     dialogState = null;
     document.removeEventListener("keydown", state.onKey, true);
@@ -142,7 +142,8 @@
         '<div class="dialog-head"><p class="dialog-eyebrow">' + esc(options.eyebrow || "Ủy ban MTTQ Việt Nam tỉnh An Giang") + "</p>" +
         '<h2 id="dialogTitle">' + esc(options.title || "Xác nhận") + "</h2></div>" +
         '<div class="dialog-body"><p id="dialogMessage">' + esc(options.message || "") + "</p>" +
-        detailsHtml + inputHtml + "</div>" +
+        detailsHtml + inputHtml +
+        '<p class="dialog-progress" data-dialog-progress role="status" aria-live="polite" hidden></p></div>' +
         '<div class="dialog-actions">' +
         (options.notice ? "" : '<button type="button" class="dialog-btn dialog-cancel" data-dialog-cancel>' + esc(options.cancelText || "Hủy") + "</button>") +
         '<button type="button" class="dialog-btn dialog-confirm dialog-' + esc(tone) + '" data-dialog-confirm>' +
@@ -153,6 +154,7 @@
 
       function cancelValue() { return options.input ? null : false; }
       function onKey(e) {
+        if (dialogState && dialogState.busy) { e.preventDefault(); return; }
         if (e.key === "Escape") { e.preventDefault(); closeDialog(cancelValue()); return; }
         if (e.key !== "Tab") return;
         var focusable = backdrop.querySelectorAll("button, textarea, input, select, a[href]");
@@ -161,18 +163,59 @@
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
-      dialogState = { backdrop: backdrop, resolve: resolve, returnFocus: returnFocus, onKey: onKey };
+      dialogState = { backdrop: backdrop, resolve: resolve, returnFocus: returnFocus, onKey: onKey, busy: false };
       document.addEventListener("keydown", onKey, true);
       backdrop.addEventListener("mousedown", function (e) {
-        if (e.target === backdrop) closeDialog(cancelValue());
+        if (e.target === backdrop && !dialogState.busy) closeDialog(cancelValue());
       });
       var cancelBtn = backdrop.querySelector("[data-dialog-cancel]");
-      if (cancelBtn) cancelBtn.addEventListener("click", function () { closeDialog(cancelValue()); });
-      backdrop.querySelector("[data-dialog-confirm]").addEventListener("click", function () {
+      var confirmBtn = backdrop.querySelector("[data-dialog-confirm]");
+      var progressEl = backdrop.querySelector("[data-dialog-progress]");
+      var confirmText = options.confirmText || "Đồng ý";
+      function setProgress(text, kind) {
+        progressEl.hidden = !text;
+        progressEl.className = "dialog-progress" + (kind ? " " + kind : "");
+        progressEl.innerHTML = text
+          ? (kind === "err" ? "" : '<span class="spinner" aria-hidden="true"></span>') +
+            "<span>" + esc(text) + "</span>" : "";
+      }
+      function setDialogBusy(busyNow, text) {
+        dialogState.busy = busyNow;
+        backdrop.querySelector(".dialog-card").setAttribute("aria-busy", busyNow ? "true" : "false");
+        if (cancelBtn) cancelBtn.disabled = busyNow;
+        confirmBtn.disabled = busyNow;
+        var inputEl = backdrop.querySelector("#dialogInput");
+        if (inputEl) inputEl.disabled = busyNow;
+        confirmBtn.innerHTML = busyNow
+          ? '<span class="spinner" aria-hidden="true"></span>' + esc(text || "Đang xử lý…")
+          : esc(confirmText);
+        if (busyNow) setProgress(text || "Đang xử lý…");
+      }
+      if (cancelBtn) cancelBtn.addEventListener("click", function () {
+        if (!dialogState.busy) closeDialog(cancelValue());
+      });
+      confirmBtn.addEventListener("click", function () {
+        if (dialogState.busy) return;
+        var value = true;
         if (options.input) {
           var input = backdrop.querySelector("#dialogInput");
-          closeDialog(input ? input.value.trim() : "");
-        } else closeDialog(true);
+          value = input ? input.value.trim() : "";
+        }
+        if (!options.onConfirm) { closeDialog(value); return; }
+        // Giữ hộp thoại mở, hiện tiến trình ngay và khóa bấm lặp tới khi xong.
+        setDialogBusy(true, options.busyText || "Đang xử lý…");
+        Promise.resolve()
+          .then(function () { return options.onConfirm(value, setProgress); })
+          .then(function () {
+            dialogState.busy = false;
+            closeDialog(value);
+          })
+          .catch(function (err) {
+            setDialogBusy(false);
+            setProgress("Chưa xử lý được: " + (err && err.message || err) +
+              " Anh kiểm tra lại rồi bấm lại, hoặc bấm Hủy.", "err");
+            confirmBtn.focus();
+          });
       });
       var focusTarget = backdrop.querySelector("#dialogInput") ||
         backdrop.querySelector("[data-dialog-cancel]") ||
@@ -307,10 +350,11 @@
 
   function login(tok) {
     token = tok;
-    return api("/user").then(function (user) {
-      account = user;
-      return api("/repos/" + OWNER + "/" + REPO);
-    }).then(function (repo) {
+    // Kiểm tra tài khoản và quyền repo song song, không chờ nối tiếp.
+    return Promise.all([api("/user"), api("/repos/" + OWNER + "/" + REPO)])
+    .then(function (pair) {
+      account = pair[0];
+      var repo = pair[1];
       var perms = repo.permissions || {};
       if (!perms.push && !perms.admin) {
         throw new Error("Tài khoản " + account.login + " chưa có quyền ghi repo " + OWNER + "/" + REPO + ". Cần chủ repo mời làm collaborator (quyền Write) hoặc token chưa cấp Contents: Read and write cho đúng repo này.");
@@ -319,7 +363,11 @@
       $("loginPanel").hidden = true;
       $("adminPanel").hidden = false;
       $("accountName").textContent = account.login;
-      return loadData().then(function () { return loadProposals(); });
+      // Hiện ngay danh sách chờ duyệt đã giữ trong phiên (nếu có),
+      // đồng thời tải dữ liệu danh bạ và làm mới đề xuất song song ở nền.
+      restoreProposalCache();
+      renderProposals();
+      return Promise.all([loadData(), loadProposals({ background: proposals.length > 0 })]);
     });
   }
 
@@ -327,7 +375,7 @@
     token = ""; account = null; baseData = null; contacts = []; pendingAvatars = {};
     try { sessionStorage.removeItem(TOKEN_KEY); } catch (e) { /* bỏ qua */ }
     $("token").value = "";
-    proposals = []; renderProposals();
+    proposals = []; proposalsLoadedAt = 0; clearProposalCache(); renderProposals();
     $("adminPanel").hidden = true;
     $("loginPanel").hidden = false;
     setStatus("loginStatus", "Đã đăng xuất, token đã xóa khỏi phiên trình duyệt.", "ok");
@@ -446,9 +494,34 @@
 
 
   /* ---------- Đề xuất cấp xã chờ duyệt ---------- */
-  var proposals = [], proposalBusy = false;
+  var proposals = [], proposalBusy = false, proposalPromise = null;
+  var proposalsLoadedAt = 0, processingProposalId = null, processingAction = "";
+  var proposalDialogOpen = false, proposalRefreshTimer = null;
+  var PROPOSAL_CACHE_KEY = "danhbaso_pending_proposals";
   function proposalEndpoint() {
     return (window.UPDATE_CONFIG && window.UPDATE_CONFIG.endpoint) || "";
+  }
+  // Giữ danh sách chờ duyệt trong phiên trình duyệt để mở lại trang hiện ngay,
+  // sau đó vẫn làm mới ở nền. Đăng xuất là xóa cùng token.
+  function saveProposalCache() {
+    try {
+      sessionStorage.setItem(PROPOSAL_CACHE_KEY, JSON.stringify({
+        loadedAt: proposalsLoadedAt, proposals: proposals
+      }));
+    } catch (e) { /* phiên riêng tư: chỉ giữ trong bộ nhớ trang */ }
+  }
+  function restoreProposalCache() {
+    if (proposals.length) return;
+    try {
+      var cached = JSON.parse(sessionStorage.getItem(PROPOSAL_CACHE_KEY) || "null");
+      if (cached && Array.isArray(cached.proposals)) {
+        proposals = cached.proposals;
+        proposalsLoadedAt = Number(cached.loadedAt) || 0;
+      }
+    } catch (e) { /* bỏ qua bản lưu hỏng */ }
+  }
+  function clearProposalCache() {
+    try { sessionStorage.removeItem(PROPOSAL_CACHE_KEY); } catch (e) { /* bỏ qua */ }
   }
   function proposalApi(action, extra) {
     var endpoint = proposalEndpoint();
@@ -456,13 +529,27 @@
       return Promise.reject(new Error("Chưa cấu hình địa chỉ dịch vụ đề xuất trong assets/update-config.js (xem README)."));
     }
     var body = Object.assign({ action: action, adminToken: token }, extra || {});
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = controller ? setTimeout(function () { controller.abort(); }, 60000) : null;
     return fetch(endpoint, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(body)
+      body: JSON.stringify(body),
+      signal: controller ? controller.signal : undefined
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res || !res.ok) throw new Error((res && res.message) || "Dịch vụ đề xuất chưa xác nhận.");
       return res;
+    }).catch(function (err) {
+      if (err && err.name === "AbortError") {
+        throw new Error("Dịch vụ đề xuất phản hồi quá chậm. Anh tải lại danh sách chờ duyệt để kiểm tra trạng thái trước khi bấm lại, tránh xử lý trùng.");
+      }
+      throw err;
+    }).then(function (res) {
+      if (timer) clearTimeout(timer);
+      return res;
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      throw err;
     });
   }
   function fmtTime(iso) {
@@ -475,38 +562,96 @@
     badge.hidden = !proposals.length;
     badge.textContent = proposals.length + " chờ duyệt";
     $("proposalList").innerHTML = proposals.map(function (pr) {
-      return '<article class="proposal">' +
+      var processing = String(processingProposalId) === String(pr.id);
+      var approveLabel = processing && processingAction === "approve"
+        ? '<span class="spinner" aria-hidden="true"></span>Đang duyệt…'
+        : "Duyệt và lên danh bạ";
+      var rejectLabel = processing && processingAction === "reject"
+        ? '<span class="spinner" aria-hidden="true"></span>Đang từ chối…'
+        : "Từ chối";
+      return '<article class="proposal' + (processing ? " is-processing" : "") + '"' +
+        (processing ? ' aria-busy="true"' : "") + ">" +
         "<h3>" + esc(pr.unit) + "</h3>" +
         '<p class="meta">Người gửi: <b>' + esc(pr.senderName) + "</b> · " + esc(pr.senderPhone) +
         " · Gửi lúc " + esc(fmtTime(pr.submittedAt)) + " · Mã " + esc(pr.id) + "</p>" +
         "<pre>" + esc(pr.changes || "(không có mô tả thay đổi)") + "</pre>" +
         '<div class="proposal-actions">' +
-        '<button type="button" class="save" data-approve="' + esc(pr.id) + '">Duyệt và lên danh bạ</button>' +
-        '<button type="button" class="danger-outline" data-reject="' + esc(pr.id) + '">Từ chối</button>' +
+        '<button type="button" class="save" data-approve="' + esc(pr.id) + '"' +
+        (processing || proposalBusy ? " disabled" : "") + ">" + approveLabel + "</button>" +
+        '<button type="button" class="danger-outline" data-reject="' + esc(pr.id) + '"' +
+        (processing || proposalBusy ? " disabled" : "") + ">" + rejectLabel + "</button>" +
         "</div></article>";
     }).join("") || '<p class="hint">Chưa có đề xuất cấp xã nào chờ duyệt.</p>';
   }
-  function loadProposals() {
+  function loadProposals(options) {
+    options = options || {};
+    // Đang có một lượt tải thì dùng chung kết quả, không gọi lặp lên Apps Script.
+    if (proposalPromise) return proposalPromise;
     if (proposalBusy) return Promise.resolve();
     if (!proposalEndpoint()) {
       setStatus("proposalStatus", "Chưa kích hoạt dịch vụ nhận đề xuất cấp xã. Triển khai Google Apps Script và dán địa chỉ dịch vụ vào assets/update-config.js theo README.", "err");
       renderProposals();
       return Promise.resolve();
     }
-    proposalBusy = true;
-    setStatus("proposalStatus", "Đang tải đề xuất chờ duyệt…");
-    return proposalApi("adminList").then(function (res) {
+    var reloadBtn = $("proposalReloadBtn");
+    var reloadText = reloadBtn ? reloadBtn.textContent : "";
+    if (reloadBtn) {
+      reloadBtn.disabled = true;
+      reloadBtn.innerHTML = '<span class="spinner" aria-hidden="true"></span>Đang tải…';
+    }
+    setStatus("proposalStatus", options.background && proposals.length
+      ? "Có " + proposals.length + " đề xuất chờ duyệt. Đang làm mới danh sách ở nền…"
+      : "Đang tải đề xuất chờ duyệt…");
+    proposalPromise = proposalApi("adminList").then(function (res) {
       proposals = res.proposals || [];
+      proposalsLoadedAt = Date.now();
+      saveProposalCache();
       renderProposals();
       setStatus("proposalStatus", proposals.length
         ? "Có " + proposals.length + " đề xuất chờ duyệt."
         : "Chưa có đề xuất cấp xã nào chờ duyệt.", "ok");
     }).catch(function (err) {
-      setStatus("proposalStatus", "Chưa tải được đề xuất: " + esc(err.message), "err");
-    }).then(function () { proposalBusy = false; });
+      // Lỗi làm mới nền không xóa danh sách đang hiện trong phiên.
+      renderProposals();
+      setStatus("proposalStatus", "Chưa tải được đề xuất mới: " + esc(err.message) +
+        (proposals.length ? " Đang hiện danh sách đã giữ trong phiên." : ""), "err");
+    }).then(function () {
+      proposalPromise = null;
+      if (reloadBtn) { reloadBtn.disabled = false; reloadBtn.textContent = reloadText; }
+    });
+    return proposalPromise;
+  }
+  function scheduleProposalRefresh() {
+    if (proposalRefreshTimer) clearTimeout(proposalRefreshTimer);
+    proposalRefreshTimer = setTimeout(function () {
+      proposalRefreshTimer = null;
+      if (token && !$("adminPanel").hidden) loadProposals({ background: true });
+    }, 2000);
+  }
+  // Cập nhật ngay liên hệ của đơn vị vừa duyệt vào màn hình quản trị,
+  // không tải lại toàn bộ danh bạ từ GitHub. Chỉ làm khi không có sửa dở.
+  function applyApprovedUnit(unit, unitContacts) {
+    if (!baseData || !Array.isArray(unitContacts) || isDirty()) return false;
+    function patch(list) {
+      var first = -1, kept = [];
+      list.forEach(function (c, i) {
+        if (c.level === LEVELS[1] && c.unit === unit) { if (first === -1) first = kept.length; }
+        else kept.push(c);
+      });
+      var fresh = clone(unitContacts);
+      if (first === -1) return kept.concat(fresh);
+      return kept.slice(0, first).concat(fresh, kept.slice(first));
+    }
+    baseData.contacts = patch(baseData.contacts || []);
+    contacts = patch(contacts);
+    recompute(baseData);
+    fillFilters();
+    var cur = selected();
+    openEditor(cur);
+    return true;
   }
   function decideProposal(id, approve) {
-    if (proposalBusy) return;
+    if (proposalBusy || proposalDialogOpen) return;
     var pr = null;
     proposals.forEach(function (x) { if (x.id === id) pr = x; });
     if (!pr) return;
@@ -517,6 +662,56 @@
       "<div><dt>Mã đề xuất</dt><dd>" + esc(pr.id) + "</dd></div></dl>" +
       '<div class="dialog-changes"><h3>Thay đổi đề xuất</h3><pre>' +
       esc(pr.changes || "(không có mô tả thay đổi)") + "</pre></div>";
+    proposalDialogOpen = true;
+    // Chạy ngay khi bấm nút trong hộp thoại: hộp thoại giữ mở hiện tiến trình,
+    // thẻ đề xuất phía sau cũng khóa và đổi nhãn, không chờ hộp thoại đóng.
+    function processDecision(answer, setProgress) {
+      var note = approve ? "" : answer;
+      proposalBusy = true;
+      processingProposalId = id;
+      processingAction = approve ? "approve" : "reject";
+      renderProposals();
+      setStatus("proposalStatus", approve ? "Đang duyệt và đưa lên danh bạ…" : "Đang từ chối đề xuất…");
+      setProgress(approve
+        ? "Đang duyệt: kiểm tra quyền, đối chiếu dữ liệu và ghi lên GitHub…"
+        : "Đang từ chối đề xuất…");
+      var slowTimer = setTimeout(function () {
+        setProgress("Vẫn đang xử lý, anh chờ thêm và không bấm lại. Xong hệ thống sẽ báo ngay tại đây.");
+      }, 5000);
+      return proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
+        .then(function (res) {
+          clearTimeout(slowTimer);
+          proposals = proposals.filter(function (x) { return x.id !== id; });
+          proposalsLoadedAt = Date.now();
+          saveProposalCache();
+          var patched = approve && applyApprovedUnit(pr.unit, res.unitContacts);
+          renderProposals();
+          setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
+            (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : "") +
+            (approve && !patched && isDirty() ? " Danh sách liên hệ trên màn hình giữ nguyên vì đang có sửa dở; bấm Tải bản mới nhất khi sẵn sàng." : ""), "ok");
+          setProgress(approve ? "Đã duyệt và đưa lên danh bạ." : "Đã từ chối đề xuất.");
+          scheduleProposalRefresh();
+          return res;
+        })
+        .catch(function (err) {
+          clearTimeout(slowTimer);
+          setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
+          throw err;
+        })
+        .then(function (res) {
+          proposalBusy = false;
+          processingProposalId = null;
+          processingAction = "";
+          renderProposals();
+          return res;
+        }, function (err) {
+          proposalBusy = false;
+          processingProposalId = null;
+          processingAction = "";
+          renderProposals();
+          throw err;
+        });
+    }
     var ask = approve
       ? showDialog({
           eyebrow: "Đề xuất cấp xã chờ duyệt",
@@ -525,6 +720,8 @@
           details: details,
           cancelText: "Hủy",
           confirmText: "Duyệt và lên danh bạ",
+          busyText: "Đang duyệt…",
+          onConfirm: processDecision,
           tone: "approve"
         })
       : showDialog({
@@ -537,26 +734,11 @@
           inputPlaceholder: "Ví dụ: Số điện thoại chưa đúng, đề nghị đơn vị kiểm tra lại",
           cancelText: "Hủy",
           confirmText: "Từ chối đề xuất",
+          busyText: "Đang từ chối…",
+          onConfirm: processDecision,
           tone: "danger"
         });
-    ask.then(function (answer) {
-      if (approve && answer !== true) return;
-      if (!approve && answer === null) return;
-      var note = approve ? "" : answer;
-      proposalBusy = true;
-      setStatus("proposalStatus", approve ? "Đang duyệt và đưa lên danh bạ…" : "Đang từ chối đề xuất…");
-      return proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
-        .then(function (res) {
-          proposals = proposals.filter(function (x) { return x.id !== id; });
-          renderProposals();
-          setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
-            (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : ""), "ok");
-          if (approve && !isDirty()) return loadData();
-        }).catch(function (err) {
-          setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
-          return showNotice("Chưa xử lý được đề xuất", err.message, "danger");
-        }).then(function () { proposalBusy = false; });
-    });
+    ask.then(function () { proposalDialogOpen = false; });
   }
 
   function init() {
@@ -594,7 +776,11 @@
       }).then(function (ok) { if (ok) reload(); });
     });
     $("saveBtn").addEventListener("click", save);
-    $("proposalReloadBtn").addEventListener("click", loadProposals);
+    $("proposalReloadBtn").addEventListener("click", function () { loadProposals(); });
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden || !token || $("adminPanel").hidden) return;
+      if (Date.now() - proposalsLoadedAt > 60000) loadProposals({ background: true });
+    });
     $("proposalList").addEventListener("click", function (e) {
       var ap = e.target.closest("[data-approve]"), rj = e.target.closest("[data-reject]");
       if (ap) decideProposal(ap.getAttribute("data-approve"), true);

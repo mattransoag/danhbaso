@@ -109,7 +109,8 @@ GitHub Pages là web tĩnh nên form không chứa token GitHub. Token dịch v�
 
 ### Quy trình duyệt thường xuyên
 
-- Quản trị mở `admin.html`, đăng nhập, xem mục **Đề xuất cấp xã chờ duyệt** (tự tải khi đăng nhập, bấm **Tải đề xuất chờ duyệt** để làm mới).
+- Quản trị mở `admin.html`, đăng nhập, xem mục **Đề xuất cấp xã chờ duyệt** (hiện ngay danh sách đã giữ trong phiên nếu có, đồng thời làm mới ở nền; bấm **Tải đề xuất chờ duyệt** để làm mới thủ công). Khi bấm duyệt/từ chối, hộp thoại giữ mở hiện tiến trình và khóa bấm lặp tới khi xong; duyệt thành công cập nhật danh sách chờ duyệt và liên hệ đơn vị ngay trên màn hình, không tải lại toàn bộ danh bạ.
+- Tốc độ dịch vụ: lượt tải danh sách chờ duyệt chỉ đọc nên không xếp hàng sau khóa ghi; kiểm tra quyền quản trị và đọc hai file dữ liệu GitHub chạy song song bằng `UrlFetchApp.fetchAll`; ghi hai file dữ liệu vẫn tuần tự để tránh xung đột commit trên cùng nhánh `main`. Mỗi lần sửa mã `.gs` phải **Deploy → Manage deployments → Edit → New version** thì Web app mới chạy mã mới, địa chỉ Web app giữ nguyên.
 - Đối chiếu đơn vị, người gửi và từng dòng thêm/sửa/xóa. Đúng thì **Duyệt và lên danh bạ**; sai/thiếu căn cứ thì **Từ chối** kèm lý do, đề nghị xã gửi lại.
 - Nếu hệ thống báo danh bạ đơn vị đã thay đổi sau khi xã gửi, không duyệt bản cũ: đề nghị xã tải lại form, xem bản mới nhất và gửi đề xuất mới.
 - Google Sheet **De xuat cap xa** là sổ theo dõi: trạng thái Chờ duyệt/Đã duyệt/Từ chối, người duyệt và thời gian duyệt đều ghi tại đây.
