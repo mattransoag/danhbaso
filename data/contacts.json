@@ -8496,59 +8496,78 @@
       "sourceRow": 28
     },
     {
-      "id": 578,
-      "name": "Nguyễn Trung Hiền",
-      "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa",
-      "unit": "Xã Vĩnh Hòa",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0944040979",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 322
-    },
-    {
       "id": 579,
       "name": "Châu Thảo Nguyên",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa, Chủ tịch Hội Liên hiệp Phụ nữ xã Vĩnh Hòa",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Vĩnh Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945730181",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 323
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 323,
+      "email": "chauthaonguyen84.@gmail.com",
+      "updatedAt": "2026-12-17T07:55:34.581Z",
+      "updatedBy": "Huỳnh Hoài Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145052-34NI5-579.jpg"
     },
     {
       "id": 580,
       "name": "Lê Trung Quốc",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa, Chủ tịch Hội Nông dân xã Vĩnh Hòa",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
       "unit": "Xã Vĩnh Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917241669",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 324
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 324,
+      "email": "letrungquocumt@gmail.com",
+      "updatedAt": "2026-12-17T07:55:34.581Z",
+      "updatedBy": "Huỳnh Hoài Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145052-34NI5-580.jpg"
     },
     {
       "id": 581,
       "name": "Phan Quốc Toàn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa, Bí thư Đoàn Thanh niên xã Vĩnh Hòa",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Bí thư Đoàn Thanh niên xã",
       "unit": "Xã Vĩnh Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0914657510",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 325
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 325,
+      "email": "Phanquoctoanhc@gmail.com",
+      "updatedAt": "2026-12-17T07:55:34.581Z",
+      "updatedBy": "Huỳnh Hoài Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145052-34NI5-581.jpg"
     },
     {
       "id": 582,
       "name": "Lương Như In",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa, Chủ tịch Hội Cựu chiến binh xã Vĩnh Hòa",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã Vĩnh Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919318111",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 326
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 326,
+      "email": "luongnhuinumt@gmail.com",
+      "updatedAt": "2026-12-17T07:55:34.581Z",
+      "updatedBy": "Huỳnh Hoài Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145052-34NI5-582.jpg"
+    },
+    {
+      "id": 720,
+      "name": "Nguyễn Quốc Toàn",
+      "title": "Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0833818357",
+      "email": "toanhcumt@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:55:34.581Z",
+      "updatedBy": "Huỳnh Hoài Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145052-34NI5-720.jpg"
     },
     {
       "id": 583,
@@ -8978,5 +8997,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:50:36.136Z"
+  "updatedAt": "2026-12-17T07:55:34.581Z"
 }
