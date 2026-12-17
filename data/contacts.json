@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 618,
+  "totalContacts": 619,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 552
+      "count": 553
     }
   ],
   "units": [
@@ -369,7 +369,7 @@
     {
       "name": "Xã Óc Eo",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Ô Lâm",
@@ -5189,8 +5189,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919304095",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 266
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 266,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
     },
     {
       "id": 419,
@@ -5200,8 +5203,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0765818187",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 267
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 267,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
     },
     {
       "id": 420,
@@ -5211,19 +5217,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0339368909",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 268
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 268,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
     },
     {
       "id": 421,
-      "name": "Nguyễn Ngọc Ngoan",
+      "name": "Tăng Thị Thủy",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Óc Eo, Chủ tịch Hội Liên hiệp Phụ nữ xã Óc Eo",
       "unit": "Xã Óc Eo",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0762952989",
+      "phone": "0945169188",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 269
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 269,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
     },
     {
       "id": 422,
@@ -5233,8 +5245,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0987544208",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 270
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 270,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
+    },
+    {
+      "id": 622,
+      "name": "Đặng Thị Nguyệt",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ Việt Nam xã Óc Eo",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0932105428",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:53:28.353Z",
+      "updatedBy": "Đào Văn Thắng"
     },
     {
       "id": 423,
@@ -7393,5 +7421,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:53:18.878Z"
+  "updatedAt": "2026-12-17T03:53:28.353Z"
 }
