@@ -6939,17 +6939,6 @@
       "sourceRow": 305
     },
     {
-      "id": 556,
-      "name": "Nguyễn Văn Dức",
-      "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Điều",
-      "unit": "Xã Vĩnh Điều",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0916704934",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 548
-    },
-    {
       "id": 557,
       "name": "Nguyễn Văn Dức",
       "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Điều",
@@ -6957,8 +6946,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0968311388",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 548
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 548,
+      "email": "",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
       "id": 558,
@@ -6968,8 +6960,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984999275",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 549
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 549,
+      "email": "",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
       "id": 559,
@@ -6979,8 +6974,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919951224",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 550
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 550,
+      "email": "",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
       "id": 560,
@@ -6990,19 +6988,38 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919827661",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 551
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 551,
+      "email": "",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
       "id": 561,
-      "name": "Phạm Thị Ngoan",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Điều, Bí thư Đoàn Thanh niên xã Vĩnh Điều",
+      "name": "Đoàn Văn Sung",
+      "title": "Phó Bí thư Đoàn Thanh niên",
       "unit": "Xã Vĩnh Điều",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0356005041",
+      "phone": "0888784484",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 552
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 552,
+      "email": "",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
+    },
+    {
+      "id": 637,
+      "name": "Lê Thị Ngọc Nương",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ",
+      "unit": "Xã Vĩnh Điều",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945815177",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
       "id": 562,
@@ -7660,5 +7677,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:03:48.377Z"
+  "updatedAt": "2026-12-17T04:05:24.665Z"
 }
