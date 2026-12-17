@@ -5546,9 +5546,9 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 31,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:12:40.815Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-401.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-401.jpg"
     },
     {
       "id": 402,
@@ -5581,14 +5581,14 @@
     {
       "id": 404,
       "name": "Huỳnh Thị Kiều Trang",
-      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Nhơn Hội",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0972979346",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 34,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:12:40.815Z",
       "updatedBy": "Nguyễn Minh Trí",
       "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-404.jpg"
     },
@@ -5602,9 +5602,9 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 35,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:12:40.815Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-405.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-405.jpg"
     },
     {
       "id": 406,
@@ -8561,5 +8561,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:57:38.803Z"
+  "updatedAt": "2026-12-17T07:12:40.815Z"
 }
