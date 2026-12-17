@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 680,
+  "totalContacts": 684,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 614
+      "count": 618
     }
   ],
   "units": [
@@ -274,7 +274,7 @@
     {
       "name": "Xã Hòa Điền",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Xã Hòa Hưng",
@@ -4540,8 +4540,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 528,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:52.914Z",
-      "updatedBy": "Huỳnh Thị Kim Linh"
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-312.jpg"
     },
     {
       "id": 313,
@@ -4554,8 +4555,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 529,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:52.914Z",
-      "updatedBy": "Huỳnh Thị Kim Linh"
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-313.jpg"
     },
     {
       "id": 315,
@@ -4568,8 +4570,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 531,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:52.914Z",
-      "updatedBy": "Huỳnh Thị Kim Linh"
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-315.jpg"
     },
     {
       "id": 623,
@@ -4584,6 +4587,62 @@
       "updatedAt": "2026-12-17T03:53:52.914Z",
       "updatedBy": "Huỳnh Thị Kim Linh",
       "avatar": "assets/avatars/de-xuat-DX-20261217-105225-PNS8T-623.jpg"
+    },
+    {
+      "id": 697,
+      "name": "Nguyễn Văn Nhã",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
+      "unit": "Xã Hòa Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977406099",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-697.jpg"
+    },
+    {
+      "id": 698,
+      "name": "Trần Văn Tài",
+      "title": "Chuyên viên Ủy ban MTTQ xã",
+      "unit": "Xã Hòa Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0819820880",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-698.jpg"
+    },
+    {
+      "id": 699,
+      "name": "Lương Văn Minh",
+      "title": "Chuyên viên Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Hòa Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949898114",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-699.jpg"
+    },
+    {
+      "id": 700,
+      "name": "Nguyễn Thanh Thúy",
+      "title": "Chuyên viên Ủy ban MTTQ xã",
+      "unit": "Xã Hòa Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0915831116",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:13:34.679Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140618-F218H-700.jpg"
     },
     {
       "id": 317,
@@ -8608,5 +8667,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:13:16.160Z"
+  "updatedAt": "2026-12-17T07:13:34.679Z"
 }
