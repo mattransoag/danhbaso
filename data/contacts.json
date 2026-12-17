@@ -3392,8 +3392,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T04:35:01.263Z",
-      "updatedBy": "Lê Thị Quỳnh Như"
+      "updatedAt": "2026-12-17T07:50:36.136Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-144634-FXDOZ-647.jpg"
     },
     {
       "id": 648,
@@ -8977,5 +8978,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:50:22.951Z"
+  "updatedAt": "2026-12-17T07:50:36.136Z"
 }
