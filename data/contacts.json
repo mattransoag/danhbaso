@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 684,
+  "totalContacts": 689,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 618
+      "count": 623
     }
   ],
   "units": [
@@ -144,7 +144,7 @@
     {
       "name": "Xã An Cư",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 10
     },
     {
       "name": "Xã An Minh",
@@ -2583,8 +2583,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0989671871",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 140
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 140,
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-171.jpg"
     },
     {
       "id": 172,
@@ -2594,8 +2597,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0975864674",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 141
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 141,
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-172.jpg"
     },
     {
       "id": 173,
@@ -2605,8 +2611,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949655670",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 142
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 142,
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-173.jpg"
     },
     {
       "id": 174,
@@ -2616,8 +2625,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0852032900",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 143
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 143,
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-174.jpg"
     },
     {
       "id": 175,
@@ -2627,8 +2639,81 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0915194702",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 144
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 144,
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-175.jpg"
+    },
+    {
+      "id": 701,
+      "name": "Bùi Thị Tuyết",
+      "title": "Chuyên viên",
+      "unit": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988877325",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-701.jpg"
+    },
+    {
+      "id": 702,
+      "name": "Huỳnh Thanh Tú",
+      "title": "Chuyên viên",
+      "unit": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0833143144",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-702.jpg"
+    },
+    {
+      "id": 703,
+      "name": "Lữ Thuý",
+      "title": "Chuyên viên",
+      "unit": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0907383968",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-703.jpg"
+    },
+    {
+      "id": 704,
+      "name": "Phạm Thị Tú Oanh",
+      "title": "Chuyên viên",
+      "unit": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918838830",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-704.jpg"
+    },
+    {
+      "id": 705,
+      "name": "Lê Thị Cẩm Hường",
+      "title": "Chuyên viên",
+      "unit": "Xã An Cư",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0388988547",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:22:28.463Z",
+      "updatedBy": "Lê Thị Cẩm Hường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142126-G5753-705.jpg"
     },
     {
       "id": 176,
@@ -8668,5 +8753,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:14:20.307Z"
+  "updatedAt": "2026-12-17T07:22:28.463Z"
 }
