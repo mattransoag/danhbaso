@@ -4526,8 +4526,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 527,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:52.914Z",
-      "updatedBy": "Huỳnh Thị Kim Linh"
+      "updatedAt": "2026-12-17T07:14:07.665Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140714-HKV6R-311.jpg"
     },
     {
       "id": 312,
@@ -8667,5 +8668,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:13:34.679Z"
+  "updatedAt": "2026-12-17T07:14:07.665Z"
 }
