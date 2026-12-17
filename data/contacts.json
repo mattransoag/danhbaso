@@ -7310,7 +7310,7 @@
     {
       "id": 558,
       "name": "Tạ Thị Kim Phấn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Điều, Chủ tịch Hội Liên hiệp Phụ nữ xã Vĩnh Điều",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Vĩnh Điều",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984999275",
@@ -7318,7 +7318,7 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 549,
       "email": "",
-      "updatedAt": "2026-12-17T04:05:24.665Z",
+      "updatedAt": "2026-12-17T04:41:55.661Z",
       "updatedBy": "Nguyễn Thị Mỹ Dung"
     },
     {
@@ -8032,5 +8032,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:35:59.902Z"
+  "updatedAt": "2026-12-17T04:41:55.661Z"
 }
