@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 679,
+  "totalContacts": 680,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 613
+      "count": 614
     }
   ],
   "units": [
@@ -494,7 +494,7 @@
     {
       "name": "Xã Vĩnh Bình",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Vĩnh Điều",
@@ -7787,19 +7787,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919244616",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 301
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 301,
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-551.jpg"
     },
     {
       "id": 552,
-      "name": "Lê Hồng Loan",
+      "name": "Nguyễn Cẩm Tú",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Bình, Chủ tịch Hội Liên hiệp Phụ nữ xã Vĩnh Bình",
       "unit": "Xã Vĩnh Bình",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0942882900",
+      "phone": "0914211552",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 302
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 302,
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-552.jpg"
     },
     {
       "id": 553,
@@ -7809,8 +7815,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918603250",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 303
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 303,
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-553.jpg"
     },
     {
       "id": 554,
@@ -7820,8 +7829,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0979971123",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 304
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 304,
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-554.jpg"
     },
     {
       "id": 555,
@@ -7831,8 +7843,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946001309",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 305
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 305,
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-555.jpg"
+    },
+    {
+      "id": 696,
+      "name": "Hứa Hữu Thịnh",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ Việt Nam tỉnh An Giang",
+      "unit": "Xã Vĩnh Bình",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0943555344",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:13:16.160Z",
+      "updatedBy": "Lý Kim Qúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140343-KW98F-696.jpg"
     },
     {
       "id": 557,
@@ -8579,5 +8608,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:12:55.222Z"
+  "updatedAt": "2026-12-17T07:13:16.160Z"
 }
