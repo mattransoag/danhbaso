@@ -81,7 +81,9 @@
       "X-GitHub-Api-Version": "2022-11-28"
     };
     if (options.body) headers["Content-Type"] = "application/json";
-    return fetch(API + path, {
+    var readOnly = !options.method || options.method === "GET";
+    var authAtStart = token;
+    function request(attempt) { return fetch(API + path, {
       cache: "no-store",
       method: options.method || "GET",
       headers: headers,
@@ -97,7 +99,13 @@
         }
         return json;
       });
-    });
+    }).catch(function(err) {
+      if (readOnly && attempt === 0 && token === authAtStart && (err instanceof TypeError || [502,503,504].indexOf(err.status) >= 0)) {
+        return new Promise(function(resolve){setTimeout(resolve,1200);}).then(function(){if(token !== authAtStart) throw new Error("Phiên đã thay đổi.");return request(1);});
+      }
+      throw err;
+    }); }
+    return request(0);
   }
   function contentsPath(path) {
     return "/repos/" + OWNER + "/" + REPO + "/contents/" + path.split("/").map(encodeURIComponent).join("/");
@@ -524,7 +532,9 @@
   function clearProposalCache() {
     try { sessionStorage.removeItem(PROPOSAL_CACHE_KEY); } catch (e) { /* bỏ qua */ }
   }
-  function proposalApi(action, extra) {
+  function proposalApi(action, extra, attempt) {
+    attempt = attempt || 0;
+    var authAtStart = token;
     var endpoint = proposalEndpoint();
     if (!endpoint) {
       return Promise.reject(new Error("Chưa cấu hình địa chỉ dịch vụ đề xuất trong assets/update-config.js (xem README)."));
@@ -537,13 +547,21 @@
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(body),
       signal: controller ? controller.signal : undefined
-    }).then(function (r) { return r.json(); }).then(function (res) {
+    }).then(function (r) {
+      if(!r.ok){var e=new Error("Dịch vụ đề xuất phản hồi HTTP "+r.status);e.status=r.status;throw e;}
+      return r.json();
+    }).then(function (res) {
       if (!res || !res.ok) throw new Error((res && res.message) || "Dịch vụ đề xuất chưa xác nhận.");
       return res;
     }).catch(function (err) {
-      if (err && err.name === "AbortError") {
-        throw new Error("Dịch vụ đề xuất phản hồi quá chậm. Anh tải lại danh sách chờ duyệt để kiểm tra trạng thái trước khi bấm lại, tránh xử lý trùng.");
+      if (timer) clearTimeout(timer);
+      var transient = err && (err.name === "AbortError" || err instanceof TypeError || err instanceof SyntaxError || [502,503,504].indexOf(err.status)>=0);
+      if(action === "adminList" && attempt === 0 && transient && token===authAtStart){
+        setStatus("proposalStatus","Kết nối gián đoạn. Đang tự thử tải lại danh sách…");
+        return new Promise(function(resolve){setTimeout(resolve,1500);}).then(function(){if(token!==authAtStart)throw new Error("Phiên đã thay đổi.");return proposalApi(action,extra,1);});
       }
+      if(transient && action!=="adminList") throw new Error("Kết nối gián đoạn; thao tác có thể đã lưu. Hãy hủy hộp thoại và tải lại danh sách để kiểm tra trước khi thử lại.");
+      if (err && err.name === "AbortError") throw new Error("Dịch vụ đề xuất phản hồi quá chậm.");
       throw err;
     }).then(function (res) {
       if (timer) clearTimeout(timer);
@@ -562,7 +580,10 @@
     var badge = $("proposalCount");
     badge.hidden = !proposals.length;
     badge.textContent = proposals.length + " chờ duyệt";
+    var descriptions = Object.create(null);
+    proposals.forEach(function(p){var key=p.unit+"|"+String(p.changes||"").trim();descriptions[key]=(descriptions[key]||0)+1;});
     $("proposalList").innerHTML = proposals.map(function (pr) {
+      var similar=descriptions[pr.unit+"|"+String(pr.changes||"").trim()]>1;
       var processing = String(processingProposalId) === String(pr.id);
       var approveLabel = processing && processingAction === "approve"
         ? '<span class="spinner" aria-hidden="true"></span>Đang duyệt…'
@@ -575,6 +596,7 @@
         "<h3>" + esc(pr.unit) + "</h3>" +
         '<p class="meta">Người gửi: <b>' + esc(pr.senderName) + "</b> · " + esc(pr.senderPhone) +
         " · Gửi lúc " + esc(fmtTime(pr.submittedAt)) + " · Mã " + esc(pr.id) + "</p>" +
+        (similar ? '<p class="hint" role="note">⚠ Có đề xuất cùng mô tả; kiểm tra trước khi duyệt để tránh trùng.</p>' : "") +
         "<pre>" + esc(pr.changes || "(không có mô tả thay đổi)") + "</pre>" +
         '<div class="proposal-actions">' +
         '<button type="button" class="save" data-approve="' + esc(pr.id) + '"' +
@@ -682,7 +704,10 @@
       var slowTimer = setTimeout(function () {
         setProgress("Vẫn đang xử lý, anh chờ thêm và không bấm lại. Xong hệ thống sẽ báo ngay tại đây.");
       }, 5000);
-      return proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note })
+      return Promise.resolve(proposalPromise).then(function(){
+        if(!proposals.some(function(x){return x.id===id;}))throw new Error("Đề xuất không còn trong danh sách chờ. Vui lòng hủy và tải lại.");
+        return proposalApi(approve ? "adminApprove" : "adminReject", { proposalId: id, note: note });
+      })
         .then(function (res) {
           clearTimeout(slowTimer);
           proposals = proposals.filter(function (x) { return x.id !== id; });
@@ -692,7 +717,7 @@
           renderProposals();
           setStatus("proposalStatus", esc(res.message || "Đã xử lý đề xuất.") +
             (approve ? ' <a href="' + PAGES_URL + '" target="_blank" rel="noopener">Mở trang danh bạ</a> (GitHub Pages thường cập nhật sau vài phút).' : "") +
-            (approve && !patched && isDirty() ? " Danh sách liên hệ trên màn hình giữ nguyên vì đang có sửa dở; bấm Tải bản mới nhất khi sẵn sàng." : ""), "ok");
+            (approve && !patched ? " Danh sách liên hệ đang hiện được giữ nguyên; bấm Tải bản mới nhất khi không còn sửa dở." : ""), "ok");
           setProgress(approve ? "Đã duyệt và đưa lên danh bạ." : "Đã từ chối đề xuất.");
           scheduleProposalRefresh();
           return res;
@@ -700,6 +725,7 @@
         .catch(function (err) {
           clearTimeout(slowTimer);
           setStatus("proposalStatus", "Chưa xử lý được: " + esc(err.message), "err");
+          scheduleProposalRefresh();
           throw err;
         })
         .then(function (res) {
