@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 652,
+  "totalContacts": 661,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 586
+      "count": 595
     }
   ],
   "units": [
@@ -214,7 +214,7 @@
     {
       "name": "Xã Chợ Mới",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 14
     },
     {
       "name": "Xã Chợ Vàm",
@@ -3489,14 +3489,17 @@
     },
     {
       "id": 249,
-      "name": "Nguyễn Văn Thì",
+      "name": "Lưu Minh Tuấn",
       "title": "Chủ tịch Ủy ban MTTQ xã Chợ Mới",
       "unit": "Xã Chợ Mới",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0918584599",
+      "phone": "0918065253",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 217
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 217,
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-249.jpg"
     },
     {
       "id": 250,
@@ -3506,19 +3509,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917222447",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 218
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 218,
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-250.jpg"
     },
     {
       "id": 251,
-      "name": "Phạm Văn Dương",
+      "name": "Trần Phước Lĩnh",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Chợ Mới, Chủ tịch Hội Nông dân xã Chợ Mới",
       "unit": "Xã Chợ Mới",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0916665577",
+      "phone": "0919627639",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 219
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 219,
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-251.jpg"
     },
     {
       "id": 252,
@@ -3528,8 +3537,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0974662303",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 220
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 220,
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-252.jpg"
     },
     {
       "id": 253,
@@ -3539,8 +3551,137 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949494339",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 221
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 221,
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-253.jpg"
+    },
+    {
+      "id": 667,
+      "name": "Đặng Thị Kim Xuyến",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918550678",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-667.jpg"
+    },
+    {
+      "id": 668,
+      "name": "Trần Thị Hoa Liễu",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917243392",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-668.jpg"
+    },
+    {
+      "id": 669,
+      "name": "Nguyễn Thị Phương Trang",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918956462",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-669.jpg"
+    },
+    {
+      "id": 670,
+      "name": "Nguyễn Nhị Hoàng Anh",
+      "title": "Phó Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0836166699",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-670.jpg"
+    },
+    {
+      "id": 671,
+      "name": "Nguyễn Hồng Tuyền",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919460404",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-671.jpg"
+    },
+    {
+      "id": 672,
+      "name": "Nguyễn Thị Mỹ Lương",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ xã",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949405322",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-672.jpg"
+    },
+    {
+      "id": 673,
+      "name": "Võ Trường Giang",
+      "title": "Phó Bí thư Đoàn Thanh niên xã",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947766900",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-673.jpg"
+    },
+    {
+      "id": 674,
+      "name": "Nguyễn Thanh Điền",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0985477727",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-674.jpg"
+    },
+    {
+      "id": 675,
+      "name": "Nguyễn Tấn Lộc",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh xã",
+      "unit": "Xã Chợ Mới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0944990080",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:44:41.158Z",
+      "updatedBy": "Nguyễn Thị Phương Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113955-GU2HM-675.jpg"
     },
     {
       "id": 254,
@@ -8097,5 +8238,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:42:07.753Z"
+  "updatedAt": "2026-12-17T04:44:41.158Z"
 }
