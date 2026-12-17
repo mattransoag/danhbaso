@@ -24,7 +24,7 @@ var PROPOSAL_HEADERS = ['Mã đề xuất', 'Thời gian gửi', 'Trạng thái'
   'BaseHash', 'Người duyệt', 'Thời gian duyệt', 'Ghi chú duyệt'];
 
 function doGet() {
-  return jsonOut_({ ok: true, version: '2026-12-17.2', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
+  return jsonOut_({ ok: true, version: '2026-12-17.3', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
 }
 
 function doPost(e) {
@@ -70,14 +70,18 @@ function submitProposal_(payload) {
   if (payload.baseHash && payload.baseHash !== baseHash) {
     throw new Error('Danh bạ đơn vị vừa được cập nhật. Tải lại form để xem bản mới nhất rồi gửi lại.');
   }
+  var ids = {};
+  contacts.forEach(function(c){ if(c.id && ids[c.id]) throw new Error('Mã liên hệ trùng trong đề xuất.'); if(c.id) ids[c.id]=true; });
   var changes = diffLines_(oldUnit, contacts);
   if (!changes.length) throw new Error('Chưa có thay đổi nào so với danh bạ hiện tại.');
 
+  var sheet = proposalSheet_();
+  var duplicate = findDuplicateProposal_(sheet, unit, baseHash, contacts);
+  if (duplicate) return {ok:true, proposalId:duplicate.id, status:'pending', unit:unit, message:'Đề xuất giống nội dung đang chờ duyệt. Hệ thống giữ mã đề xuất '+duplicate.id+', không tạo bản trùng.'};
   var proposalId = 'DX-' + Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyyMMdd-HHmmss') +
     '-' + Math.random().toString(36).slice(2, 7).toUpperCase();
-  var sheet = proposalSheet_();
   appendTextRow_(sheet, [proposalId, new Date(), 'Chờ duyệt', unit, senderName,
-    senderPhone, changes.join('\n'), JSON.stringify(contacts), baseHash, '', '', '']);
+    senderPhone, changes.join('\n'), JSON.stringify({contacts:contacts, base:oldUnit}), baseHash, '', '', '']);
   return {
     ok: true, proposalId: proposalId, status: 'pending', unit: unit,
     message: 'Đã gửi đề xuất cập nhật ' + unit + ', chờ MTTQ tỉnh duyệt.'
@@ -100,11 +104,11 @@ function adminList_(payload) {
 function adminApprove_(payload) {
   var admin = verifyAdmin_(payload.adminToken);
   var found = findProposal_(payload.proposalId);
-  if (found.proposal.status !== 'Chờ duyệt') {
-    throw new Error('Đề xuất này đã được xử lý (' + found.proposal.status + ').');
-  }
+  if (found.proposal.status === 'Đã duyệt') return {ok:true, status:'approved', proposalId:found.proposal.id, unit:found.proposal.unit, message:'Đề xuất đã được duyệt trước đó; không ghi lại dữ liệu.'};
+  if (found.proposal.status !== 'Chờ duyệt') throw new Error('Đề xuất này đã được xử lý (' + found.proposal.status + ').');
   var unit = found.proposal.unit;
-  var contacts = validateContacts_(JSON.parse(found.proposal.contactsJson || '[]'));
+  var draft = proposalData_(found.proposal.contactsJson);
+  var contacts = validateContacts_(draft.contacts);
 
   var token = getToken_();
   // Đọc song song hai file dữ liệu để lấy nội dung + sha trong một lượt chờ.
@@ -113,9 +117,18 @@ function adminApprove_(payload) {
   var data = JSON.parse(file.text);
   var oldUnit = unitContacts_(data, unit);
   if (!oldUnit) throw new Error('Đơn vị không còn trong danh bạ cấp xã.');
-  if (found.proposal.baseHash && found.proposal.baseHash !== hashText_(snapshot_(oldUnit))) {
-    throw new Error('Danh bạ ' + unit + ' đã thay đổi sau khi xã gửi đề xuất. ' +
-      'Chưa duyệt để tránh ghi đè; đề nghị xã tải lại form và gửi đề xuất mới.');
+  if (proposalMatchesUnit_(contacts, oldUnit, found.proposal.id)) {
+    // Lượt ghi trước có thể thành công nhưng cập nhật trạng thái Sheet thất bại.
+    // Không ghi lại JSON; chỉ đồng bộ bản dự phòng nếu cần và hoàn tất trạng thái.
+    var fallback = 'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n';
+    if (jsFile.text !== fallback) githubPutFile_('assets/contacts-data.js', fallback, jsFile.sha, 'Đồng bộ bản dự phòng danh bạ', token);
+    updateProposalRow_(found.sheet, found.row, 'Đã duyệt', admin.login, 'Đối chiếu dữ liệu: nội dung đã có trên danh bạ; không ghi trùng.');
+    return {ok:true, proposalId:found.proposal.id, status:'approved', unit:unit, totalContacts:data.totalContacts, unitContacts:oldUnit, message:'Nội dung đã có trên danh bạ; đã đồng bộ trạng thái, không ghi trùng.'};
+  }
+  if (draft.base && hashText_(snapshot_(draft.base)) === found.proposal.baseHash) {
+    contacts = mergeProposalContacts_(draft.base, contacts, oldUnit, found.proposal.id);
+  } else if (!found.proposal.baseHash || found.proposal.baseHash !== hashText_(snapshot_(oldUnit))) {
+    throw new Error('Danh bạ ' + unit + ' đã thay đổi sau khi xã gửi đề xuất cũ. Không có bản gốc để gộp an toàn; đề nghị kiểm tra hoặc gửi lại.');
   }
 
   var oldById = {};
@@ -126,6 +139,7 @@ function adminApprove_(payload) {
   var now = new Date().toISOString();
   var newUnit = contacts.map(function (c) {
     var old = c.id ? oldById[c.id] : null;
+    if (old && !c.avatarData && sameProposalFields_(old, c)) return old;
     var item = old ? Object.assign({}, old) : {};
     item.id = old ? old.id : ++maxId;
     item.name = c.name; item.title = c.title;
@@ -333,7 +347,7 @@ function cleanAvatarData_(v) {
 }
 function avatarPreviews_(contactsJson) {
   try {
-    return JSON.parse(contactsJson || '[]').filter(function (c) { return c.avatarData; })
+    return proposalData_(contactsJson).contacts.filter(function (c) { return c.avatarData; })
       .map(function (c) { return { name: cleanText_(c.name, 120), avatarData: cleanAvatarData_(c.avatarData) }; });
   } catch (e) { return []; }
 }
@@ -374,21 +388,87 @@ function validateContacts_(contactsIn) {
   });
 }
 
-function readSubmitUnit_(unit, expectedHash) {
-  // Dữ liệu công khai: không truyền token và không gọi API ghi khi gửi đề xuất.
-  var urls = ['https://mattransoag.github.io/danhbaso/data/contacts.json',
-    'https://raw.githubusercontent.com/mattransoag/danhbaso/main/data/contacts.json'];
-  for (var i = 0; i < urls.length; i++) {
+
+function proposalData_(text) {
+  var value = JSON.parse(text || '[]');
+  return Array.isArray(value) ? {contacts:value, base:null} : value;
+}
+function proposalFields_(c) {
+  return [cleanText_(c.name,120), cleanText_(c.title,300), cleanPhone_(c.phone),
+    cleanText_(c.email,160), cleanText_(c.note,500)];
+}
+function sameProposalFields_(a,b) {
+  return JSON.stringify(proposalFields_(a)) === JSON.stringify(proposalFields_(b));
+}
+function proposalAvatarPath_(id,c) {
+  return 'assets/avatars/de-xuat-' + id + '-' + c.id + '.jpg';
+}
+function proposalMatchesUnit_(draft, latest, id) {
+  if (draft.length !== latest.length) return false;
+  var used = {};
+  return draft.every(function(c) {
+    var matches = latest.filter(function(r) {
+      return !used[r.id] && (!c.id || String(c.id) === String(r.id)) &&
+        sameProposalFields_(c,r) && (!c.avatarData || r.avatar === proposalAvatarPath_(id,r));
+    });
+    if (matches.length !== 1) return false;
+    used[matches[0].id] = true;
+    return true;
+  });
+}
+function findDuplicateProposal_(sheet, unit, baseHash, contacts) {
+  var last = sheet.getLastRow();
+  if (last < 2) return null;
+  var rows = sheet.getRange(2,1,last-1,9).getValues();
+  var target = JSON.stringify(contacts);
+  for (var i=rows.length-1; i>=0; i--) {
+    var p = proposalFromRow_(rows[i],i+2);
+    if (p.status !== 'Chờ duyệt' || p.unit !== unit || p.baseHash !== baseHash) continue;
     try {
-      var response = UrlFetchApp.fetch(urls[i], {muteHttpExceptions: true});
-      if (response.getResponseCode() !== 200) continue;
-      var data = JSON.parse(response.getContentText());
-      if (!Array.isArray(data.contacts) || !Array.isArray(data.units)) continue;
-      var oldUnit = unitContacts_(data, unit);
-      if (oldUnit && (!expectedHash || hashText_(snapshot_(oldUnit)) === expectedHash)) return oldUnit;
-    } catch (ignore) {}
+      var existing = validateContacts_(proposalData_(restoreChunks_(sheet,p).contactsJson).contacts);
+      if (JSON.stringify(existing) === target) return p;
+    } catch(ignore) {}
   }
-  // Dữ liệu có thể chưa đồng bộ Pages: đọc GitHub trực tiếp trước khi từ chối.
+  return null;
+}
+// Chỉ gộp những liên hệ xã thực sự sửa; không thay đổi người khác.
+function mergeProposalContacts_(base, draft, latest, proposalId) {
+  var b={}, d={}, r={}, result=[], conflicts=[];
+  base.forEach(function(c){b[String(c.id)]=c;});
+  latest.forEach(function(c){r[String(c.id)]=c;});
+  draft.forEach(function(c){if(c.id){if(d[String(c.id)]) throw new Error('Mã liên hệ trùng.');d[String(c.id)]=c;}});
+  function remoteDraft(c){return Object.assign({},c,{avatarData:''});}
+  latest.forEach(function(cur) {
+    var key=String(cur.id), prev=b[key], wanted=d[key];
+    if (!prev) {result.push(remoteDraft(cur));return;}
+    if (!wanted) {
+      if (!sameProposalFields_(prev,cur) || (prev.avatar||'') !== (cur.avatar||'')) conflicts.push(cur.name);
+      return;
+    }
+    if (sameProposalFields_(prev,wanted) && !wanted.avatarData) {result.push(remoteDraft(cur));return;}
+    var textSafe=sameProposalFields_(prev,cur)||sameProposalFields_(wanted,cur);
+    var photoSafe=!wanted.avatarData || (prev.avatar||'')===(cur.avatar||'') || cur.avatar===proposalAvatarPath_(proposalId,cur);
+    if (!textSafe || !photoSafe) {conflicts.push(cur.name);return;}
+    result.push(Object.assign({},wanted,{id:cur.id,avatarData:cur.avatar===proposalAvatarPath_(proposalId,cur)?'':wanted.avatarData}));
+  });
+  draft.forEach(function(c) {
+    var key=String(c.id);
+    if(c.id && b[key]) {
+      if(!r[key] && (!sameProposalFields_(b[key],c)||c.avatarData)) conflicts.push(c.name);
+      return;
+    }
+    if(c.id) {conflicts.push(c.name);return;}
+    var existing=latest.filter(function(x){return !b[String(x.id)] && sameProposalFields_(x,c);});
+    if(existing.length===1 && (!c.avatarData || existing[0].avatar===proposalAvatarPath_(proposalId,existing[0]))) return;
+    if(existing.length || latest.some(function(x){return !b[String(x.id)] && (cleanPhone_(x.phone)===c.phone || cleanText_(x.name,120)===c.name);})) {conflicts.push(c.name);return;}
+    result.push(c);
+  });
+  if(conflicts.length) throw new Error('Xung đột ở liên hệ: '+conflicts.join(', ')+'. Kiểm tra lại để tránh ghi đè.');
+  if(!result.length) throw new Error('Không thể xóa toàn bộ danh bạ đơn vị.');
+  return result;
+}
+
+function readSubmitUnit_(unit, expectedHash) {
   return unitContacts_(readContactsData_(getToken_()), unit);
 }
 
