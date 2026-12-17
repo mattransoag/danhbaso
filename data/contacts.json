@@ -8575,14 +8575,17 @@
     },
     {
       "id": 594,
-      "name": "Phan Thị Xuân Mai",
-      "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Thạnh Trung",
+      "name": "Nguyễn Thị Kim Thanh",
+      "title": "Phó Chủ tịch Chuyên trách Ủy ban MTTQ xã Vĩnh Thạnh Trung",
       "unit": "Xã Vĩnh Thạnh Trung",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0983394466",
+      "phone": "0988891319",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 120
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 120,
+      "email": "thanhnguyenmttqvtt@gmail.com",
+      "updatedAt": "2026-12-17T07:41:57.555Z",
+      "updatedBy": "Nguyễn Thị Kim Thanh"
     },
     {
       "id": 595,
@@ -8877,5 +8880,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:41:21.920Z"
+  "updatedAt": "2026-12-17T07:41:57.555Z"
 }
