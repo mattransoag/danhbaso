@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 619,
+  "totalContacts": 618,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 553
+      "count": 552
     }
   ],
   "units": [
@@ -274,7 +274,7 @@
     {
       "name": "Xã Hòa Điền",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Xã Hòa Hưng",
@@ -4012,8 +4012,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944944383",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 527
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 527,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:52.914Z",
+      "updatedBy": "Huỳnh Thị Kim Linh"
     },
     {
       "id": 312,
@@ -4023,8 +4026,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0978303100",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 528
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 528,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:52.914Z",
+      "updatedBy": "Huỳnh Thị Kim Linh"
     },
     {
       "id": 313,
@@ -4034,19 +4040,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917488915",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 529
-    },
-    {
-      "id": 314,
-      "name": "Huỳnh Văn Vĩnh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Hòa Điền, Chủ tịch Hội Cựu chiến binh xã Hòa Điền",
-      "unit": "Xã Hòa Điền",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0942385581",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 530
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 529,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:52.914Z",
+      "updatedBy": "Huỳnh Thị Kim Linh"
     },
     {
       "id": 315,
@@ -4056,19 +4054,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911736222",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 531
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 531,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:52.914Z",
+      "updatedBy": "Huỳnh Thị Kim Linh"
     },
     {
-      "id": 316,
-      "name": "Lương Thị Tố Trinh",
-      "title": "VP Ủy ban MTTQ xã Hòa Điền",
+      "id": 623,
+      "name": "Huỳnh Thị Kim Linh",
+      "title": "Chuyên viên Văn thư - Lưu trữ",
       "unit": "Xã Hòa Điền",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0917267418",
+      "phone": "0919643205",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 532
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:53:52.914Z",
+      "updatedBy": "Huỳnh Thị Kim Linh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-105225-PNS8T-623.jpg"
     },
     {
       "id": 317,
@@ -7421,5 +7425,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:53:28.353Z"
+  "updatedAt": "2026-12-17T03:53:52.914Z"
 }
