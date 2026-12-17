@@ -5708,9 +5708,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 30,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-400.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-400.jpg",
+      "email": "vvminh.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 401,
@@ -5722,9 +5723,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 31,
-      "updatedAt": "2026-12-17T07:12:40.815Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-401.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-401.jpg",
+      "email": "htsi.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 402,
@@ -5736,9 +5738,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 32,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-402.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-402.jpg",
+      "email": "dtvui.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 403,
@@ -5750,23 +5753,25 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 33,
-      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-403.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-403.jpg",
+      "email": "lvkhom.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 404,
       "name": "Huỳnh Thị Kiều Trang",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Nhơn Hội",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0972979346",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 34,
-      "updatedAt": "2026-12-17T07:12:40.815Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-404.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-404.jpg",
+      "email": "htktrang.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 405,
@@ -5778,9 +5783,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 35,
-      "updatedAt": "2026-12-17T07:12:40.815Z",
+      "updatedAt": "2026-12-17T07:50:07.715Z",
       "updatedBy": "Nguyễn Minh Trí",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-405.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140038-FUCYU-405.jpg",
+      "email": "nmtri.nhonhoi@angiang.gov.vn"
     },
     {
       "id": 406,
@@ -8880,5 +8886,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:49:53.721Z"
+  "updatedAt": "2026-12-17T07:50:07.715Z"
 }
