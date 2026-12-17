@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 712,
+  "totalContacts": 714,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 646
+      "count": 648
     }
   ],
   "units": [
@@ -524,7 +524,7 @@
     {
       "name": "Xã Vĩnh Hòa Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Xã Vĩnh Phong",
@@ -8782,68 +8782,118 @@
     {
       "id": 583,
       "name": "Tạ Thúy Hoài",
-      "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa Hưng",
+      "title": "Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Vĩnh Hòa Hưng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0814495577",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 405
-    },
-    {
-      "id": 584,
-      "name": "Cao Thị Mộng Thùy",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa Hưng, Chủ tịch Hội Liên hiệp Phụ nữ xã Vĩnh Hòa Hưng",
-      "unit": "Xã Vĩnh Hòa Hưng",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0946777475",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 406
-    },
-    {
-      "id": 585,
-      "name": "Trần Quốc Nghiệp",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa Hưng, Chủ tịch Hội Nông dân xã Vĩnh Hòa Hưng",
-      "unit": "Xã Vĩnh Hòa Hưng",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0815116644",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 407
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 405,
+      "email": "tthoai.vhoahung@angiang.gov.vn",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-583.jpg"
     },
     {
       "id": 586,
       "name": "Lâm Trung Kiên",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa Hưng, Chủ tịch Hội Cựu chiến binh xã Vĩnh Hòa Hưng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã Vĩnh Hòa Hưng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949372573",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 408
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 408,
+      "email": "ltkien.vhoahung@angiang.gov.vn",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-586.jpg"
     },
     {
       "id": 587,
       "name": "Dương Thị Bích Huyền",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hòa Hưng, Bí thư Đoàn Thanh niên xã Vĩnh Hòa Hưng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Bí thư Đoàn Thanh niên xã",
       "unit": "Xã Vĩnh Hòa Hưng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0983764804",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 409
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 409,
+      "email": "dtbquyen.vhoahung@angiang.gov.vn",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-587.jpg"
     },
     {
       "id": 588,
       "name": "Nguyễn Văn Bình",
-      "title": "VP Ủy ban MTTQ xã Vĩnh Hòa Hưng",
+      "title": "Chuyên viên",
       "unit": "Xã Vĩnh Hòa Hưng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946169404",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 410
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 410,
+      "email": "nvbinh.vhoahung@angiang.gov.vn",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-588.jpg"
+    },
+    {
+      "id": 732,
+      "name": "Đỗ Văn Mới",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949354356",
+      "email": "dvmoi.vhoahung@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-732.jpg"
+    },
+    {
+      "id": 733,
+      "name": "Nguyễn Văn Còn",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0857918840",
+      "email": "nvcon.vhoahung@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-733.jpg"
+    },
+    {
+      "id": 734,
+      "name": "Châu Văn Tiên",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919777475",
+      "email": "cvtien.vhoahung@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-734.jpg"
+    },
+    {
+      "id": 735,
+      "name": "Nguyễn Ngọc Diễm",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hòa Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0933172493",
+      "email": "nndiem.vhoahung@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:13.454Z",
+      "updatedBy": "Đỗ Văn Mới",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154923-GD6QD-735.jpg"
     },
     {
       "id": 589,
@@ -9232,5 +9282,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:48:21.978Z"
+  "updatedAt": "2026-12-17T09:18:13.454Z"
 }
