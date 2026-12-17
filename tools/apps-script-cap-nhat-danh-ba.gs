@@ -24,7 +24,7 @@ var PROPOSAL_HEADERS = ['Mã đề xuất', 'Thời gian gửi', 'Trạng thái'
   'BaseHash', 'Người duyệt', 'Thời gian duyệt', 'Ghi chú duyệt'];
 
 function doGet() {
-  return jsonOut_({ ok: true, version: '2026-12-17.4', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
+  return jsonOut_({ ok: true, version: '2026-12-17.5', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
 }
 
 function doPost(e) {
@@ -142,7 +142,9 @@ function adminApprove_(payload) {
     if (!base) throw new Error('Danh bạ ' + unit + ' đã thay đổi. Không xác minh được bản gốc của đề xuất cũ; cần kiểm tra hoặc gửi lại. Không có dữ liệu nào được ghi.');
     contacts = mergeProposalContacts_(base, contacts, oldUnit, found.proposal.id, warnings);
   }
-  var warningText = warnings.length ? ' Bỏ qua mục trùng: ' + warnings.join('; ') + '.' : '';
+  // So sánh ảnh JPEG theo byte trước khi ghi; không tạo file mới nếu giống ảnh hiện tại.
+  skipIdenticalAvatars_(contacts, oldUnit, token, warnings);
+  var warningText = warnings.length ? ' Lưu ý khi duyệt: ' + warnings.join('; ') + '.' : '';
   if (proposalMatchesUnit_(contacts, oldUnit, found.proposal.id)) {
     var fallback = 'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n';
     if (jsFile.text !== fallback) githubPutFile_('assets/contacts-data.js', fallback, jsFile.sha, 'Đồng bộ bản dự phòng danh bạ', token);
@@ -372,11 +374,35 @@ function avatarPreviews_(contactsJson) {
   } catch (e) { return []; }
 }
 function messageAvatar_(unit) { return 'Ảnh chân dung đề xuất cấp xã ' + unit + ' đã duyệt'; }
+// Chỉ đọc file ảnh tương đối thuộc thư mục ảnh của chính repo.
+function githubAvatarFile_(path, token) {
+  if (!/^assets\/avatars\/[A-Za-z0-9_.-]+$/.test(String(path || ''))) return null;
+  var req = githubFileRequest_(path, token);
+  var res = UrlFetchApp.fetch(req.url, req);
+  if (res.getResponseCode() === 404) return null;
+  if (res.getResponseCode() !== 200) throw new Error('Không đối chiếu được ảnh trên GitHub (' + res.getResponseCode() + ').');
+  var body = JSON.parse(res.getContentText());
+  return {sha: body.sha, base64: String(body.content || '').replace(/\s/g, '')};
+}
+function skipIdenticalAvatars_(contacts, latest, token, warnings) {
+  var byId = Object.create(null);
+  latest.forEach(function(c){byId[String(c.id)] = c;});
+  contacts.forEach(function(c) {
+    if (!c.id || !c.avatarData) return;
+    var current = byId[String(c.id)];
+    if (!current || !current.avatar) return;
+    var file = githubAvatarFile_(current.avatar, token);
+    if (file && file.base64 && file.base64 === c.avatarData.split(',')[1]) {
+      c.avatarData = '';
+      warnings.push(c.name + ' (ảnh giống hiện tại; không ghi trùng)');
+    }
+  });
+}
 function githubPutBase64_(path, base64, message, token) {
-  var sha = '';
-  try { sha = githubGetFile_(path, token).sha; } catch (e) {}
+  var file = githubAvatarFile_(path, token);
+  if (file && file.base64 === base64) return; // thử lại sau lượt ghi dở: không ghi trùng
   var body = { message: message, content: base64, branch: BRANCH };
-  if (sha) body.sha = sha;
+  if (file && file.sha) body.sha = file.sha;
   var res = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/contents/' + path, {
     method: 'put', contentType: 'application/json', headers: githubHeaders_(token),
     payload: JSON.stringify(body), muteHttpExceptions: true
@@ -478,13 +504,16 @@ function appendProposalContact_(out, incoming, proposalId, legacyAddOnly, warnin
   }
   var existing = matches[0];
   // Theo quy tắc quản trị: đúng họ tên + SĐT thì đã có người này.
-  // Không cập nhật thông tin/ảnh của người đã có bằng một thao tác "Thêm".
+  // Giữ thông tin người đã có; chỉ bổ sung ảnh nếu hồ sơ còn thiếu ảnh.
   // Hai dòng mới trùng nhau nhưng khác nội dung cần kiểm tra lại.
   if (!existing.id && (!sameProposalFields_(existing,incoming) ||
       (existing.avatarData||'') !== (incoming.avatarData||''))) {
     conflicts.push(incoming.name + ' (hai mục thêm trùng nhưng thông tin khác)'); return;
   }
-  if (warnings) warnings.push(incoming.name + ' (đã có; giữ bản hiện tại)');
+  if (existing.id && !existing.avatar && !existing.avatarData && incoming.avatarData) {
+    existing.avatarData = incoming.avatarData;
+    if (warnings) warnings.push(incoming.name + ' (đã có hồ sơ; chỉ bổ sung ảnh còn thiếu)');
+  } else if (warnings) warnings.push(incoming.name + ' (đã có; giữ bản hiện tại)');
 }
 function legacyAddOnly_(draft, storedChanges) {
   var additions = draft.filter(function(c){return !c.id;});
@@ -558,11 +587,22 @@ function mergeProposalContacts_(base, draft, latest, proposalId, warnings) {
       if(curFields[i]!==oldFields[i] && curFields[i]!==wantedFields[i]) changed.push(field);
       else merged[field]=wanted[field];
     });
-    if (wanted.avatarData && cur.avatar!==proposalAvatarPath_(proposalId,cur)) {
-      if ((prev.avatar||'')!==(cur.avatar||'')) changed.push('ảnh');
-      else merged.avatarData=wanted.avatarData;
-    }
     if(changed.length) {conflicts.push(cur.name+' ('+changed.join(', ')+')');return;}
+    // Ảnh là trường độc lập: chỉ giữ lại ảnh đã cập nhật sau khi xã gửi;
+    // không chặn các thay đổi hợp lệ khác trong đề xuất.
+    if (wanted.avatarData && cur.avatar!==proposalAvatarPath_(proposalId,cur)) {
+      if (!sameIdentity_(merged,wanted)) {
+        if (warnings) warnings.push(cur.name+' (khác thông tin định danh; bỏ qua ảnh đề xuất)');
+      } else if (!cur.avatar || (prev.avatar||'')===(cur.avatar||'')) {
+        merged.avatarData=wanted.avatarData;
+      } else if (!sameIdentity_(cur,merged)) {
+        // Không gắn ảnh cũ của một người vào hồ sơ đã đổi danh tính.
+        if (warnings) warnings.push(cur.name+' (ảnh và định danh đã thay đổi; giữ nguyên hồ sơ này để kiểm tra riêng)');
+        result.push(remoteProposalContact_(cur)); return;
+      } else {
+        if (warnings) warnings.push(cur.name+' (ảnh đã cập nhật sau khi gửi; giữ ảnh hiện tại)');
+      }
+    }
     result.push(merged);
   });
   draft.forEach(function(c) {
@@ -762,6 +802,28 @@ function testSafeProposalMerge() {
   assert(mergeProposalContacts_([a],[a,c,c],[a],'DX-TEST',[]).length===2,'chống trùng trong một đề xuất');
   assert(JSON.stringify(latest)===JSON.stringify([a,b]),'không sửa mảng đầu vào');
   assert(mergeProposalContacts_([a],[a,c],[a,duplicate],'DX-TEST',[]).length===2,'đề xuất mới cũng bỏ qua người đã có');
-  Logger.log('PASS: 11 kiểm thử an toàn; không truy cập dữ liệu thật.');
+  // Kiểm thử ảnh trên dữ liệu giả, không gọi GitHub.
+  var photo = 'data:image/jpeg;base64,AAAA', oldPhoto=Object.assign({},a,{avatar:'assets/avatars/old.jpg'});
+  var newPhoto=Object.assign({},a,{avatar:'assets/avatars/new.jpg'});
+  var photoDraft=Object.assign({},a,{avatarData:photo,title:'Chức vụ mới'});
+  warn=[];
+  merged=mergeProposalContacts_([oldPhoto],[photoDraft],[newPhoto,b],'DX-TEST',warn);
+  assert(merged.length===2 && merged[0].avatar===newPhoto.avatar && !merged[0].avatarData && merged[0].title==='Chức vụ mới' && warn.length===1,'giữ ảnh mới nhất, vẫn cập nhật chức vụ');
+  merged=mergeProposalContacts_([oldPhoto],[photoDraft],[a,b],'DX-TEST',[]);
+  assert(merged[0].avatarData===photo,'bổ sung khi ảnh hiện tại còn thiếu');
+  merged=mergeProposalContacts_([oldPhoto],[photoDraft],[oldPhoto,b],'DX-TEST',[]);
+  assert(merged[0].avatarData===photo,'cho phép thay ảnh khi bản gốc chưa đổi');
+  var applied=Object.assign({},a,{avatar:proposalAvatarPath_('DX-TEST',a)});
+  merged=mergeProposalContacts_([oldPhoto],[photoDraft],[applied,b],'DX-TEST',[]);
+  assert(!merged[0].avatarData && merged[0].avatar===applied.avatar,'không ghi lại ảnh cùng đề xuất');
+  merged=mergeProposalContacts_([oldPhoto],[a],[newPhoto,b],'DX-TEST',[]);
+  assert(merged[0].avatar===newPhoto.avatar,'không có yêu cầu ảnh thì bảo toàn ảnh hiện tại');
+  merged=mergeLegacyAddOnly_([a,Object.assign({},c,{avatarData:photo})],[a,b,duplicate],'DX-TEST',[]);
+  assert(merged.length===3 && merged[2].id===3 && merged[2].avatarData===photo && merged[2].title===duplicate.title,'mục thêm trùng chỉ bổ sung ảnh còn thiếu');
+  var replacement=Object.assign({},photoDraft,{name:'Mẫu D',phone:'0900000004'});
+  warn=[];
+  merged=mergeProposalContacts_([oldPhoto],[replacement],[newPhoto,b],'DX-TEST',warn);
+  assert(merged[0].name===a.name && merged[0].avatar===newPhoto.avatar && warn.length===1,'tránh gắn ảnh sai người khi thay định danh');
+  Logger.log('PASS: 18 kiểm thử an toàn; không truy cập dữ liệu thật.');
 }
 
