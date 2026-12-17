@@ -4,11 +4,11 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 757,
+  "totalContacts": 758,
   "levels": [
     {
       "name": "Cấp tỉnh",
-      "count": 66
+      "count": 67
     },
     {
       "name": "Cấp xã, phường, đặc khu",
@@ -555,6 +555,11 @@
       "name": "Xã Vĩnh Xương",
       "level": "Cấp xã, phường, đặc khu",
       "count": 5
+    },
+    {
+      "name": "",
+      "level": "Cấp tỉnh",
+      "count": 1
     }
   ],
   "contacts": [
@@ -592,7 +597,9 @@
       "phone": "0889666833",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 9
+      "sourceRow": 9,
+      "avatar": "assets/avatars/ngo-phuong-vu-3-mxrdzwta.jpg",
+      "email": ""
     },
     {
       "id": 4,
@@ -10005,7 +10012,18 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "updatedAt": "2026-12-17T08:27:50.618Z",
       "updatedBy": "Nguyễn Thị Kim Ngân"
+    },
+    {
+      "id": "cmxre00fi6cd5x",
+      "name": "",
+      "title": "",
+      "unit": "",
+      "level": "Cấp tỉnh",
+      "phone": "",
+      "email": "",
+      "note": "",
+      "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T09:58:31.293Z"
+  "updatedAt": "2026-12-17T09:58:50.321Z"
 }
