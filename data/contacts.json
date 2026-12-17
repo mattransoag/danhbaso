@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 754,
+  "totalContacts": 757,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 688
+      "count": 691
     }
   ],
   "units": [
@@ -249,7 +249,7 @@
     {
       "name": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 9
     },
     {
       "name": "Xã Đông Thái",
@@ -4767,52 +4767,69 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919395472",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 349
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 349,
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-286.jpg"
     },
     {
       "id": 287,
       "name": "Nguyễn Kinh Kha",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Đông Hưng, Chủ tịch Hội Nông dân xã Đông Hưng",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0979137289",
+      "phone": "0388399902",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 350
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 350,
+      "email": "nguyenkinhkha76@gmail.com",
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-287.jpg"
     },
     {
       "id": 288,
       "name": "Nguyễn Thị Đây",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Đông Hưng, Chủ tịch Hội Liên hiệp Phụ nữ xã Đông Hưng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0828599266",
+      "phone": "0942714214",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 351
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 351,
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-288.jpg"
     },
     {
       "id": 289,
-      "name": "Phạm Thị Trà My",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Đông Hưng, Bí thư Đoàn Thanh niên xã Đông Hưng",
+      "name": "Nguyễn Minh Nhã",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Bí thư Đoàn Thanh niên xã",
       "unit": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0942282148",
+      "phone": "0916865261",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 352
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 352,
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-289.jpg"
     },
     {
       "id": 290,
       "name": "Bùi Thanh Điền",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Đông Hưng, Chủ tịch Hội Cựu chiến binh xã Đông Hưng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0913383664",
+      "phone": "0976128646",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 353
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 353,
+      "email": "buithanhdienamkg@gmail.com",
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-290.jpg"
     },
     {
       "id": 680,
@@ -4827,6 +4844,48 @@
       "updatedAt": "2026-12-17T06:02:35.000Z",
       "updatedBy": "Lê Thanh Toàn",
       "avatar": "assets/avatars/de-xuat-DX-20261217-123658-BATVE-680.jpg"
+    },
+    {
+      "id": 779,
+      "name": "Đặng Hồng Vân",
+      "title": "Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Đông Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0979137289",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-779.jpg"
+    },
+    {
+      "id": 780,
+      "name": "Lê Thị Bảo Trân",
+      "title": "công chức",
+      "unit": "Xã Đông Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0942282148",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-780.jpg"
+    },
+    {
+      "id": 781,
+      "name": "Nguyễn Thị Phao",
+      "title": "công chức",
+      "unit": "Xã Đông Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988502645",
+      "email": "nguyenphao@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:52:31.254Z",
+      "updatedBy": "nguyễn kinh kha",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-164614-MB0FA-781.jpg"
     },
     {
       "id": 291,
@@ -9927,5 +9986,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:41:20.787Z"
+  "updatedAt": "2026-12-17T09:52:31.254Z"
 }
