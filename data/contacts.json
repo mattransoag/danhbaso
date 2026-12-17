@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 628,
+  "totalContacts": 627,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 562
+      "count": 561
     }
   ],
   "units": [
@@ -324,7 +324,7 @@
     {
       "name": "Xã Long Kiến",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Xã Long Thạnh",
@@ -4809,19 +4809,27 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911878272",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 252
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 252,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:17.646Z",
+      "updatedBy": "Hồ Thanh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111219-Q3JAF-368.jpg"
     },
     {
       "id": 369,
       "name": "Võ Chí Nam",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Long Kiến, Chủ tịch Hội Nông dân xã Long Kiến",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Long Kiến",
       "unit": "Xã Long Kiến",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917808070",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 253
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 253,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:17.646Z",
+      "updatedBy": "Hồ Thanh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111219-Q3JAF-369.jpg"
     },
     {
       "id": 370,
@@ -4831,8 +4839,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973644063",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 254
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 254,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:17.646Z",
+      "updatedBy": "Hồ Thanh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111219-Q3JAF-370.jpg"
     },
     {
       "id": 371,
@@ -4842,8 +4854,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0963222723",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 255
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 255,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:17.646Z",
+      "updatedBy": "Hồ Thanh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111219-Q3JAF-371.jpg"
     },
     {
       "id": 372,
@@ -4853,19 +4869,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0778112111",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 256
-    },
-    {
-      "id": 373,
-      "name": "Trần Minh Thành",
-      "title": "VP Ủy ban MTTQ xã Long Kiến",
-      "unit": "Xã Long Kiến",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0777840014",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 257
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 256,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:17.646Z",
+      "updatedBy": "Hồ Thanh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111219-Q3JAF-372.jpg"
     },
     {
       "id": 374,
@@ -7691,5 +7700,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:31:09.296Z"
+  "updatedAt": "2026-12-17T04:33:17.646Z"
 }
