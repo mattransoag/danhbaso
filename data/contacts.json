@@ -5584,8 +5584,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0964939460",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 98
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 98,
+      "updatedAt": "2026-12-17T17:21:25.959Z",
+      "updatedBy": "Phượng Võ Thị Kim",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-213411-1IQNH-324.jpg"
     },
     {
       "id": 325,
@@ -10397,5 +10400,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T17:21:06.191Z"
+  "updatedAt": "2026-12-17T17:21:25.959Z"
 }
