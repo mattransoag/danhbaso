@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 620,
+  "totalContacts": 619,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 554
+      "count": 553
     }
   ],
   "units": [
@@ -184,7 +184,7 @@
     {
       "name": "Xã Bình Sơn",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Xã Bình Thạnh Đông",
@@ -2950,19 +2950,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0976130604",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 693
-    },
-    {
-      "id": 218,
-      "name": "Danh Thị Kim Tươi",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Bình Sơn",
-      "unit": "Xã Bình Sơn",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0358534520",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 694
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 693,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:13.898Z",
+      "updatedBy": "Nguyễn Thị Kim Sen"
     },
     {
       "id": 219,
@@ -2972,31 +2964,39 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0932867998",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 695
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 695,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:13.898Z",
+      "updatedBy": "Nguyễn Thị Kim Sen"
     },
     {
       "id": 220,
       "name": "Đặng Ngọc Tuấn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Sơn, Chủ tịch Hội Nông dân xã Bình Sơn",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Bình Sơn",
       "unit": "Xã Bình Sơn",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0912556653",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 696
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 696,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:13.898Z",
+      "updatedBy": "Nguyễn Thị Kim Sen"
     },
     {
       "id": 221,
       "name": "Vũ Huy Thắng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Sơn, Bí thư Đoàn Thanh niên xã Bình Sơn",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Sơn, Chủ tịch Hội Nông dân xã Bình Sơn",
       "unit": "Xã Bình Sơn",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "673369693",
+      "phone": "0973369693",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
+      "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 697,
-      "phoneWarning": "số bất thường '673369693' (9 chữ số), giữ nguyên theo nguồn, cần rà soát"
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:13.898Z",
+      "updatedBy": "Nguyễn Thị Kim Sen"
     },
     {
       "id": 222,
@@ -3006,8 +3006,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973858990",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 698
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 698,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:13.898Z",
+      "updatedBy": "Nguyễn Thị Kim Sen"
     },
     {
       "id": 223,
@@ -7481,5 +7484,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:56:03.492Z"
+  "updatedAt": "2026-12-17T03:56:13.898Z"
 }
