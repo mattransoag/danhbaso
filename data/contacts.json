@@ -8734,8 +8734,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0388417854",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 123
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 123,
+      "email": "ntnhan0705han@gmail.com",
+      "updatedAt": "2026-12-17T08:14:23.277Z",
+      "updatedBy": "Nguyễn Thị Ngọc Hân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-145809-7TWYV-597.jpg"
     },
     {
       "id": 598,
@@ -8997,5 +9001,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:55:34.581Z"
+  "updatedAt": "2026-12-17T08:14:23.277Z"
 }
