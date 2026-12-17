@@ -147,6 +147,7 @@ function initCapNhat(data) {
          '<label class="wide">Ghi chú<input data-field="note" value="' + esc(c.note || "") + '" autocomplete="off"></label>' +
         '<label>Ảnh chân dung<input type="file" accept="image/*" data-avatar="' + i + '"></label>' +
         (c.avatarData ? '<div class="avatar-choice"><img src="' + c.avatarData + '" alt="Ảnh chân dung chờ duyệt"><span>Ảnh mới sẽ chờ tỉnh duyệt</span></div>' : (c.avatar ? '<div class="avatar-choice"><img src="' + esc(c.avatar) + '" alt="Ảnh chân dung hiện tại"><span>Ảnh hiện tại</span></div>' : '')) +
+        (c.avatarData || c.avatar ? '<button type="button" data-edit-avatar="' + i + '">Chỉnh lại ảnh</button>' : '') +
         '</div><div class="row-actions"><button type="button" class="delete-btn" data-delete="' + i + '">Xóa người này</button></div></div>';
     }).join("") || '<p class="muted">Đơn vị chưa có người trong danh bạ. Bấm Thêm người.</p>';
     if (window.TitleSuggestions) window.TitleSuggestions.attachAll(rowsEl);
@@ -204,24 +205,28 @@ function initCapNhat(data) {
     rows[Number(row.dataset.index)][input.dataset.field] = input.value;
     renderPreview();
   });
+  function editRowAvatar(c, source) {
+    if (!c || !source || submitting) return;
+    if (!window.DanhBaCrop) { showNotice("Chưa tải được công cụ ảnh", "Tải lại trang rồi thử lại."); return; }
+    window.DanhBaCrop(source, {name:c.name,limit:44000}).then(function (img) {
+      if (!img || submitting || rows.indexOf(c) === -1) return;
+      c.avatarData = img.dataUrl; renderRows();
+    }).catch(function (err) { showNotice("Chưa chỉnh được ảnh", err.message); });
+  }
   rowsEl.addEventListener("change", function (e) {
     var input = e.target.closest("[data-avatar]");
     if (!input || !input.files || !input.files[0]) return;
-    var index = Number(input.dataset.avatar), file = input.files[0];
-    if (!/^image\//.test(file.type)) { showNotice("Ảnh chưa đúng", "Chọn file ảnh chân dung."); return; }
-    var img = new Image(), url = URL.createObjectURL(file);
-    img.onload = function () {
-      var size = 256, canvas = document.createElement("canvas");
-      canvas.width = size; canvas.height = size;
-      var side = Math.min(img.width, img.height);
-      canvas.getContext("2d").drawImage(img, (img.width-side)/2, (img.height-side)/2, side, side, 0, 0, size, size);
-      rows[index].avatarData = canvas.toDataURL("image/jpeg", 0.72);
-      URL.revokeObjectURL(url); renderRows();
-    };
-    img.onerror = function () { URL.revokeObjectURL(url); showNotice("Chưa đọc được ảnh", "Chọn ảnh khác giúp đơn vị."); };
-    img.src = url;
+    var c = rows[Number(input.dataset.avatar)], file = input.files[0];
+    input.value = "";
+    editRowAvatar(c, file);
   });
   rowsEl.addEventListener("click", function (e) {
+    var edit = e.target.closest("[data-edit-avatar]");
+    if (edit) {
+      var c = rows[Number(edit.dataset.editAvatar)];
+      if (c) editRowAvatar(c, c.avatarData || c.avatar);
+      return;
+    }
     var btn = e.target.closest("[data-delete]");
     if (!btn) return;
     var index = Number(btn.dataset.delete);
