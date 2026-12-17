@@ -4,11 +4,11 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 616,
+  "totalContacts": 617,
   "levels": [
     {
       "name": "Cấp tỉnh",
-      "count": 65
+      "count": 66
     },
     {
       "name": "Cấp xã, phường, đặc khu",
@@ -19,7 +19,7 @@
     {
       "name": "Ban Thường trực",
       "level": "Cấp tỉnh",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Văn phòng",
@@ -7352,7 +7352,18 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 68
+    },
+    {
+      "id": "cmxqvxeaix6uyq",
+      "name": "Lê Hoàng Vũ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh An Giang, Chủ tịch Hội Cựu chiến binh tỉnh",
+      "unit": "Ban Thường trực",
+      "level": "Cấp tỉnh",
+      "phone": "0918412779",
+      "email": "",
+      "note": "",
+      "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-16T16:09:08.832Z"
+  "updatedAt": "2026-12-17T01:34:09.947Z"
 }
