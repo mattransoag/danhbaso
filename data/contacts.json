@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 632,
+  "totalContacts": 636,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 566
+      "count": 570
     }
   ],
   "units": [
@@ -194,7 +194,7 @@
     {
       "name": "Xã Cần Đăng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Xã Châu Phong",
@@ -3236,17 +3236,6 @@
       "sourceRow": 199
     },
     {
-      "id": 231,
-      "name": "Trương Thị Thúy Diễm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Cần Đăng, Chủ tịch Hội Liên hiệp Phụ nữ xã Cần Đăng",
-      "unit": "Xã Cần Đăng",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0358121158",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 200
-    },
-    {
       "id": 232,
       "name": "Mai Văn Bình",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Cần Đăng, Chủ tịch Hội Cựu chiến binh xã Cần Đăng",
@@ -3267,6 +3256,71 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 202
+    },
+    {
+      "id": 645,
+      "name": "Lê Thị Quỳnh Như",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0989779020",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:01.263Z",
+      "updatedBy": "Lê Thị Quỳnh Như"
+    },
+    {
+      "id": 646,
+      "name": "Phạm Thị Hồng Oanh",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939236027",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:01.263Z",
+      "updatedBy": "Lê Thị Quỳnh Như"
+    },
+    {
+      "id": 647,
+      "name": "Nguyễn Thị Bích Liên",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã",
+      "unit": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0981339384",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:01.263Z",
+      "updatedBy": "Lê Thị Quỳnh Như"
+    },
+    {
+      "id": 648,
+      "name": "Trương Thị Thùy Trinh",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919191625",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:01.263Z",
+      "updatedBy": "Lê Thị Quỳnh Như"
+    },
+    {
+      "id": 649,
+      "name": "Trần Thành Dũng",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Cần Đăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0894596949",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:01.263Z",
+      "updatedBy": "Lê Thị Quỳnh Như"
     },
     {
       "id": 234,
@@ -7770,5 +7824,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:33:51.908Z"
+  "updatedAt": "2026-12-17T04:35:01.263Z"
 }
