@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 646,
+  "totalContacts": 647,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 580
+      "count": 581
     }
   ],
   "units": [
@@ -404,7 +404,7 @@
     {
       "name": "Xã Sơn Hải",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Sơn Kiên",
@@ -6025,8 +6025,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0845533377",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 708
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 708,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-454.jpg"
     },
     {
       "id": 455,
@@ -6036,8 +6040,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0942313434",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 709
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 709,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-455.jpg"
     },
     {
       "id": 456,
@@ -6047,8 +6055,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0943800656",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 710
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 710,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-456.jpg"
     },
     {
       "id": 457,
@@ -6058,8 +6070,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0848338834",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 711
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 711,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-457.jpg"
     },
     {
       "id": 458,
@@ -6069,8 +6085,26 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0975256276",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 712
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 712,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-458.jpg"
+    },
+    {
+      "id": 661,
+      "name": "Phạm Văn Ngoan",
+      "title": "Chuyên viên",
+      "unit": "Xã Sơn Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0815516677",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:59.902Z",
+      "updatedBy": "Hồ Lập Đông",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-661.jpg"
     },
     {
       "id": 459,
@@ -7998,5 +8032,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:35:40.288Z"
+  "updatedAt": "2026-12-17T04:35:59.902Z"
 }
