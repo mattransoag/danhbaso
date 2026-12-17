@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 703,
+  "totalContacts": 708,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 637
+      "count": 642
     }
   ],
   "units": [
@@ -244,7 +244,7 @@
     {
       "name": "Xã Đông Hòa",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 4
+      "count": 9
     },
     {
       "name": "Xã Đông Hưng",
@@ -4353,8 +4353,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0974357842",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 336
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 336,
+      "email": "huynhthicamhieu@gmail.com",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-282.jpg"
     },
     {
       "id": 283,
@@ -4364,19 +4368,27 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0835293535",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 337
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 337,
+      "email": "danguyxadongthanh2020@gmail.com",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-283.jpg"
     },
     {
       "id": 284,
       "name": "Mạc Văn Tiện",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Đông Hòa, Chủ tịch Hội Nông dân xã Đông Hòa",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Đông Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0828104666",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 338
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 338,
+      "email": "tien1979am@gmail.com",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-284.jpg"
     },
     {
       "id": 285,
@@ -4386,8 +4398,82 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918772875",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 339
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 339,
+      "email": "trankimkhoan85@gmail.com",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-285.jpg"
+    },
+    {
+      "id": 721,
+      "name": "Phạm Minh Thông",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
+      "unit": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918069975",
+      "email": "pmthong.amkg@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-721.jpg"
+    },
+    {
+      "id": 722,
+      "name": "Nguyễn Thị Thu Hiền",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0942224144",
+      "email": "thyhaokg219219@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-722.jpg"
+    },
+    {
+      "id": 723,
+      "name": "Trương Văn Út",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0384015839",
+      "email": "truongvanut01071974@gmai.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-723.jpg"
+    },
+    {
+      "id": 724,
+      "name": "La Thị Thi",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0388677653",
+      "email": "lathithi@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-724.jpg"
+    },
+    {
+      "id": 725,
+      "name": "Nguyễn Thị Cẩm Hằng",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Đông Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0856832007",
+      "email": "mttqvnxadonghoatinhangiang@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:14:48.295Z",
+      "updatedBy": "La Thị Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150945-N70LJ-725.jpg"
     },
     {
       "id": 286,
@@ -9004,5 +9090,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T08:14:36.471Z"
+  "updatedAt": "2026-12-17T08:14:48.295Z"
 }
