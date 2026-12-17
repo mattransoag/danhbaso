@@ -7012,8 +7012,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0349518490",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 44
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 44,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-438.jpg"
     },
     {
       "id": 439,
@@ -7023,8 +7026,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919878158",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 45
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 45,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-439.jpg"
     },
     {
       "id": 440,
@@ -7034,8 +7040,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947619260",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 46
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 46,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-440.jpg"
     },
     {
       "id": 441,
@@ -7045,30 +7054,39 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911422210",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 47
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 47,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-441.jpg"
     },
     {
       "id": 442,
       "name": "Phùng Minh Triết",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Phú Hữu, Bí thư Đoàn Thanh niên xã Phú Hữu",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Phú Hữu",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919323033",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 48
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 48,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-442.jpg"
     },
     {
       "id": 443,
       "name": "Nguyễn Thị Diễm Thu",
-      "title": "VP Ủy ban MTTQ xã Phú Hữu",
+      "title": "VP Ủy beran MTTQ xã Phú Hữu",
       "unit": "Xã Phú Hữu",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948272189",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 49
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 49,
+      "updatedAt": "2026-12-17T12:29:59.189Z",
+      "updatedBy": "Nguyễn Thị Diễm Thu",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-182955-GNU6Z-443.jpg"
     },
     {
       "id": 444,
@@ -10161,5 +10179,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:52:12.383Z"
+  "updatedAt": "2026-12-17T12:29:59.189Z"
 }
