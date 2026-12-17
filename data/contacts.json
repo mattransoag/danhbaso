@@ -3334,19 +3334,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919205755",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 198
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 198,
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-229.jpg"
     },
     {
       "id": 230,
       "name": "Nguyễn Văn Tuấn",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Cần Đăng, Chủ tịch Hội Nông dân xã Cần Đăng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
       "unit": "Xã Cần Đăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0398025805",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 199
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 199,
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-230.jpg"
     },
     {
       "id": 232,
@@ -3356,8 +3362,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973513990",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 201
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 201,
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-232.jpg"
     },
     {
       "id": 233,
@@ -3369,9 +3378,9 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 202,
-      "updatedAt": "2026-12-17T08:14:36.471Z",
-      "updatedBy": "Nguyễn Huỳnh Như",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-150038-CWUHJ-233.jpg"
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-233.jpg"
     },
     {
       "id": 645,
@@ -3383,8 +3392,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T04:35:01.263Z",
-      "updatedBy": "Lê Thị Quỳnh Như"
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-645.jpg"
     },
     {
       "id": 646,
@@ -3396,8 +3406,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T04:35:01.263Z",
-      "updatedBy": "Lê Thị Quỳnh Như"
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-646.jpg"
     },
     {
       "id": 647,
@@ -3436,8 +3447,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T04:35:01.263Z",
-      "updatedBy": "Lê Thị Quỳnh Như"
+      "updatedAt": "2026-12-17T08:32:52.037Z",
+      "updatedBy": "Lê Thị Quỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153007-ST2IU-649.jpg"
     },
     {
       "id": 234,
@@ -9152,5 +9164,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:27:50.618Z"
+  "updatedAt": "2026-12-17T08:32:52.037Z"
 }
