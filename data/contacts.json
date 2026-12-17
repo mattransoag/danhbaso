@@ -3696,8 +3696,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0384966850",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 273
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 273,
+      "email": "",
+      "updatedAt": "2026-12-17T03:59:20.840Z",
+      "updatedBy": "Lê Phước Nhiệm"
     },
     {
       "id": 278,
@@ -3707,8 +3710,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0932997896",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 274
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 274,
+      "email": "",
+      "updatedAt": "2026-12-17T03:59:20.840Z",
+      "updatedBy": "Lê Phước Nhiệm"
     },
     {
       "id": 279,
@@ -3718,19 +3724,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0962899599",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 275
-    },
-    {
-      "id": 280,
-      "name": "Nguyễn Hoàng Ân",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Định Mỹ, Chủ tịch Hội Cựu chiến binh xã Định Mỹ",
-      "unit": "Xã Định Mỹ",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0984333437",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 276
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 275,
+      "email": "",
+      "updatedAt": "2026-12-17T03:59:20.840Z",
+      "updatedBy": "Lê Phước Nhiệm"
     },
     {
       "id": 281,
@@ -3740,8 +3738,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0787905267",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 277
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 277,
+      "email": "",
+      "updatedAt": "2026-12-17T03:59:20.840Z",
+      "updatedBy": "Lê Phước Nhiệm"
+    },
+    {
+      "id": 634,
+      "name": "Lê Phước Nhiệm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
+      "unit": "Xã Định Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0984157766",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:59:20.840Z",
+      "updatedBy": "Lê Phước Nhiệm"
     },
     {
       "id": 282,
@@ -7593,5 +7607,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:58:53.482Z"
+  "updatedAt": "2026-12-17T03:59:20.840Z"
 }
