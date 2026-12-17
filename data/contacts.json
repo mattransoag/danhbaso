@@ -610,7 +610,9 @@
       "phone": "0914932707",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 9
+      "sourceRow": 9,
+      "avatar": "assets/avatars/ha-minh-trang-4-mxre0c38.jpg",
+      "email": ""
     },
     {
       "id": 5,
@@ -10025,5 +10027,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T09:58:50.321Z"
+  "updatedAt": "2026-12-17T09:59:10.776Z"
 }
