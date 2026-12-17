@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 708,
+  "totalContacts": 709,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 642
+      "count": 643
     }
   ],
   "units": [
@@ -99,7 +99,7 @@
     {
       "name": "Phường Rạch Giá",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Phường Tân Châu",
@@ -2026,6 +2026,20 @@
       "updatedAt": "2026-12-17T07:12:55.222Z",
       "updatedBy": "TRẦN HOÀNG HÂN",
       "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-129.jpg"
+    },
+    {
+      "id": 726,
+      "name": "huỳnh thị nhọc du",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Phường Rạch Giá",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0948209499",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:27:17.412Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152017-84Y1W-726.jpg"
     },
     {
       "id": 130,
@@ -9090,5 +9104,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T08:15:10.175Z"
+  "updatedAt": "2026-12-17T08:27:17.412Z"
 }
