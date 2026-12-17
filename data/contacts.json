@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 689,
+  "totalContacts": 696,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 623
+      "count": 630
     }
   ],
   "units": [
@@ -444,7 +444,7 @@
     {
       "name": "Xã Thạnh Đông",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 12
     },
     {
       "name": "Xã Thạnh Hưng",
@@ -7240,8 +7240,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913656900",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 475
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 475,
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-498.jpg"
     },
     {
       "id": 499,
@@ -7251,8 +7254,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949972297",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 476
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 476,
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-499.jpg"
     },
     {
       "id": 500,
@@ -7264,8 +7270,9 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 477,
-      "updatedAt": "2026-12-17T06:40:22.314Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-500.jpg"
     },
     {
       "id": 501,
@@ -7275,8 +7282,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945207030",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 478
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 478,
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-501.jpg"
     },
     {
       "id": 502,
@@ -7286,8 +7296,109 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0886243555",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 479
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 479,
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-502.jpg"
+    },
+    {
+      "id": 706,
+      "name": "Mai văn Phong",
+      "title": "Công chức văn phòng Uỷ ban MTTQ xã",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0948535484",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-706.jpg"
+    },
+    {
+      "id": 707,
+      "name": "Phạm Thị Tuyết Ngân",
+      "title": "Công chức uỷ ban MTTQ xã",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0838783265",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-707.jpg"
+    },
+    {
+      "id": 708,
+      "name": "Nguyễn Minh Chí",
+      "title": "Công chức uỷ ban MTTQ xã",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0835040802",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-708.jpg"
+    },
+    {
+      "id": 709,
+      "name": "Cao Thị Thuỳ Trang",
+      "title": "Công chức uỷ ban MTTQ, Chủ tịch Hội nông dân xã",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917538743",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-709.jpg"
+    },
+    {
+      "id": 710,
+      "name": "Lâm Thị Tuyết Nhung",
+      "title": "Công chức Uỷ ban MTTQ, phụ trách phó chủ tịch Hội LHPN",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945441966",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-710.jpg"
+    },
+    {
+      "id": 711,
+      "name": "Nguyễn Thị Bé Thơ",
+      "title": "Công chức uỷ ban MTTQ, phụ trách phó bí thư xã đoàn",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0824806613",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-711.jpg"
+    },
+    {
+      "id": 712,
+      "name": "Nguyễn Văn Biết",
+      "title": "Công chức uỷ ban MTTQ, phụ trách phó chủ tịch Hội CCB xã",
+      "unit": "Xã Thạnh Đông",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0777422246",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:41:21.920Z",
+      "updatedBy": "Mai Văn Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-143508-QW5L6-712.jpg"
     },
     {
       "id": 503,
@@ -8766,5 +8877,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:40:58.578Z"
+  "updatedAt": "2026-12-17T07:41:21.920Z"
 }
