@@ -7577,25 +7577,29 @@
     },
     {
       "id": 465,
-      "name": "Dương Văn Cảnh",
+      "name": "Trần Thiện Hảo",
       "title": "Chủ tịch Ủy ban MTTQ xã Tân An",
       "unit": "Xã Tân An",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919028627",
+      "phone": "0988048755",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 51
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 51,
+      "updatedAt": "2026-12-17T10:52:12.383Z",
+      "updatedBy": "Nguyễn Thị Yến"
     },
     {
       "id": 466,
       "name": "Huỳnh Thị Gẩm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Tân An, Chủ tịch Hội Liên hiệp Phụ nữ xã Tân An",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Tân An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0333858412",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 52
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 52,
+      "updatedAt": "2026-12-17T10:52:12.383Z",
+      "updatedBy": "Nguyễn Thị Yến"
     },
     {
       "id": 467,
@@ -10157,5 +10161,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:52:01.183Z"
+  "updatedAt": "2026-12-17T10:52:12.383Z"
 }
