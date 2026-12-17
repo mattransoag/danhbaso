@@ -3353,8 +3353,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946065504",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 202
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 202,
+      "updatedAt": "2026-12-17T08:14:36.471Z",
+      "updatedBy": "Nguyễn Huỳnh Như",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-150038-CWUHJ-233.jpg"
     },
     {
       "id": 645,
@@ -9001,5 +9004,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T08:14:23.277Z"
+  "updatedAt": "2026-12-17T08:14:36.471Z"
 }
