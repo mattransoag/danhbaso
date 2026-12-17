@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 744,
+  "totalContacts": 749,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 678
+      "count": 683
     }
   ],
   "units": [
@@ -504,7 +504,7 @@
     {
       "name": "Xã Vĩnh Gia",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 10
     },
     {
       "name": "Xã Vĩnh Hanh",
@@ -9010,8 +9010,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919078887",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 180
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 180,
+      "email": "chaukimlien0119@gmail.com",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-562.jpg"
     },
     {
       "id": 563,
@@ -9021,8 +9025,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0907333601",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 181
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 181,
+      "email": "trinhngocmycam@gmail.com.vn",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-563.jpg"
     },
     {
       "id": 564,
@@ -9032,19 +9040,27 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0365593823",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 182
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 182,
+      "email": "tthuy1990xd@gmail.com",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-564.jpg"
     },
     {
       "id": 565,
-      "name": "Đặng Thanh Dũng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Gia, Chủ tịch Hội Nông dân xã Vĩnh Gia",
+      "name": "Đặng Văn Dũng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Gia",
       "unit": "Xã Vĩnh Gia",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939399442",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 183
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 183,
+      "email": "đangung9442@gmail.com",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-565.jpg"
     },
     {
       "id": 566,
@@ -9054,8 +9070,82 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0969777161",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 184
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 184,
+      "email": "doanvinhgia1725@gmail.com",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-566.jpg"
+    },
+    {
+      "id": 769,
+      "name": "Phạm Thanh Vân",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947444249",
+      "email": "phamthanhvan1977@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-769.jpg"
+    },
+    {
+      "id": 770,
+      "name": "Võ Thị Xi Ran",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0967525622",
+      "email": "mina199x.com@gmail.com",
+      "note": "Phó Chủ tịch Hội LHPN xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-770.jpg"
+    },
+    {
+      "id": 771,
+      "name": "Huỳnh Thị Mỹ Tân",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0399490658",
+      "email": "mytanvp@gmail.com",
+      "note": "Kế toán Cơ quan, Văn thư lưu trữ",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-771.jpg"
+    },
+    {
+      "id": 772,
+      "name": "Nguyễn Văn Công",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0985242735",
+      "email": "nguyenvancongtritonag@gmail.com",
+      "note": "PCT Hội Cựu chiến binh xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-772.jpg"
+    },
+    {
+      "id": 773,
+      "name": "Chau Kươne",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Gia",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939732221",
+      "email": "Cskuonevgangiang@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:40:25.072Z",
+      "updatedBy": "Phạm Thanh Vân",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162602-00OW1-773.jpg"
     },
     {
       "id": 567,
@@ -9755,5 +9845,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:39:58.879Z"
+  "updatedAt": "2026-12-17T09:40:25.072Z"
 }
