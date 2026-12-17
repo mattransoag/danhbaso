@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 768,
+  "totalContacts": 769,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 701
+      "count": 702
     }
   ],
   "units": [
@@ -484,7 +484,7 @@
     {
       "name": "Xã Vân Khánh",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Vĩnh An",
@@ -8938,8 +8938,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911645655",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 363
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 363,
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-541.jpg"
     },
     {
       "id": 542,
@@ -8949,8 +8952,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0848208833",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 364
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 364,
+      "email": "Utphunuvkt@gmail.com",
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-542.jpg"
     },
     {
       "id": 543,
@@ -8958,10 +8965,14 @@
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Vân Khánh, Chủ tịch Hội Nông dân xã Vân Khánh",
       "unit": "Xã Vân Khánh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0369106409",
+      "phone": "0825457383",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 365
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 365,
+      "email": "nguyenphongntts@gmail.com",
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-543.jpg"
     },
     {
       "id": 544,
@@ -8969,21 +8980,42 @@
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Vân Khánh, Bí thư Đoàn Thanh niên xã Vân Khánh",
       "unit": "Xã Vân Khánh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0365848614",
+      "phone": "0836799754",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 366
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 366,
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-544.jpg"
     },
     {
       "id": 545,
-      "name": "Trương Văn Thủy",
+      "name": "Lê Thanh Tuấn",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Vân Khánh, Chủ tịch Hội Cựu chiến binh xã Vân Khánh",
       "unit": "Xã Vân Khánh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0945005611",
+      "phone": "0946275113",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 367
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 367,
+      "email": "thanhtuanvk39@gmail.com",
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-545.jpg"
+    },
+    {
+      "id": 794,
+      "name": "Võ Văn Chủ",
+      "title": "Phó Chủ tịch Thường trực Ủy Ban MTTQ Việt Nam xã Vân Khánh",
+      "unit": "Xã Vân Khánh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0829094455",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T13:11:06.905Z",
+      "updatedBy": "Nguyễn Hoài Cận",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-200809-2815T-794.jpg"
     },
     {
       "id": 546,
@@ -10277,5 +10309,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T13:03:54.347Z"
+  "updatedAt": "2026-12-17T13:11:06.905Z"
 }
