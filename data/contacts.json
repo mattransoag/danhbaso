@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 619,
+  "totalContacts": 620,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 553
+      "count": 554
     }
   ],
   "units": [
@@ -539,7 +539,7 @@
     {
       "name": "Xã Vĩnh Thuận",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Vĩnh Trạch",
@@ -7240,8 +7240,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945133513",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 308
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 308,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
     },
     {
       "id": 600,
@@ -7251,8 +7254,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949182792",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 309
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 309,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
     },
     {
       "id": 601,
@@ -7262,8 +7268,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946440604",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 310
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 310,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
     },
     {
       "id": 602,
@@ -7273,8 +7282,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919921119",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 311
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 311,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
     },
     {
       "id": 603,
@@ -7284,8 +7296,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918614151",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 312
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 312,
+      "email": "",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
+    },
+    {
+      "id": 625,
+      "name": "Lê Văn Cól",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0814056483",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:56:03.492Z",
+      "updatedBy": "Châu Nhựt Trường"
     },
     {
       "id": 604,
@@ -7453,5 +7481,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:54:29.021Z"
+  "updatedAt": "2026-12-17T03:56:03.492Z"
 }
