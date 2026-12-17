@@ -744,7 +744,9 @@
       "phone": "0946771313",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/vu-duy-khanh-19-mxrdvp3s.jpg",
+      "email": ""
     },
     {
       "id": 20,
@@ -10001,5 +10003,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:53:25.886Z"
+  "updatedAt": "2026-12-17T09:55:41.955Z"
 }
