@@ -7817,30 +7817,42 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0942555112",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 134
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 134,
+      "email": "luongvantucuong@gmail.com",
+      "updatedAt": "2026-12-17T08:48:21.978Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-514.jpg"
     },
     {
       "id": 515,
-      "name": "Nguyễn Thị Tuyết Mai",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Thạnh Mỹ Tây, Chủ tịch Hội Liên hiệp Phụ nữ xã Thạnh Mỹ Tây",
+      "name": "Nguyễn Thị Hương",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Thạnh Mỹ Tây",
       "unit": "Xã Thạnh Mỹ Tây",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0367666915",
+      "phone": "0918085654",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 135
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 135,
+      "email": "nguyenthihuongtmt89@gmail.com",
+      "updatedAt": "2026-12-17T08:48:21.978Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-515.jpg"
     },
     {
       "id": 516,
-      "name": "Trần Văn Đông",
+      "name": "Lê Văn Luận",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Thạnh Mỹ Tây, Chủ tịch Hội Cựu chiến binh xã Thạnh Mỹ Tây",
       "unit": "Xã Thạnh Mỹ Tây",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0988489411",
+      "phone": "0985322996",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 136
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 136,
+      "email": "lvluan.tmytay@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:21.978Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-516.jpg"
     },
     {
       "id": 517,
@@ -7850,8 +7862,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0964935393",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 137
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 137,
+      "email": "nvson.tmytay@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:21.978Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-517.jpg"
     },
     {
       "id": 518,
@@ -7861,8 +7877,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0375780538",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 138
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 138,
+      "email": "nguyenquocbinh1992@gmail.com",
+      "updatedAt": "2026-12-17T08:48:21.978Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-518.jpg"
     },
     {
       "id": 519,
@@ -9212,5 +9232,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:48:02.149Z"
+  "updatedAt": "2026-12-17T08:48:21.978Z"
 }
