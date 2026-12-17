@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 714,
+  "totalContacts": 715,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 648
+      "count": 649
     }
   ],
   "units": [
@@ -69,7 +69,7 @@
     {
       "name": "Phường Châu Đốc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Phường Chi Lăng",
@@ -1577,8 +1577,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918170450",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 579
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 579,
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-90.jpg"
     },
     {
       "id": 91,
@@ -1588,19 +1591,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0916966469",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 580
-    },
-    {
-      "id": 92,
-      "name": "Trương Thị Kim Phụng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Châu Đốc, Chủ tịch Liên đoàn Lao động phường Châu Đốc",
-      "unit": "Phường Châu Đốc",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0949635799",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 581
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 580,
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-91.jpg"
     },
     {
       "id": 93,
@@ -1610,8 +1605,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913440993",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 582
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 582,
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-93.jpg"
     },
     {
       "id": 94,
@@ -1621,19 +1619,53 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0865353488",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 583
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 583,
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-94.jpg"
     },
     {
-      "id": 95,
-      "name": "Trịnh Trung Toàn",
-      "title": "VP Ủy ban MTTQ phường Châu Đốc",
+      "id": 736,
+      "name": "Huỳnh Thị Kim Ngân",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường Châu Đốc",
       "unit": "Phường Châu Đốc",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0972779525",
+      "phone": "0973327101",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 584
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-736.jpg"
+    },
+    {
+      "id": 737,
+      "name": "Nguyễn Nhựt Thắng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Công đoàn phường",
+      "unit": "Phường Châu Đốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919791883",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-737.jpg"
+    },
+    {
+      "id": 738,
+      "name": "Võ Thị Thanh Phương",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường Châu Đốc, Chủ tịch Hội Nông dân phường Châu Đốc",
+      "unit": "Phường Châu Đốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0915690700",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:18:35.989Z",
+      "updatedBy": "Nguyễn Sĩ Thượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155550-Z8V2G-738.jpg"
     },
     {
       "id": 96,
@@ -9282,5 +9314,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:18:13.454Z"
+  "updatedAt": "2026-12-17T09:18:35.989Z"
 }
