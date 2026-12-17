@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 617,
+  "totalContacts": 618,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 551
+      "count": 552
     }
   ],
   "units": [
@@ -259,7 +259,7 @@
     {
       "name": "Xã Giang Thành",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Giồng Riềng",
@@ -3820,30 +3820,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918695875",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 541
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 541,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
     },
     {
       "id": 297,
       "name": "Nguyễn Hồng Kông",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Giang Thành, Chủ tịch Hội Nông dân xã Giang Thành",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Giang Thành",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973335489",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 542
-    },
-    {
-      "id": 298,
-      "name": "Lý Phòl Ly",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Giang Thành, Chủ tịch Hội Liên hiệp Phụ nữ xã Giang Thành",
-      "unit": "Xã Giang Thành",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919827110",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 543
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 542,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
     },
     {
       "id": 299,
@@ -3853,8 +3848,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0352648165",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 544
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 544,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
     },
     {
       "id": 300,
@@ -3864,8 +3862,37 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948887990",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 545
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 545,
+      "email": "",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
+    },
+    {
+      "id": 620,
+      "name": "Đỗ Thị Thuý",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949788571",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
+    },
+    {
+      "id": 621,
+      "name": "Tạ Thị Kiêm Sen",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0383557413",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:53:18.878Z",
+      "updatedBy": "Nguyễn Thị Duyên"
     },
     {
       "id": 301,
@@ -7366,5 +7393,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T02:36:25.729Z"
+  "updatedAt": "2026-12-17T03:53:18.878Z"
 }
