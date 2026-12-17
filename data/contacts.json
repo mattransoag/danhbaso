@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 627,
+  "totalContacts": 628,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 561
+      "count": 562
     }
   ],
   "units": [
@@ -239,7 +239,7 @@
     {
       "name": "Xã Định Mỹ",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Đông Hòa",
@@ -3809,6 +3809,20 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "updatedAt": "2026-12-17T03:59:20.840Z",
       "updatedBy": "Lê Phước Nhiệm"
+    },
+    {
+      "id": 638,
+      "name": "NGUYỄN THỊ PHƯƠNG THẢO",
+      "title": "Phó Chủ tịch Thường trực",
+      "unit": "Xã Định Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0823010301",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:31:09.296Z",
+      "updatedBy": "NGUYỄN THỊ PHƯƠNG THẢO",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-111132-BAHK2-638.jpg"
     },
     {
       "id": 282,
@@ -7677,5 +7691,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:05:24.665Z"
+  "updatedAt": "2026-12-17T04:31:09.296Z"
 }
