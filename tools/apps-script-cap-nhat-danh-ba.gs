@@ -24,7 +24,7 @@ var PROPOSAL_HEADERS = ['Mã đề xuất', 'Thời gian gửi', 'Trạng thái'
   'BaseHash', 'Người duyệt', 'Thời gian duyệt', 'Ghi chú duyệt'];
 
 function doGet() {
-  return jsonOut_({ ok: true, message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
+  return jsonOut_({ ok: true, version: '2026-12-17.2', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
 }
 
 function doPost(e) {
@@ -64,8 +64,7 @@ function submitProposal_(payload) {
   var contacts = validateContacts_(payload.contacts);
 
   // Đọc danh bạ hiện tại để xác nhận đơn vị thuộc 102 cấp xã và tính thay đổi.
-  var data = readContactsData_(getToken_());
-  var oldUnit = unitContacts_(data, unit);
+  var oldUnit = readSubmitUnit_(unit, payload.baseHash);
   if (!oldUnit) throw new Error('Đơn vị không thuộc 102 xã, phường, đặc khu trong danh bạ.');
   var baseHash = hashText_(snapshot_(oldUnit));
   if (payload.baseHash && payload.baseHash !== baseHash) {
@@ -232,6 +231,14 @@ function proposalSheet_() {
 
 // Ghi mọi ô dạng văn bản để nội dung xã nhập không bị hiểu là công thức.
 function appendTextRow_(sheet, values) {
+  // Sheet giới hạn 50.000 ký tự mỗi ô; chia JSON ảnh thành các phần nếu cần.
+  if (values.length === 12 && typeof values[7] === 'string' && values[7].length > 45000) {
+    var chunks = values[7].match(/[\s\S]{1,40000}/g);
+    values = values.slice();
+    values[7] = '@CHUNKS:' + chunks.length;
+    values = values.concat(chunks);
+    if (sheet.getMaxColumns() < values.length) sheet.insertColumnsAfter(sheet.getMaxColumns(), values.length - sheet.getMaxColumns());
+  }
   var row = sheet.getLastRow() + 1;
   var range = sheet.getRange(row, 1, 1, values.length);
   range.setNumberFormat('@');
@@ -256,6 +263,16 @@ function proposalFromRow_(v, row) {
   };
 }
 
+function restoreChunks_(sheet, proposal) {
+  var m = /^@CHUNKS:(\d+)$/.exec(proposal.contactsJson);
+  if (m) {
+    var count = Number(m[1]);
+    if (count < 1 || count > 40) throw new Error('Dữ liệu đề xuất không hợp lệ.');
+    proposal.contactsJson = sheet.getRange(proposal.row, 13, 1, count).getValues()[0].join('');
+  }
+  return proposal;
+}
+
 function readProposals_(sheet, columns) {
   sheet = sheet || proposalSheet_();
   var last = sheet.getLastRow();
@@ -263,7 +280,8 @@ function readProposals_(sheet, columns) {
   var width = Math.min(columns || PROPOSAL_HEADERS.length, PROPOSAL_HEADERS.length);
   var values = sheet.getRange(2, 1, last - 1, width).getValues();
   return values.map(function (v, i) {
-    return proposalFromRow_(v, i + 2);
+    var p = proposalFromRow_(v, i + 2);
+    return p.status === 'Chờ duyệt' ? restoreChunks_(sheet, p) : p;
   }).filter(function (r) { return r.id; });
 }
 
@@ -289,7 +307,7 @@ function findProposal_(proposalId) {
     if (hit) {
       var row = hit.getRow();
       var values = sheet.getRange(row, 1, 1, PROPOSAL_HEADERS.length).getValues()[0];
-      return { proposal: proposalFromRow_(values, row), row: row, sheet: sheet };
+      return { proposal: restoreChunks_(sheet, proposalFromRow_(values, row)), row: row, sheet: sheet };
     }
   }
   throw new Error('Không tìm thấy đề xuất ' + id + '.');
@@ -356,6 +374,24 @@ function validateContacts_(contactsIn) {
   });
 }
 
+function readSubmitUnit_(unit, expectedHash) {
+  // Dữ liệu công khai: không truyền token và không gọi API ghi khi gửi đề xuất.
+  var urls = ['https://mattransoag.github.io/danhbaso/data/contacts.json',
+    'https://raw.githubusercontent.com/mattransoag/danhbaso/main/data/contacts.json'];
+  for (var i = 0; i < urls.length; i++) {
+    try {
+      var response = UrlFetchApp.fetch(urls[i], {muteHttpExceptions: true});
+      if (response.getResponseCode() !== 200) continue;
+      var data = JSON.parse(response.getContentText());
+      if (!Array.isArray(data.contacts) || !Array.isArray(data.units)) continue;
+      var oldUnit = unitContacts_(data, unit);
+      if (oldUnit && (!expectedHash || hashText_(snapshot_(oldUnit)) === expectedHash)) return oldUnit;
+    } catch (ignore) {}
+  }
+  // Dữ liệu có thể chưa đồng bộ Pages: đọc GitHub trực tiếp trước khi từ chối.
+  return unitContacts_(readContactsData_(getToken_()), unit);
+}
+
 function readContactsData_(token) {
   return JSON.parse(githubGetFile_('data/contacts.json', token).text);
 }
@@ -384,6 +420,7 @@ function diffLines_(oldUnit, contacts) {
     if (cleanPhone_(o.phone) !== c.phone) changes.push('số điện thoại: ' + o.phone + ' → ' + c.phone);
     if ((o.email || '') !== c.email) changes.push('email: ' + (o.email || '(trống)') + ' → ' + (c.email || '(trống)'));
     if ((o.note || '') !== c.note) changes.push('ghi chú thay đổi');
+    if (c.avatarData) changes.push('thêm/thay ảnh chân dung chờ duyệt');
     if (changes.length) lines.push('Sửa ' + c.name + ': ' + changes.join('; '));
   });
   oldUnit.forEach(function (o) {
