@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 765,
+  "totalContacts": 768,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 698
+      "count": 701
     }
   ],
   "units": [
@@ -159,7 +159,7 @@
     {
       "name": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 10
     },
     {
       "name": "Xã Bình An",
@@ -3150,47 +3150,55 @@
     },
     {
       "id": 187,
-      "name": "Nguyễn thanh Phong",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Ba Chúc, Chủ tịch Hội Cựu chiến binh xã Ba Chúc",
+      "name": "Nguyễn Thanh Phong",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam kiêm Chủ tịch Hội Cựu chiến binh xã Ba Chúc",
       "unit": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0354707611",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 154
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 154,
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
     },
     {
       "id": 188,
-      "name": "Thạch Văn lợi",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Ba Chúc, Chủ tịch Hội Nông dân xã Ba Chúc",
+      "name": "Chau Phol",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam kiêm Chủ tịch Hội Nông dân xã Ba Chúc",
       "unit": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0962221948",
+      "phone": "0987191130",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 155
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 155,
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
     },
     {
       "id": 189,
       "name": "Néang Phương",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Ba Chúc, Chủ tịch Hội Liên hiệp Phụ nữ xã Ba Chúc",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam kiêm Chủ tịch Hội Liên hiệp Phụ nữ xã Ba Chúc",
       "unit": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0352304644",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 156
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 156,
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
     },
     {
       "id": 190,
       "name": "Đồng Chí Nhân",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Ba Chúc, Bí thư Đoàn Thanh niên xã Ba Chúc",
+      "title": "Phó Chủ tịch Thường trực Uỷ ban MTTQ Việt Nam xã Ba Chúc",
       "unit": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0336346216",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 157
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 157,
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
     },
     {
       "id": 191,
@@ -3204,15 +3212,56 @@
       "sourceRow": 158
     },
     {
-      "id": 192,
-      "name": "Huỳnh Hoài Hận",
-      "title": "Chủ tịch Ủy ban MTTQ xã Ba Chúc",
+      "id": 790,
+      "name": "Phạm Thị Cẩm Giang",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam kiêm Phó Bí thư đoàn thanh niên xã Ba Chúc",
       "unit": "Xã Ba Chúc",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0971158678",
+      "phone": "0387383626",
+      "email": "",
       "note": "",
-      "source": "Chủ tịch Mặt trận xã",
-      "sourceRow": 96
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
+    },
+    {
+      "id": 791,
+      "name": "Phạm Thị Phượng",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam kiêm Phó Chủ tịch Hội liên hiệp phụ nữ xã Ba Chúc",
+      "unit": "Xã Ba Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0369044224",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
+    },
+    {
+      "id": 792,
+      "name": "Võ Văn Tuấn",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam kiêm Phó Chủ tịch Hội Nông dân xã Ba Chúc",
+      "unit": "Xã Ba Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0985117171",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
+    },
+    {
+      "id": 793,
+      "name": "Chau Srót",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam kiêm Phó Chủ tịch Hội Cựu chiến binh xã Ba Chúc",
+      "unit": "Xã Ba Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988772843",
+      "email": "Chausrotsang@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T13:03:54.347Z",
+      "updatedBy": "Chau Srót"
     },
     {
       "id": 193,
@@ -10228,5 +10277,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T12:30:42.108Z"
+  "updatedAt": "2026-12-17T13:03:54.347Z"
 }
