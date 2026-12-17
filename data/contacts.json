@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 669,
+  "totalContacts": 672,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 603
+      "count": 606
     }
   ],
   "units": [
@@ -434,7 +434,7 @@
     {
       "name": "Xã Tây Phú",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 9
     },
     {
       "name": "Xã Tây Yên",
@@ -6759,8 +6759,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985879343",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 294
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 294,
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-486.jpg"
     },
     {
       "id": 487,
@@ -6770,8 +6773,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0834501415",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 295
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 295,
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-487.jpg"
     },
     {
       "id": 488,
@@ -6781,8 +6787,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919848646",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 296
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 296,
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-488.jpg"
     },
     {
       "id": 489,
@@ -6792,8 +6801,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918758028",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 297
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 297,
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-489.jpg"
     },
     {
       "id": 490,
@@ -6814,8 +6826,53 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0399829867",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 299
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 299,
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-491.jpg"
+    },
+    {
+      "id": 686,
+      "name": "Nguyễn Thị Thúy",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Tây Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0978046643",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-686.jpg"
+    },
+    {
+      "id": 687,
+      "name": "Nguyễn Quốc Huy",
+      "title": "Phó Bí thư Đoàn Thanh niên",
+      "unit": "Xã Tây Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0967744605",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-687.jpg"
+    },
+    {
+      "id": 688,
+      "name": "Lư Thị Kim Yến",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ",
+      "unit": "Xã Tây Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0369838678",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-688.jpg"
     },
     {
       "id": 492,
@@ -8382,5 +8439,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:40:22.314Z"
+  "updatedAt": "2026-12-17T06:40:41.290Z"
 }
