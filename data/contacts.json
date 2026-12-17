@@ -579,7 +579,9 @@
       "phone": "0913787789",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 9
+      "sourceRow": 9,
+      "avatar": "assets/avatars/le-thanh-viet-2-mxrdzhcu.jpg",
+      "email": ""
     },
     {
       "id": 3,
@@ -10005,5 +10007,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:57:33.180Z"
+  "updatedAt": "2026-12-17T09:58:31.293Z"
 }
