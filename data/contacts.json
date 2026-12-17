@@ -6895,14 +6895,14 @@
     {
       "id": 489,
       "name": "Đặng Ngọc Thiệt",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Tây Phú, Chủ tịch Hội Nông dân xã Tây Phú",
+      "title": "Phó Chủ tịch Thường trực",
       "unit": "Xã Tây Phú",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918758028",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 297,
-      "updatedAt": "2026-12-17T06:40:41.290Z",
+      "updatedAt": "2026-12-17T06:57:38.803Z",
       "updatedBy": "Nguyễn Quốc Huy",
       "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-489.jpg"
     },
@@ -8561,5 +8561,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:57:09.833Z"
+  "updatedAt": "2026-12-17T06:57:38.803Z"
 }
