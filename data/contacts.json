@@ -648,6 +648,17 @@
       "sourceRow": 10
     },
     {
+      "id": "cmxqvxeaix6uyq",
+      "name": "Lê Hoàng Vũ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh An Giang, Chủ tịch Hội Cựu chiến binh tỉnh",
+      "unit": "Ban Thường trực",
+      "level": "Cấp tỉnh",
+      "phone": "0918412779",
+      "email": "",
+      "note": "",
+      "source": "Trang quản trị"
+    },
+    {
       "id": 12,
       "name": "Ngô Phương Vũ",
       "title": "Phó Chủ tịch Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh An Giang Kiêm Chánh Văn phòng",
@@ -1285,8 +1296,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 657,
       "email": "",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ"
     },
     {
       "id": 70,
@@ -1299,8 +1310,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 658,
       "email": "",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ"
     },
     {
       "id": 71,
@@ -1313,8 +1324,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 659,
       "email": "",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ"
     },
     {
       "id": 72,
@@ -1327,8 +1338,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 660,
       "email": "",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ"
     },
     {
       "id": 73,
@@ -1341,8 +1352,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 661,
       "email": "",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ"
     },
     {
       "id": 619,
@@ -1354,8 +1365,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-16T15:50:50.513Z",
-      "updatedBy": "Vũ Khánh"
+      "updatedAt": "2026-12-17T02:36:25.729Z",
+      "updatedBy": "Khánh Vũ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-093515-W9179-619.jpg"
     },
     {
       "id": 74,
@@ -7352,18 +7364,7 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 68
-    },
-    {
-      "id": "cmxqvxeaix6uyq",
-      "name": "Lê Hoàng Vũ",
-      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam tỉnh An Giang, Chủ tịch Hội Cựu chiến binh tỉnh",
-      "unit": "Ban Thường trực",
-      "level": "Cấp tỉnh",
-      "phone": "0918412779",
-      "email": "",
-      "note": "",
-      "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T01:34:09.947Z"
+  "updatedAt": "2026-12-17T02:36:25.729Z"
 }
