@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 715,
+  "totalContacts": 721,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 649
+      "count": 655
     }
   ],
   "units": [
@@ -439,7 +439,7 @@
     {
       "name": "Xã Tây Yên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 12
     },
     {
       "name": "Xã Thạnh Đông",
@@ -7494,19 +7494,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919245006",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 370
-    },
-    {
-      "id": 493,
-      "name": "Đinh Thị Tuyết Dung",
-      "title": "Chủ tịch Ủy ban MTTQ xã Tây Yên",
-      "unit": "Xã Tây Yên",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0819245006",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 370
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 370,
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-492.jpg"
     },
     {
       "id": 494,
@@ -7516,8 +7508,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918517542",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 371
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 371,
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-494.jpg"
     },
     {
       "id": 495,
@@ -7527,8 +7522,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0941004313",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 372
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 372,
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-495.jpg"
     },
     {
       "id": 496,
@@ -7538,8 +7536,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919381124",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 373
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 373,
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-496.jpg"
     },
     {
       "id": 497,
@@ -7549,8 +7550,109 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0989213381",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 374
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 374,
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-497.jpg"
+    },
+    {
+      "id": 739,
+      "name": "Trần Thị Ánh Hồng",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0916319152",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-739.jpg"
+    },
+    {
+      "id": 740,
+      "name": "Lê Thị Mộng Nghi",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0942599388",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-740.jpg"
+    },
+    {
+      "id": 741,
+      "name": "Trần Thị Kim The",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0944319386",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-741.jpg"
+    },
+    {
+      "id": 742,
+      "name": "Huỳnh Quế Thông",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919744367",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-742.jpg"
+    },
+    {
+      "id": 743,
+      "name": "Lê Kim Gọn",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917685652",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-743.jpg"
+    },
+    {
+      "id": 744,
+      "name": "Lữ Tân Xuyên",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0978361414",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-744.jpg"
+    },
+    {
+      "id": 745,
+      "name": "Trang Tuấn Tú",
+      "title": "Chuyên viên",
+      "unit": "Xã Tây Yên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0834605652",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:06.216Z",
+      "updatedBy": "Trần Thị Kim The",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155606-CXFAH-745.jpg"
     },
     {
       "id": 498,
@@ -9314,5 +9416,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:18:35.989Z"
+  "updatedAt": "2026-12-17T09:19:06.216Z"
 }
