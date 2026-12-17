@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 721,
+  "totalContacts": 734,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 655
+      "count": 668
     }
   ],
   "units": [
@@ -79,7 +79,7 @@
     {
       "name": "Phường Hà Tiên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 18
     },
     {
       "name": "Phường Long Phú",
@@ -1741,8 +1741,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984408388",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 643
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 643,
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-102.jpg"
     },
     {
       "id": 103,
@@ -1752,8 +1755,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939009666",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 644
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 644,
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-103.jpg"
     },
     {
       "id": 104,
@@ -1763,8 +1769,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985676854",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 645
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 645,
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-104.jpg"
     },
     {
       "id": 105,
@@ -1774,8 +1783,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949355911",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 646
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 646,
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-105.jpg"
     },
     {
       "id": 106,
@@ -1785,8 +1797,193 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918166654",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 647
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 647,
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-106.jpg"
+    },
+    {
+      "id": 746,
+      "name": "Nguyễn Thị Anh Đào",
+      "title": "Phó Chủ tịch thường trực Ủy ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918604907",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-746.jpg"
+    },
+    {
+      "id": 747,
+      "name": "Lưu Thị Ngọc Yến",
+      "title": "Công chức - Phó chủ tịch Hội Nông dân phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988988159",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-747.jpg"
+    },
+    {
+      "id": 748,
+      "name": "Tạ Tuyết Phượng",
+      "title": "Công chức - Phó chủ tịch Hội Liên Hiệp Phụ nữ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0975435425",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-748.jpg"
+    },
+    {
+      "id": 749,
+      "name": "Châu Thị Kim Oanh",
+      "title": "Công chức - Phó bí thư Đoàn phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0974777655",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-749.jpg"
+    },
+    {
+      "id": 750,
+      "name": "Phạm Ngọc Quyền",
+      "title": "Công chức - Phó bí thư Đoàn phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0388865007",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-750.jpg"
+    },
+    {
+      "id": 751,
+      "name": "Trần Huy Cường",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918567182",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-751.jpg"
+    },
+    {
+      "id": 752,
+      "name": "Ngô Thị Cẩm Loan",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0986814644",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-752.jpg"
+    },
+    {
+      "id": 753,
+      "name": "Phan Thị Phê",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0355899604",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-753.jpg"
+    },
+    {
+      "id": 754,
+      "name": "Chau Chư",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919990634",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-754.jpg"
+    },
+    {
+      "id": 755,
+      "name": "Huỳnh Hồ Trọng",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919586826",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-755.jpg"
+    },
+    {
+      "id": 756,
+      "name": "Ngông Liếm",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0839364871",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-756.jpg"
+    },
+    {
+      "id": 757,
+      "name": "Trần Thị Thu Thảo",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949667617",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-757.jpg"
+    },
+    {
+      "id": 758,
+      "name": "Giang Mỹ Nữ",
+      "title": "Công chức uỷ ban MTTQ phường Hà Tiên",
+      "unit": "Phường Hà Tiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0915855533",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:19:34.496Z",
+      "updatedBy": "Trần Huy Cường",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-161348-FUKXQ-758.jpg"
     },
     {
       "id": 107,
@@ -9416,5 +9613,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:19:06.216Z"
+  "updatedAt": "2026-12-17T09:19:34.496Z"
 }
