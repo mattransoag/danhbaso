@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 645,
+  "totalContacts": 646,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 579
+      "count": 580
     }
   ],
   "units": [
@@ -329,7 +329,7 @@
     {
       "name": "Xã Long Thạnh",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Mỹ Đức",
@@ -4943,19 +4943,27 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917488498",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 433
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 433,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-374.jpg"
     },
     {
       "id": 375,
       "name": "Huỳnh Văn Khánh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Long Thạnh, Chủ tịch Hội Nông dân xã Long Thạnh",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Long Thạnh",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919762353",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 434
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 434,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-375.jpg"
     },
     {
       "id": 376,
@@ -4965,8 +4973,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0857930522",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 435
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 435,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-376.jpg"
     },
     {
       "id": 377,
@@ -4976,19 +4988,40 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939368506",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 436
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 436,
+      "email": "",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-377.jpg"
     },
     {
-      "id": 378,
-      "name": "Nguyễn Hoài Anh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Long Thạnh, Chủ tịch Hội Cựu chiến binh xã Long Thạnh",
+      "id": 659,
+      "name": "Lê Văn Thắng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã Long Thạnh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0812170757",
+      "phone": "0919829430",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 437
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-659.jpg"
+    },
+    {
+      "id": 660,
+      "name": "Huỳnh Văn Tới",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Long Thạnh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0826288880",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:35:40.288Z",
+      "updatedBy": "Nguyễn Văn Thơm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113039-C4DBN-660.jpg"
     },
     {
       "id": 379,
@@ -7965,5 +7998,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:35:12.792Z"
+  "updatedAt": "2026-12-17T04:35:40.288Z"
 }
