@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 760,
+  "totalContacts": 761,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 693
+      "count": 694
     }
   ],
   "units": [
@@ -414,7 +414,7 @@
     {
       "name": "Xã Tân An",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Xã Tân Hiệp",
@@ -7642,6 +7642,19 @@
       "sourceRow": 56
     },
     {
+      "id": 785,
+      "name": "Nguyễn Thị Yến",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
+      "unit": "Xã Tân An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0356321951",
+      "email": "ntyen.tanan@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:51:49.052Z",
+      "updatedBy": "Nguyễn Thị Yến"
+    },
+    {
       "id": 471,
       "name": "Đỗ Thanh Cường",
       "title": "Chủ tịch Ủy ban MTTQ xã Tân Hiệp",
@@ -10103,5 +10116,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:41:50.776Z"
+  "updatedAt": "2026-12-17T10:51:49.052Z"
 }
