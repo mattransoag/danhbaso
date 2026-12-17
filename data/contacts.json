@@ -2533,8 +2533,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0987579704",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 650
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 650,
+      "updatedAt": "2026-12-17T09:53:25.886Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-146.jpg"
     },
     {
       "id": 147,
@@ -2544,8 +2547,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0942722553",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 651
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 651,
+      "updatedAt": "2026-12-17T09:53:25.886Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-147.jpg"
     },
     {
       "id": 148,
@@ -2555,8 +2561,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948665575",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 652
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 652,
+      "updatedAt": "2026-12-17T09:53:25.886Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-148.jpg"
     },
     {
       "id": 149,
@@ -2566,8 +2575,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939466470",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 653
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 653,
+      "updatedAt": "2026-12-17T09:53:25.886Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-149.jpg"
     },
     {
       "id": 150,
@@ -2577,8 +2589,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0384884843",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 654
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 654,
+      "updatedAt": "2026-12-17T09:53:25.886Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-150.jpg"
     },
     {
       "id": 151,
@@ -9986,5 +10001,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:52:31.254Z"
+  "updatedAt": "2026-12-17T09:53:25.886Z"
 }
