@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 619,
+  "totalContacts": 620,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 553
+      "count": 554
     }
   ],
   "units": [
@@ -479,7 +479,7 @@
     {
       "name": "Xã U Minh Thượng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Vân Khánh",
@@ -6522,8 +6522,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918402424",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 329
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 329,
+      "email": "",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
     },
     {
       "id": 537,
@@ -6533,8 +6536,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918883740",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 330
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 330,
+      "email": "",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
     },
     {
       "id": 538,
@@ -6544,8 +6550,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949915995",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 331
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 331,
+      "email": "",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
     },
     {
       "id": 539,
@@ -6555,19 +6564,37 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0943099233",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 332
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 332,
+      "email": "",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
     },
     {
-      "id": 540,
-      "name": "Nguyễn Văn Mẫm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã U Minh Thượng, Chủ tịch Hội Cựu chiến binh xã U Minh Thượng",
+      "id": 626,
+      "name": "Trần Văn Nghiệp",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam xã U Minh Thượng, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã U Minh Thượng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0947510953",
+      "phone": "0919209640",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 333
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
+    },
+    {
+      "id": 627,
+      "name": "Nguyễn Văn Khỏe",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã U Minh Thượng",
+      "unit": "Xã U Minh Thượng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914298817",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:57:00.436Z",
+      "updatedBy": "Lâm Văn Đấu"
     },
     {
       "id": 541,
@@ -7484,5 +7511,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:56:13.898Z"
+  "updatedAt": "2026-12-17T03:57:00.436Z"
 }
