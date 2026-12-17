@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 660,
+  "totalContacts": 664,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 594
+      "count": 598
     }
   ],
   "units": [
@@ -199,7 +199,7 @@
     {
       "name": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Xã Châu Phú",
@@ -3311,57 +3311,119 @@
     {
       "id": 234,
       "name": "Võ Nguyễn Trung Thi",
-      "title": "Chủ tịch Ủy ban MTTQ xã Châu Phong",
+      "title": "Chủ tịch Ủy ban MTTQ Việt Nam xã Châu Phong",
       "unit": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0983114383",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 58
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 58,
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
     },
     {
       "id": 235,
-      "name": "Lâm Mỹ Ngọc",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Châu Phong, Chủ tịch Hội Liên hiệp Phụ nữ xã Châu Phong",
+      "name": "Nguyễn Thanh Sơn",
+      "title": "Phó Chủ tịch Chuyên trách Ủy ban MTTQ Việt Nam xã Châu Phong, Chủ tịch Hội Liên hiệp Phụ nữ xã Châu Phong",
       "unit": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0939407406",
+      "phone": "0919787621",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 59
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 59,
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
     },
     {
       "id": 236,
-      "name": "Lưu Văn Hoàng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Châu Phong, Chủ tịch Hội Nông dân xã Châu Phong",
+      "name": "Nguyễn Khắc Trung",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam xã Châu Phong, Chủ tịch Hội Nông dân xã Châu Phong",
       "unit": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0932893777",
+      "phone": "0948397949",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 60
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 60,
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
     },
     {
       "id": 237,
-      "name": "Trần Thanh Nhàn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Châu Phong, Bí thư Đoàn Thanh niên xã Châu Phong",
+      "name": "Trần Thị Nhẹ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam xã Châu Phong, Bí thư Đoàn Thanh niên xã Châu Phong",
       "unit": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0374768645",
+      "phone": "0979109312",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 61
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 61,
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
     },
     {
       "id": 238,
       "name": "Lương Chí Sĩ",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Châu Phong, Chủ tịch Hội Cựu chiến binh xã Châu Phong",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam xã Châu Phong, Chủ tịch Hội Cựu chiến binh xã Châu Phong",
       "unit": "Xã Châu Phong",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0855558288",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 62
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 62,
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
+    },
+    {
+      "id": 676,
+      "name": "Nguyễn Thị Lệ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ Việt Nam xã Châu Phong, Chủ tịch Hội Liên hiệp Phụ nữ xã Châu Phong",
+      "unit": "Xã Châu Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939616396",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
+    },
+    {
+      "id": 677,
+      "name": "Nguyễn Văn Thuận",
+      "title": "Công chức Văn phòng Ủy ban MTTQ Việt Nam xã Châu Phong, Phó Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Châu Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947622055",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
+    },
+    {
+      "id": 678,
+      "name": "Nguyễn Thanh Hồng",
+      "title": "Công chức Văn phòng Ủy ban MTTQ Việt Nam xã Châu Phong",
+      "unit": "Xã Châu Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919324271",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
+    },
+    {
+      "id": 679,
+      "name": "Nguyễn Phước Thiện",
+      "title": "Công chức Văn phòng Ủy ban MTTQ Việt Nam xã Châu Phong",
+      "unit": "Xã Châu Phong",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0978575955",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:48:44.160Z",
+      "updatedBy": "Nguyễn Phước Thiện"
     },
     {
       "id": 239,
@@ -8242,5 +8304,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:48:32.383Z"
+  "updatedAt": "2026-12-17T04:48:44.160Z"
 }
