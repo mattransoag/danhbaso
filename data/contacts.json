@@ -7685,8 +7685,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 52,
-      "updatedAt": "2026-12-17T10:52:12.383Z",
-      "updatedBy": "Nguyễn Thị Yến"
+      "updatedAt": "2026-12-17T17:20:34.855Z",
+      "updatedBy": "Trần Văn Phúc",
+      "email": "htgamla@gmail.com",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-203545-QXJAZ-466.jpg"
     },
     {
       "id": 467,
@@ -7696,8 +7698,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0907831418",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 53
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 53,
+      "updatedAt": "2026-12-17T17:20:34.855Z",
+      "updatedBy": "Trần Văn Phúc",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-203545-QXJAZ-467.jpg"
     },
     {
       "id": 468,
@@ -10310,5 +10315,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T17:20:21.911Z"
+  "updatedAt": "2026-12-17T17:20:34.855Z"
 }
