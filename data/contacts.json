@@ -5462,25 +5462,31 @@
     },
     {
       "id": 400,
-      "name": "Huỳnh Thanh Phong",
+      "name": "Võ Văn Minh",
       "title": "Chủ tịch Ủy ban MTTQ xã Nhơn Hội",
       "unit": "Xã Nhơn Hội",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0918401061",
+      "phone": "0943345510",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 30
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 30,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-400.jpg"
     },
     {
       "id": 401,
-      "name": "Phan Văn Thoại",
+      "name": "Huỳnh Tiến Sĩ",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Nhơn Hội, Chủ tịch Hội Nông dân xã Nhơn Hội",
       "unit": "Xã Nhơn Hội",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919612272",
+      "phone": "0949082652",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 31
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 31,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-401.jpg"
     },
     {
       "id": 402,
@@ -5490,8 +5496,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0368485535",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 32
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 32,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-402.jpg"
     },
     {
       "id": 403,
@@ -5501,19 +5510,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913972033",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 33
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 33,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-403.jpg"
     },
     {
       "id": 404,
       "name": "Huỳnh Thị Kiều Trang",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Nhơn Hội, Bí thư Đoàn Thanh niên xã Nhơn Hội",
+      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
       "unit": "Xã Nhơn Hội",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0972979346",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 34
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 34,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-404.jpg"
     },
     {
       "id": 405,
@@ -5523,8 +5538,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949733556",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 35
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 35,
+      "updatedAt": "2026-12-17T04:45:12.579Z",
+      "updatedBy": "Nguyễn Minh Trí",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-113959-4S3YG-405.jpg"
     },
     {
       "id": 406,
@@ -8238,5 +8256,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:44:41.158Z"
+  "updatedAt": "2026-12-17T04:45:12.579Z"
 }
