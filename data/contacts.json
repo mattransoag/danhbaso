@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 626,
+  "totalContacts": 627,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 560
+      "count": 561
     }
   ],
   "units": [
@@ -139,7 +139,7 @@
     {
       "name": "Xã An Châu",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã An Cư",
@@ -2496,8 +2496,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0983383690",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 186
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 186,
+      "email": "",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
     },
     {
       "id": 167,
@@ -2507,8 +2510,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0356905115",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 187
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 187,
+      "email": "",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
     },
     {
       "id": 168,
@@ -2518,8 +2524,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977159298",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 188
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 188,
+      "email": "",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
     },
     {
       "id": 169,
@@ -2529,8 +2538,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0969213707",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 189
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 189,
+      "email": "",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
     },
     {
       "id": 170,
@@ -2540,8 +2552,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0965834354",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 190
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 190,
+      "email": "",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
+    },
+    {
+      "id": 636,
+      "name": "Phạm Thị Bé Tư",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã An Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0987834463",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:03:48.377Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng"
     },
     {
       "id": 171,
@@ -7632,5 +7660,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:03:39.045Z"
+  "updatedAt": "2026-12-17T04:03:48.377Z"
 }
