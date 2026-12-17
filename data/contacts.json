@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 769,
+  "totalContacts": 773,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 702
+      "count": 706
     }
   ],
   "units": [
@@ -509,7 +509,7 @@
     {
       "name": "Xã Vĩnh Hanh",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Xã Vĩnh Hậu",
@@ -9507,19 +9507,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0396987512",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 204
-    },
-    {
-      "id": 568,
-      "name": "Nguyễn Tấn Khoa",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hanh, Chủ tịch Hội Nông dân xã Vĩnh Hanh",
-      "unit": "Xã Vĩnh Hanh",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0987675252",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 205
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 204,
+      "email": "nttkieu.vinhhanh@angiang.gov.vn",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-567.jpg"
     },
     {
       "id": 569,
@@ -9529,8 +9522,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919133205",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 206
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 206,
+      "email": "ttdhien.vinhhanh@angiang.gov.vn",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya"
     },
     {
       "id": 570,
@@ -9540,8 +9536,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944449223",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 207
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 207,
+      "email": "kimcuong26091992@gmail.com",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-570.jpg"
     },
     {
       "id": 571,
@@ -9551,8 +9551,80 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939900947",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 208
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 208,
+      "email": "ntlich.vinhhanh@angiang.gov.vn",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya"
+    },
+    {
+      "id": 795,
+      "name": "Lê Văn Khiêm",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ Việt Nam",
+      "unit": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0907312279",
+      "email": "Lvkhiem1979@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-795.jpg"
+    },
+    {
+      "id": 796,
+      "name": "Nguyễn Văn Vũ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hanh, kiêm Chủ tịch Hội Nông dân",
+      "unit": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0944966022",
+      "email": "vanvu.btgct@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya"
+    },
+    {
+      "id": 797,
+      "name": "Châu Thị Kim Khuya",
+      "title": "Chuyên viên Văn phòng MTTQ",
+      "unit": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939084335",
+      "email": "kimkhuyann1984@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-797.jpg"
+    },
+    {
+      "id": 798,
+      "name": "Ngô Thị Thu Thảo",
+      "title": "Chuyên viên Văn phong MTTQ",
+      "unit": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0902994545",
+      "email": "ngothao0902994545t@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-798.jpg"
+    },
+    {
+      "id": 799,
+      "name": "Nguyễn Thị Cẩm Tú",
+      "title": "Chuyên viên Văn phong MTTQ",
+      "unit": "Xã Vĩnh Hanh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0368572582",
+      "email": "nguyentu2582@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T17:21:06.191Z",
+      "updatedBy": "Châu Thị Kim Khuya",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-212502-R2C8V-799.jpg"
     },
     {
       "id": 572,
@@ -10325,5 +10397,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T17:20:49.361Z"
+  "updatedAt": "2026-12-17T17:21:06.191Z"
 }
