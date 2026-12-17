@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 696,
+  "totalContacts": 703,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 630
+      "count": 637
     }
   ],
   "units": [
@@ -209,7 +209,7 @@
     {
       "name": "Xã Châu Thành",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 12
     },
     {
       "name": "Xã Chợ Mới",
@@ -3647,6 +3647,97 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 493
+    },
+    {
+      "id": 713,
+      "name": "Danh Thanh",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917758287",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 714,
+      "name": "Nguyễn Ngọc Minh",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0832961838",
+      "email": "nnminh280292@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 715,
+      "name": "Nguyễn Thị Hồng Minh",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945409117",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 716,
+      "name": "Danh Việt",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0366893589",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 717,
+      "name": "Võ Thị Kim Thúy",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0382468428",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 718,
+      "name": "Trần Thanh Bảo",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0916781092",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
+    },
+    {
+      "id": 719,
+      "name": "Huỳnh Ngọc Dung",
+      "title": "Chuyên viên",
+      "unit": "Xã Châu Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947781863",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T07:50:22.951Z",
+      "updatedBy": "ngocminh nguyen"
     },
     {
       "id": 249,
@@ -8886,5 +8977,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:50:07.715Z"
+  "updatedAt": "2026-12-17T07:50:22.951Z"
 }
