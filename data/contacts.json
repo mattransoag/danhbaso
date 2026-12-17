@@ -9033,19 +9033,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919382767",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 287
-    },
-    {
-      "id": 605,
-      "name": "Phùng Duy Nam",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Trạch, Chủ tịch Hội Nông dân xã Vĩnh Trạch",
-      "unit": "Xã Vĩnh Trạch",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0939919134",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 288
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 287,
+      "email": "ttttruc.vinhtrach@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:02.149Z",
+      "updatedBy": "Hồ Văn Dững",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153940-JLEHL-604.jpg"
     },
     {
       "id": 606,
@@ -9055,8 +9048,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0982990002",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 289
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 289,
+      "email": "hvphung.vinhtrach@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:02.149Z",
+      "updatedBy": "Hồ Văn Dững",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153940-JLEHL-606.jpg"
     },
     {
       "id": 607,
@@ -9066,19 +9063,41 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0902437474",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 290
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 290,
+      "email": "nttham.vinhtrach@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:02.149Z",
+      "updatedBy": "Hồ Văn Dững",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153940-JLEHL-607.jpg"
     },
     {
       "id": 608,
       "name": "Lê Thị Sơn Ca",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Trạch, Bí thư Đoàn Thanh niên xã Vĩnh Trạch",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Trạch",
       "unit": "Xã Vĩnh Trạch",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0366291091",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 291
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 291,
+      "email": "ltsca.vinhtrach@angiang.gov.vn",
+      "updatedAt": "2026-12-17T08:48:02.149Z",
+      "updatedBy": "Hồ Văn Dững",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153940-JLEHL-608.jpg"
+    },
+    {
+      "id": 731,
+      "name": "Trần Văn Đức",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Trạch, Chủ tịch Hội nông dân xã Vĩnh Trạch",
+      "unit": "Xã Vĩnh Trạch",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919388825",
+      "email": "ducvinhchanh2023@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:48:02.149Z",
+      "updatedBy": "Hồ Văn Dững",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153940-JLEHL-731.jpg"
     },
     {
       "id": 609,
@@ -9193,5 +9212,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:47:41.034Z"
+  "updatedAt": "2026-12-17T08:48:02.149Z"
 }
