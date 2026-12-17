@@ -3490,14 +3490,17 @@
     },
     {
       "id": 254,
-      "name": "Cao Minh Hải",
+      "name": "Phan Văn Quí",
       "title": "Chủ tịch Ủy ban MTTQ xã Chợ Vàm",
       "unit": "Xã Chợ Vàm",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919229424",
+      "phone": "0919140246",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 89
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 89,
+      "email": "",
+      "updatedAt": "2026-12-17T04:33:35.706Z",
+      "updatedBy": "Võ Thị Ngọc Quí"
     },
     {
       "id": 255,
@@ -3544,15 +3547,17 @@
       "sourceRow": 93
     },
     {
-      "id": 259,
-      "name": "Nhan Thị Bảo Ngọc",
-      "title": "VP Ủy ban MTTQ xã Chợ Vàm",
+      "id": 639,
+      "name": "Nguyễn Tự Trọng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Chợ Vàm",
       "unit": "Xã Chợ Vàm",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0944054426",
+      "phone": "0942272482",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 94
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:33:35.706Z",
+      "updatedBy": "Võ Thị Ngọc Quí"
     },
     {
       "id": 260,
@@ -7700,5 +7705,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:33:17.646Z"
+  "updatedAt": "2026-12-17T04:33:35.706Z"
 }
