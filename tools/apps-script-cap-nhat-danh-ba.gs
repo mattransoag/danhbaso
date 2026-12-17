@@ -90,7 +90,7 @@ function submitProposal_(payload) {
 function adminList_(payload) {
   verifyAdmin_(payload.adminToken);
   // Chỉ đọc 7 cột hiển thị, không đọc cột JSON đề xuất nặng khi liệt kê.
-  var rows = readProposals_(proposalSheet_(), 7);
+  var rows = readProposals_(proposalSheet_(), 8);
   return {
     ok: true,
     proposals: rows.filter(function (r) { return r.status === 'Chờ duyệt'; })
@@ -136,6 +136,11 @@ function adminApprove_(payload) {
     item.updatedAt = now;
     item.updatedBy = found.proposal.senderName;
     if (!old) delete item.avatar;
+    if (c.avatarData) {
+      var avatarPath = 'assets/avatars/de-xuat-' + found.proposal.id + '-' + item.id + '.jpg';
+      githubPutBase64_(avatarPath, c.avatarData.split(',')[1], messageAvatar_(unit), token);
+      item.avatar = avatarPath;
+    }
     delete item.phoneWarning;
     return item;
   });
@@ -268,7 +273,8 @@ function publicProposal_(r) {
   return {
     id: r.id, submittedAt: r.submittedAt, status: r.status, unit: r.unit,
     senderName: r.senderName, senderPhone: r.senderPhone,
-    changes: r.changes
+    changes: r.changes,
+    avatarPreviews: avatarPreviews_(r.contactsJson)
   };
 }
 
@@ -299,6 +305,34 @@ function updateProposalRow_(sheet, row, status, reviewer, note) {
 
 /* ---------- Dữ liệu danh bạ ---------- */
 
+function cleanAvatarData_(v) {
+  v = String(v || '');
+  if (!v) return '';
+  if (v.length > 45000 || !/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(v)) {
+    throw new Error('Ảnh chân dung quá lớn hoặc chưa đúng định dạng JPEG.');
+  }
+  return v;
+}
+function avatarPreviews_(contactsJson) {
+  try {
+    return JSON.parse(contactsJson || '[]').filter(function (c) { return c.avatarData; })
+      .map(function (c) { return { name: cleanText_(c.name, 120), avatarData: cleanAvatarData_(c.avatarData) }; });
+  } catch (e) { return []; }
+}
+function messageAvatar_(unit) { return 'Ảnh chân dung đề xuất cấp xã ' + unit + ' đã duyệt'; }
+function githubPutBase64_(path, base64, message, token) {
+  var sha = '';
+  try { sha = githubGetFile_(path, token).sha; } catch (e) {}
+  var body = { message: message, content: base64, branch: BRANCH };
+  if (sha) body.sha = sha;
+  var res = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/contents/' + path, {
+    method: 'put', contentType: 'application/json', headers: githubHeaders_(token),
+    payload: JSON.stringify(body), muteHttpExceptions: true
+  });
+  if (res.getResponseCode() !== 200 && res.getResponseCode() !== 201) {
+    throw new Error('Không ghi được ảnh chân dung lên GitHub (' + res.getResponseCode() + ').');
+  }
+}
 function validateContacts_(contactsIn) {
   if (!Array.isArray(contactsIn) || contactsIn.length < 1 || contactsIn.length > 30) {
     throw new Error('Danh sách đơn vị phải có từ 1 đến 30 người.');
@@ -310,7 +344,8 @@ function validateContacts_(contactsIn) {
       title: cleanText_(c.title, 300),
       phone: cleanPhone_(c.phone),
       email: cleanText_(c.email, 160),
-      note: cleanText_(c.note, 500)
+      note: cleanText_(c.note, 500),
+      avatarData: cleanAvatarData_(c.avatarData)
     };
     if (!item.name || !item.title) throw new Error('Dòng ' + (i + 1) + ': thiếu họ tên hoặc chức vụ.');
     if (!validPhone_(item.phone)) throw new Error('Dòng ' + (i + 1) + ' (' + item.name + '): số điện thoại chưa đúng.');
