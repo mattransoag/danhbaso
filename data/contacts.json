@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 664,
+  "totalContacts": 665,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 598
+      "count": 599
     }
   ],
   "units": [
@@ -249,7 +249,7 @@
     {
       "name": "Xã Đông Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Đông Thái",
@@ -4235,6 +4235,20 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 353
+    },
+    {
+      "id": 680,
+      "name": "Lê Thanh Toàn",
+      "title": "Công chức",
+      "unit": "Xã Đông Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949535286",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:02:35.000Z",
+      "updatedBy": "Lê Thanh Toàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-123658-BATVE-680.jpg"
     },
     {
       "id": 291,
@@ -8304,5 +8318,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:48:44.160Z"
+  "updatedAt": "2026-12-17T06:02:35.000Z"
 }
