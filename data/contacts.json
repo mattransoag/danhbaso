@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 618,
+  "totalContacts": 619,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 552
+      "count": 553
     }
   ],
   "units": [
@@ -489,7 +489,7 @@
     {
       "name": "Xã Vĩnh An",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Vĩnh Bình",
@@ -6629,8 +6629,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985144001",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 210
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 210,
+      "email": "",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 547,
@@ -6640,8 +6643,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984003902",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 211
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 211,
+      "email": "",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 548,
@@ -6651,8 +6657,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0397636366",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 212
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 212,
+      "email": "",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 549,
@@ -6662,8 +6671,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984124123",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 213
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 213,
+      "email": "",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 550,
@@ -6673,8 +6685,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913183395",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 214
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 214,
+      "email": "",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
+    },
+    {
+      "id": 624,
+      "name": "Đinh Thị Kiều Trang",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977989150",
+      "email": "",
+      "note": "Phó Chủ tịch thường trực",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 551,
@@ -7425,5 +7453,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:53:52.914Z"
+  "updatedAt": "2026-12-17T03:54:29.021Z"
 }
