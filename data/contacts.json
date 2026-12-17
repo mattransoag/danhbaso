@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 761,
+  "totalContacts": 764,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 694
+      "count": 697
     }
   ],
   "units": [
@@ -514,7 +514,7 @@
     {
       "name": "Xã Vĩnh Hậu",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 9
     },
     {
       "name": "Xã Vĩnh Hòa",
@@ -9421,14 +9421,16 @@
     },
     {
       "id": 575,
-      "name": "Huỳnh Thanh Duy",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hậu, Bí thư Đoàn Thanh niên xã Vĩnh Hậu",
+      "name": "Âu Đức Minh",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Hậu",
       "unit": "Xã Vĩnh Hậu",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0979656932",
+      "phone": "0989680401",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 26
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 26,
+      "updatedAt": "2026-12-17T10:52:01.183Z",
+      "updatedBy": "Nguyễn Thị Thanh Xuyên"
     },
     {
       "id": 576,
@@ -9451,6 +9453,45 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 28
+    },
+    {
+      "id": 786,
+      "name": "Nguyễn Cao Kỳ",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hậu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917334338",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:52:01.183Z",
+      "updatedBy": "Nguyễn Thị Thanh Xuyên"
+    },
+    {
+      "id": 787,
+      "name": "Nguyễn Văn Phước",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hậu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0978288555",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:52:01.183Z",
+      "updatedBy": "Nguyễn Thị Thanh Xuyên"
+    },
+    {
+      "id": 788,
+      "name": "Nguyễn Văn Minh",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Hậu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0933303538",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:52:01.183Z",
+      "updatedBy": "Nguyễn Thị Thanh Xuyên"
     },
     {
       "id": 579,
@@ -10116,5 +10157,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:51:49.052Z"
+  "updatedAt": "2026-12-17T10:52:01.183Z"
 }
