@@ -427,7 +427,7 @@ function validateContacts_(contactsIn) {
     };
     if (!item.name || !item.title) throw new Error('Dòng ' + (i + 1) + ': thiếu họ tên hoặc chức vụ.');
     if (!validPhone_(item.phone)) throw new Error('Dòng ' + (i + 1) + ' (' + item.name + '): số điện thoại chưa đúng.');
-    if (item.email && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(item.email)) {
+    if (item.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(item.email)) {
       throw new Error('Dòng ' + (i + 1) + ': email chưa đúng.');
     }
     return item;
@@ -826,4 +826,3 @@ function testSafeProposalMerge() {
   assert(merged[0].name===a.name && merged[0].avatar===newPhoto.avatar && warn.length===1,'tránh gắn ảnh sai người khi thay định danh');
   Logger.log('PASS: 18 kiểm thử an toàn; không truy cập dữ liệu thật.');
 }
-
