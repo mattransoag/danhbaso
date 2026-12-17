@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 625,
+  "totalContacts": 626,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 559
+      "count": 560
     }
   ],
   "units": [
@@ -59,7 +59,7 @@
     {
       "name": "Đặc khu Thổ Châu",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Phường Bình Đức",
@@ -1456,8 +1456,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948159557",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 672
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 672,
+      "email": "",
+      "updatedAt": "2026-12-17T04:01:18.647Z",
+      "updatedBy": "Huỳnh Thị Tường Vi"
     },
     {
       "id": 81,
@@ -1467,8 +1470,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0934152005",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 673
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 673,
+      "email": "",
+      "updatedAt": "2026-12-17T04:01:18.647Z",
+      "updatedBy": "Huỳnh Thị Tường Vi"
     },
     {
       "id": 82,
@@ -1478,8 +1484,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0368433699",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 674
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 674,
+      "email": "",
+      "updatedAt": "2026-12-17T04:01:18.647Z",
+      "updatedBy": "Huỳnh Thị Tường Vi"
     },
     {
       "id": 83,
@@ -1489,8 +1498,24 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977037890",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 675
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 675,
+      "email": "",
+      "updatedAt": "2026-12-17T04:01:18.647Z",
+      "updatedBy": "Huỳnh Thị Tường Vi"
+    },
+    {
+      "id": 635,
+      "name": "Phạm Văn Huy",
+      "title": "Phó Chủ tịch Ủy ban MTTQ đặc khu, Chủ tịch Hội Cựu chiến binh đặc khu",
+      "unit": "Đặc khu Thổ Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0379296207",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T04:01:18.647Z",
+      "updatedBy": "Huỳnh Thị Tường Vi"
     },
     {
       "id": 84,
@@ -7607,5 +7632,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:59:20.840Z"
+  "updatedAt": "2026-12-17T04:01:18.647Z"
 }
