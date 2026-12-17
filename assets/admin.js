@@ -328,6 +328,7 @@
     var src = pending ? pending.previewUrl : c.avatar;
     prev.innerHTML = esc(initials(c.name)) + (src ? '<img src="' + esc(src) + '" alt="" onerror="this.remove()">' : "");
     $("removeAvatarBtn").hidden = !c.avatar;
+    $("editAvatarBtn").hidden = !c.avatar;
   }
 
   function openEditor(c) {
@@ -390,45 +391,23 @@
     setStatus("loginStatus", "Đã đăng xuất, token đã xóa khỏi phiên trình duyệt.", "ok");
   }
 
-  // Cắt vuông giữa ảnh, thu tối đa 512x512, nén WebP (không hỗ trợ thì JPEG).
-  function processImage(file) {
-    var url = URL.createObjectURL(file);
-    var img = new Image();
-    return new Promise(function (resolve, reject) {
-      img.onload = function () {
-        try {
-          var side = Math.min(img.naturalWidth, img.naturalHeight);
-          var size = Math.min(512, side);
-          var canvas = document.createElement("canvas");
-          canvas.width = size; canvas.height = size;
-          var ctx = canvas.getContext("2d");
-          ctx.drawImage(img,
-            (img.naturalWidth - side) / 2, (img.naturalHeight - side) / 2, side, side,
-            0, 0, size, size);
-          canvas.toBlob(function (blob) {
-            if (blob && blob.type === "image/webp") return finish(blob, "webp");
-            canvas.toBlob(function (jpg) {
-              if (jpg) finish(jpg, "jpg"); else reject(new Error("Không nén được ảnh này, thử ảnh JPG/PNG khác."));
-            }, "image/jpeg", 0.85);
-          }, "image/webp", 0.85);
-          function finish(blob, ext) {
-            var reader = new FileReader();
-            reader.onload = function () {
-              resolve({
-                ext: ext,
-                base64: String(reader.result).split(",")[1],
-                previewUrl: URL.createObjectURL(blob),
-                bytes: blob.size
-              });
-            };
-            reader.onerror = function () { reject(new Error("Không đọc được ảnh đã nén.")); };
-            reader.readAsDataURL(blob);
-          }
-        } catch (e) { reject(e); }
-      };
-      img.onerror = function () { reject(new Error("Không mở được file ảnh này. Chọn ảnh JPG, PNG hoặc WebP.")); };
-      img.src = url;
-    });
+  // Chỉ thay ảnh trong bản đang sửa sau khi người dùng xác nhận cắt ảnh.
+  function editAvatar(c, source) {
+    if (!c || !source || busy) return;
+    if (!c.name.trim()) { showNotice("Chưa có họ tên", "Nhập họ tên trước khi chỉnh ảnh."); return; }
+    if (!window.DanhBaCrop) { showNotice("Chưa tải được công cụ ảnh", "Tải lại trang rồi thử lại."); return; }
+    var startToken = token;
+    window.DanhBaCrop(source, {name:c.name}).then(function (img) {
+      if (!img || busy || token !== startToken || selected() !== c) return;
+      var path = "assets/avatars/" + slugify(c.name) + "-" + String(c.id).replace(/[^a-zA-Z0-9]/g, "") +
+        "-" + Date.now().toString(36) + "." + img.ext;
+      var old = c.avatar;
+      pendingAvatars[path] = { base64: img.base64, previewUrl: img.previewUrl, uploaded: false };
+      c.avatar = path;
+      if (old && pendingAvatars[old] && !contacts.some(function (p) { return p.avatar === old; })) delete pendingAvatars[old];
+      renderPreview(c); renderList();
+      setStatus("saveStatus", "Ảnh đã sẵn sàng (" + Math.round(img.bytes / 1024) + " KB, 512×512). Bấm “Lưu lên GitHub” để xuất bản.");
+    }).catch(function (err) { setStatus("saveStatus", esc(err.message), "err"); });
   }
 
   function save() {
@@ -892,19 +871,14 @@
 
     $("avatarFile").addEventListener("change", function () {
       var c = selected(), file = $("avatarFile").files[0];
-      if (!c || !file) return;
-      if (!c.name.trim()) { showNotice("Chưa có họ tên", "Nhập họ tên trước khi tải ảnh."); $("avatarFile").value = ""; return; }
-      setStatus("saveStatus", "Đang cắt và nén ảnh…");
-      processImage(file).then(function (img) {
-        var path = "assets/avatars/" + slugify(c.name) + "-" + String(c.id).replace(/[^a-zA-Z0-9]/g, "") +
-          "-" + Date.now().toString(36) + "." + img.ext;
-        pendingAvatars[path] = { base64: img.base64, previewUrl: img.previewUrl, uploaded: false };
-        c.avatar = path;
-        renderPreview(c); renderList();
-        setStatus("saveStatus", "Ảnh đã sẵn sàng (" + Math.round(img.bytes / 1024) + " KB). Bấm “Áp dụng thay đổi” nếu còn sửa thông tin, rồi “Lưu lên GitHub” để tải ảnh và xuất bản.");
-      }).catch(function (err) {
-        setStatus("saveStatus", esc(err.message), "err");
-      });
+      $("avatarFile").value = "";
+      if (c && file) editAvatar(c, file);
+    });
+    $("editAvatarBtn").addEventListener("click", function () {
+      var c = selected();
+      if (!c || !c.avatar) return;
+      var p = pendingAvatars[c.avatar];
+      editAvatar(c, p ? p.previewUrl : c.avatar);
     });
 
     $("removeAvatarBtn").addEventListener("click", function () {
