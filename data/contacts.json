@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 620,
+  "totalContacts": 621,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 554
+      "count": 555
     }
   ],
   "units": [
@@ -49,7 +49,7 @@
     {
       "name": "Đặc khu Kiên Hải",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Đặc khu Phú Quốc",
@@ -1296,8 +1296,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 657,
       "email": "",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 70,
@@ -1310,8 +1310,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 658,
       "email": "",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 71,
@@ -1324,8 +1324,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 659,
       "email": "",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 72,
@@ -1338,8 +1338,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 660,
       "email": "",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 73,
@@ -1352,8 +1352,8 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 661,
       "email": "",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ"
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 619,
@@ -1365,9 +1365,22 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T02:36:25.729Z",
-      "updatedBy": "Khánh Vũ",
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương",
       "avatar": "assets/avatars/de-xuat-DX-20261217-093515-W9179-619.jpg"
+    },
+    {
+      "id": 628,
+      "name": "Lâm Ánh Quyền",
+      "title": "Phó Chủ tịch Ủy ban MTTQ đặc khu, Chủ tịch Công đoàn đặc khu",
+      "unit": "Đặc khu Kiên Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913474363",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:44.520Z",
+      "updatedBy": "Nguyễn Thị Nương"
     },
     {
       "id": 74,
@@ -7511,5 +7524,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:57:00.436Z"
+  "updatedAt": "2026-12-17T03:58:44.520Z"
 }
