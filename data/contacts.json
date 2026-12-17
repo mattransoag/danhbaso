@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 736,
+  "totalContacts": 744,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 670
+      "count": 678
     }
   ],
   "units": [
@@ -259,7 +259,7 @@
     {
       "name": "Xã Giang Thành",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 14
     },
     {
       "name": "Xã Giồng Riềng",
@@ -4894,8 +4894,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 541,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-296.jpg"
     },
     {
       "id": 297,
@@ -4908,8 +4909,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 542,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-297.jpg"
     },
     {
       "id": 299,
@@ -4922,8 +4924,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 544,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-299.jpg"
     },
     {
       "id": 300,
@@ -4936,8 +4939,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 545,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-300.jpg"
     },
     {
       "id": 620,
@@ -4949,8 +4953,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-620.jpg"
     },
     {
       "id": 621,
@@ -4962,8 +4967,117 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T03:53:18.878Z",
-      "updatedBy": "Nguyễn Thị Duyên"
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-621.jpg"
+    },
+    {
+      "id": 761,
+      "name": "Danh Thuyền",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0855988664",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh"
+    },
+    {
+      "id": 762,
+      "name": "Lê Thị Kim Ngân",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0348754647",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-762.jpg"
+    },
+    {
+      "id": 763,
+      "name": "Cao Hoài Lượm",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0354684061",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh"
+    },
+    {
+      "id": 764,
+      "name": "Tăng Văn Cân",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0944788611",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-764.jpg"
+    },
+    {
+      "id": 765,
+      "name": "Trần Thị Sương",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0973554733",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh"
+    },
+    {
+      "id": 766,
+      "name": "Mai Tương Lai",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919165827",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh"
+    },
+    {
+      "id": 767,
+      "name": "Lê Ngọc Tiên",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0911879526",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-767.jpg"
+    },
+    {
+      "id": 768,
+      "name": "Trần Quốc Tỉnh",
+      "title": "Chuyên viên Uỷ ban MTTQ Việt Nam xã",
+      "unit": "Xã Giang Thành",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0867741005",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:39:58.879Z",
+      "updatedBy": "Trần Quốc Tỉnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-162600-NLC87-768.jpg"
     },
     {
       "id": 301,
@@ -9641,5 +9755,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:20:09.057Z"
+  "updatedAt": "2026-12-17T09:39:58.879Z"
 }
