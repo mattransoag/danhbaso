@@ -6783,7 +6783,7 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 210,
       "email": "",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
@@ -6797,7 +6797,7 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 211,
       "email": "",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
@@ -6811,7 +6811,7 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 212,
       "email": "",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
@@ -6825,7 +6825,7 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 213,
       "email": "",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
@@ -6839,20 +6839,20 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 214,
       "email": "",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
       "id": 624,
       "name": "Đinh Thị Kiều Trang",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "title": "Phó Chủ tịch Thường trực",
       "unit": "Xã Vĩnh An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977989150",
       "email": "",
-      "note": "Phó Chủ tịch thường trực",
+      "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T03:54:29.021Z",
+      "updatedAt": "2026-12-17T04:03:39.045Z",
       "updatedBy": "Lý Đường Huy Toàn"
     },
     {
@@ -7632,5 +7632,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:01:18.647Z"
+  "updatedAt": "2026-12-17T04:03:39.045Z"
 }
