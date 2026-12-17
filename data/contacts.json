@@ -7672,8 +7672,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 51,
-      "updatedAt": "2026-12-17T10:52:12.383Z",
-      "updatedBy": "Nguyễn Thị Yến"
+      "updatedAt": "2026-12-17T17:20:49.361Z",
+      "updatedBy": "Trần Văn Phúc",
+      "email": "tranthienhao.270919@gmail.com",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-205220-EOG7Z-465.jpg"
     },
     {
       "id": 466,
@@ -7712,8 +7714,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0772477725",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 54
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 54,
+      "email": "nguyenthanhlilag@gmail.com",
+      "updatedAt": "2026-12-17T17:20:49.361Z",
+      "updatedBy": "Trần Văn Phúc",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-205220-EOG7Z-468.jpg"
     },
     {
       "id": 469,
@@ -7723,8 +7729,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0941504448",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 55
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 55,
+      "email": "tuanasxhvx@gmail.com",
+      "updatedAt": "2026-12-17T17:20:49.361Z",
+      "updatedBy": "Trần Văn Phúc",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-205220-EOG7Z-469.jpg"
     },
     {
       "id": 470,
@@ -10315,5 +10325,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T17:20:34.855Z"
+  "updatedAt": "2026-12-17T17:20:49.361Z"
 }
