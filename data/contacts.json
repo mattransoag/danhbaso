@@ -6957,19 +6957,27 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918888747",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 280
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 280,
+      "email": "leduyen8288@gmail.com",
+      "updatedAt": "2026-12-17T12:30:20.723Z",
+      "updatedBy": "Nguyễn Phúc Điền",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-184131-FWGT8-433.jpg"
     },
     {
       "id": 434,
       "name": "Trần Thị Minh Tâm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Phú Hòa, Chủ tịch Hội Liên hiệp Phụ nữ xã Phú Hòa",
+      "title": "Phó Chủ tịch Thường trực Uỷ ban MTTQ Việt Nam xã Phú Hoà",
       "unit": "Xã Phú Hòa",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0983242510",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 281
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 281,
+      "email": "songngamalone@gmail.com",
+      "updatedAt": "2026-12-17T12:30:20.723Z",
+      "updatedBy": "Nguyễn Phúc Điền",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-184131-FWGT8-434.jpg"
     },
     {
       "id": 435,
@@ -6979,8 +6987,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0961244310",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 282
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 282,
+      "email": "levudanthanh0605@gmail.com",
+      "updatedAt": "2026-12-17T12:30:20.723Z",
+      "updatedBy": "Nguyễn Phúc Điền",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-184131-FWGT8-435.jpg"
     },
     {
       "id": 436,
@@ -6990,8 +7002,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946556552",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 283
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 283,
+      "email": "Phanvankha1977@mgail.com",
+      "updatedAt": "2026-12-17T12:30:20.723Z",
+      "updatedBy": "Nguyễn Phúc Điền",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-184131-FWGT8-436.jpg"
     },
     {
       "id": 437,
@@ -7001,8 +7017,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0334101002",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 284
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 284,
+      "email": "httuanmku@gmail.com",
+      "updatedAt": "2026-12-17T12:30:20.723Z",
+      "updatedBy": "Nguyễn Phúc Điền",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-184131-FWGT8-437.jpg"
     },
     {
       "id": 438,
@@ -10179,5 +10199,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T12:29:59.189Z"
+  "updatedAt": "2026-12-17T12:30:20.723Z"
 }
