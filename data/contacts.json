@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 621,
+  "totalContacts": 625,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 555
+      "count": 559
     }
   ],
   "units": [
@@ -104,7 +104,7 @@
     {
       "name": "Phường Tân Châu",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 10
     },
     {
       "name": "Phường Thới Sơn",
@@ -2006,8 +2006,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919229665",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 593
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 593,
+      "email": "",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
     },
     {
       "id": 131,
@@ -2017,8 +2020,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913180542",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 594
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 594,
+      "email": "",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
     },
     {
       "id": 132,
@@ -2028,19 +2034,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0915749307",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 595
-    },
-    {
-      "id": 133,
-      "name": "Trần Thị Hoa",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Tân Châu, Chủ tịch Liên đoàn Lao động phường Tân Châu",
-      "unit": "Phường Tân Châu",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919140929",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 596
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 595,
+      "email": "",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
     },
     {
       "id": 134,
@@ -2050,8 +2048,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0842200084",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 597
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 597,
+      "email": "",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
     },
     {
       "id": 135,
@@ -2061,8 +2062,76 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917935777",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 598
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 598,
+      "email": "",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
+    },
+    {
+      "id": 629,
+      "name": "Nguyễn Hữu Nghị",
+      "title": "Phó chủ tịch Ủy ban MTTQ phường Tân Châu, Chủ tịch Hội Nông dân",
+      "unit": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914632155",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
+    },
+    {
+      "id": 630,
+      "name": "Nguyễn Thanh Hùng",
+      "title": "Chuyên viên Ủy ban MTTQ phường Tân Châu",
+      "unit": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0983429942",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
+    },
+    {
+      "id": 631,
+      "name": "Nguyễn Thị Thùy Trang",
+      "title": "Chuyên viên Ủy ban MTTQ phường Tân Châu",
+      "unit": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949882755",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
+    },
+    {
+      "id": 632,
+      "name": "Nguyễn Tấn Lợi",
+      "title": "Chuyên viên Ủy ban MTTQ phường Tân Châu",
+      "unit": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0354606430",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
+    },
+    {
+      "id": 633,
+      "name": "Trần Thị Cẩm Tiên",
+      "title": "Chuyên viên Ủy ban MTTQ phường Tân Châu",
+      "unit": "Phường Tân Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0853858572",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T03:58:53.482Z",
+      "updatedBy": "Nguyễn Thị Hằng"
     },
     {
       "id": 136,
@@ -7524,5 +7593,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T03:58:44.520Z"
+  "updatedAt": "2026-12-17T03:58:53.482Z"
 }
