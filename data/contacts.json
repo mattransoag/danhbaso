@@ -5506,8 +5506,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0389344460",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 118
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 118,
+      "updatedAt": "2026-12-17T07:39:54.689Z",
+      "updatedBy": "Lý Văn Lắm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-142610-GCI7K-383.jpg"
     },
     {
       "id": 384,
@@ -8753,5 +8756,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:22:28.463Z"
+  "updatedAt": "2026-12-17T07:39:54.689Z"
 }
