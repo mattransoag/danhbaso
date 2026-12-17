@@ -689,7 +689,9 @@
       "phone": "0964707272",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/nguyen-duc-duc-thanh-14-mxrdx8nl.jpg",
+      "email": ""
     },
     {
       "id": 15,
@@ -10003,5 +10005,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:55:41.955Z"
+  "updatedAt": "2026-12-17T09:56:51.323Z"
 }
