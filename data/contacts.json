@@ -5641,14 +5641,18 @@
     },
     {
       "id": 335,
-      "name": "Đinh Văn Tâm",
+      "name": "Nguyễn Văn Tân",
       "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Hòn Đất",
       "unit": "Xã Hòn Đất",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0913151284",
+      "phone": "0918252107",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 504
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 504,
+      "email": "nvt.hondat@angiang.gov.vn",
+      "updatedAt": "2026-12-17T10:39:58.620Z",
+      "updatedBy": "Trần Thị Thu Hương",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-170814-4Z60Z-335.jpg"
     },
     {
       "id": 336,
@@ -5658,8 +5662,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0354628278",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 505
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 505,
+      "updatedAt": "2026-12-17T10:39:58.620Z",
+      "updatedBy": "Trần Thị Thu Hương",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-170814-4Z60Z-336.jpg"
     },
     {
       "id": 337,
@@ -5669,19 +5676,26 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0974229553",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 506
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 506,
+      "updatedAt": "2026-12-17T10:39:58.620Z",
+      "updatedBy": "Trần Thị Thu Hương",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-170814-4Z60Z-337.jpg"
     },
     {
       "id": 338,
-      "name": "Đinh Thị Thu",
+      "name": "Giang Đức Minh",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Hòn Đất, Chủ tịch Hội Nông dân xã Hòn Đất",
       "unit": "Xã Hòn Đất",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0986544525",
+      "phone": "0983988111",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 507
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 507,
+      "email": "minhgiangmkp@gmail.com",
+      "updatedAt": "2026-12-17T10:39:58.620Z",
+      "updatedBy": "Trần Thị Thu Hương",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-170814-4Z60Z-338.jpg"
     },
     {
       "id": 339,
@@ -5691,8 +5705,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949679975",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 508
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 508,
+      "email": "phuonglanmttqtt@gmail.com",
+      "updatedAt": "2026-12-17T10:39:58.620Z",
+      "updatedBy": "Trần Thị Thu Hương",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-170814-4Z60Z-339.jpg"
     },
     {
       "id": 340,
@@ -10060,5 +10078,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:39:22.487Z"
+  "updatedAt": "2026-12-17T10:39:58.620Z"
 }
