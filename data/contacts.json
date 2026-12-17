@@ -1951,8 +1951,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919934360",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 635
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 635,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-124.jpg"
     },
     {
       "id": 125,
@@ -1962,8 +1965,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945109885",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 636
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 636,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-125.jpg"
     },
     {
       "id": 126,
@@ -1973,8 +1979,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949010595",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 637
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 637,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-126.jpg"
     },
     {
       "id": 127,
@@ -1984,19 +1993,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917788195",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 638
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 638,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-127.jpg"
     },
     {
       "id": 128,
-      "name": "Huỳnh Văn Đức",
+      "name": "LÊ TRUNG DŨNG",
       "title": "Phó Chủ tịch Ủy ban MTTQ phường Rạch Giá, Chủ tịch Hội Cựu chiến binh phường Rạch Giá",
       "unit": "Phường Rạch Giá",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0838787725",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 639
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 639,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-128.jpg"
     },
     {
       "id": 129,
@@ -2006,8 +2021,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948343669",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 640
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 640,
+      "updatedAt": "2026-12-17T07:12:55.222Z",
+      "updatedBy": "TRẦN HOÀNG HÂN",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-140145-QPUO6-129.jpg"
     },
     {
       "id": 130,
@@ -8561,5 +8579,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T07:12:40.815Z"
+  "updatedAt": "2026-12-17T07:12:55.222Z"
 }
