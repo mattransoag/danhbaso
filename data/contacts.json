@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 734,
+  "totalContacts": 736,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 668
+      "count": 670
     }
   ],
   "units": [
@@ -459,7 +459,7 @@
     {
       "name": "Xã Thạnh Mỹ Tây",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Xã Thoại Sơn",
@@ -8216,6 +8216,34 @@
       "avatar": "assets/avatars/de-xuat-DX-20261217-154643-GE7CZ-518.jpg"
     },
     {
+      "id": 759,
+      "name": "Nguyễn Thị Bé Thảo",
+      "title": "Chuyên viên, Phó Bí thư xã Đoàn",
+      "unit": "Xã Thạnh Mỹ Tây",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0338659677",
+      "email": "thaonguyen1998ntbt@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:20:09.057Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155922-VPE7M-759.jpg"
+    },
+    {
+      "id": 760,
+      "name": "Tống Thị Trúc Ly",
+      "title": "Chuyên viên, Phó Chủ tịch Hội Liên hiệp Phụ nữ xã",
+      "unit": "Xã Thạnh Mỹ Tây",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0346744229",
+      "email": "tttly.tmytay@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T09:20:09.057Z",
+      "updatedBy": "Nguyễn Quốc Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-155922-VPE7M-760.jpg"
+    },
+    {
       "id": 519,
       "name": "Nguyễn Ngọc Huy",
       "title": "Chủ tịch Ủy ban MTTQ xã Thoại Sơn",
@@ -9613,5 +9641,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T09:19:34.496Z"
+  "updatedAt": "2026-12-17T09:20:09.057Z"
 }
