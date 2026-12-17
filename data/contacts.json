@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 711,
+  "totalContacts": 712,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 645
+      "count": 646
     }
   ],
   "units": [
@@ -134,7 +134,7 @@
     {
       "name": "Xã An Biên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã An Châu",
@@ -2469,19 +2469,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0915989364",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 384
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 384,
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-161.jpg"
     },
     {
       "id": 162,
       "name": "Lê Kim Phiên",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã An Biên, Chủ tịch Hội Liên hiệp Phụ nữ xã An Biên",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã An Biên, Chủ tịch Hội Liên hiệp Phụ nữ xã An Biên",
       "unit": "Xã An Biên",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949164364",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 385
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 385,
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-162.jpg"
     },
     {
       "id": 163,
@@ -2491,8 +2497,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913102827",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 386
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 386,
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-163.jpg"
     },
     {
       "id": 164,
@@ -2502,8 +2511,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0941966383",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 387
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 387,
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-164.jpg"
     },
     {
       "id": 165,
@@ -2513,8 +2525,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0363609672",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 388
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 388,
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-165.jpg"
+    },
+    {
+      "id": 730,
+      "name": "Nguyễn Thị Bích Lợi",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã An Biên",
+      "unit": "Xã An Biên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0844881668",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:47:41.034Z",
+      "updatedBy": "Danh Cơ Thi",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-153807-30VO2-730.jpg"
     },
     {
       "id": 166,
@@ -9164,5 +9193,5 @@
       "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:32:52.037Z"
+  "updatedAt": "2026-12-17T08:47:41.034Z"
 }
