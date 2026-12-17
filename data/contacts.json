@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 665,
+  "totalContacts": 669,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 599
+      "count": 603
     }
   ],
   "units": [
@@ -364,7 +364,7 @@
     {
       "name": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 10
     },
     {
       "name": "Xã Óc Eo",
@@ -5686,57 +5686,119 @@
     {
       "id": 413,
       "name": "Nguyễn Thị Diệu Hiền",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Núi Cấm, Chủ tịch Hội Liên hiệp Phụ nữ xã Núi Cấm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0978616131",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 147
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 147,
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
     },
     {
       "id": 414,
       "name": "Lương Quốc Thái",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Núi Cấm, Chủ tịch Hội Cựu chiến binh xã Núi Cấm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Cựu chiến binh xã",
       "unit": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919847080",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 148
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 148,
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
     },
     {
       "id": 415,
       "name": "Lý Thanh Tùng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Núi Cấm, Chủ tịch Hội Nông dân xã Núi Cấm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
       "unit": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0394011616",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 149
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 149,
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
     },
     {
       "id": 416,
       "name": "Bùi Thị Anh Thư",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Núi Cấm, Bí thư Đoàn Thanh niên xã Núi Cấm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Bí thư Đoàn Thanh niên xã",
       "unit": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0392349177",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 150
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 150,
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
     },
     {
-      "id": 417,
-      "name": "Nguyễn Văn Dũng",
-      "title": "VP Ủy ban MTTQ xã Núi Cấm",
+      "id": 681,
+      "name": "Thái Thị Điểm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Núi Cấm",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0949663855",
+      "phone": "0984407327",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 151
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
+    },
+    {
+      "id": 682,
+      "name": "Trần Thị Thúy Hằng",
+      "title": "Chuyên viên",
+      "unit": "Xã Núi Cấm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0972730740",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
+    },
+    {
+      "id": 683,
+      "name": "Nguyễn Hoàng Tú",
+      "title": "Chuyên viên",
+      "unit": "Xã Núi Cấm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977221588",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
+    },
+    {
+      "id": 684,
+      "name": "Nguyễn Hữu Tài",
+      "title": "Chuyên viên",
+      "unit": "Xã Núi Cấm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939899864",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
+    },
+    {
+      "id": 685,
+      "name": "Huỳnh Kim Thịnh",
+      "title": "Chuyên viên",
+      "unit": "Xã Núi Cấm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919560868",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:40:11.259Z",
+      "updatedBy": "Nguyễn Hoàng Tú"
     },
     {
       "id": 418,
@@ -8318,5 +8380,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:02:35.000Z"
+  "updatedAt": "2026-12-17T06:40:11.259Z"
 }
