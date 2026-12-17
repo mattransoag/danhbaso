@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 764,
+  "totalContacts": 765,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 697
+      "count": 698
     }
   ],
   "units": [
@@ -469,7 +469,7 @@
     {
       "name": "Xã Tiên Hải",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Tri Tôn",
@@ -8651,19 +8651,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917298688",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 715
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 715,
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-525.jpg"
     },
     {
       "id": 526,
       "name": "Bùi Tấn Đạt",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Tiên Hải, Chủ tịch Hội Nông dân xã Tiên Hải",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Tiên Hải",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984408430",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 716
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 716,
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-526.jpg"
     },
     {
       "id": 527,
@@ -8673,8 +8679,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0382484603",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 717
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 717,
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-527.jpg"
     },
     {
       "id": 528,
@@ -8684,8 +8693,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0964626725",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 718
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 718,
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-528.jpg"
     },
     {
       "id": 529,
@@ -8695,8 +8707,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0989005011",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 719
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 719,
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-529.jpg"
+    },
+    {
+      "id": 789,
+      "name": "Chương Thanh Phong",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Tiên Hải",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914333649",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T12:30:42.108Z",
+      "updatedBy": "Phan Thị Thúy Diễm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-185736-FFPA1-789.jpg"
     },
     {
       "id": 530,
@@ -10199,5 +10228,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T12:30:20.723Z"
+  "updatedAt": "2026-12-17T12:30:42.108Z"
 }
