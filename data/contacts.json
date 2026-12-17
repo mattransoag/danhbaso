@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 672,
+  "totalContacts": 673,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 606
+      "count": 607
     }
   ],
   "units": [
@@ -434,7 +434,7 @@
     {
       "name": "Xã Tây Phú",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Xã Tây Yên",
@@ -6815,8 +6815,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0352221732",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 298
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 298,
+      "updatedAt": "2026-12-17T06:56:45.210Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-134605-UE4K6-490.jpg"
     },
     {
       "id": 491,
@@ -6873,6 +6876,20 @@
       "updatedAt": "2026-12-17T06:40:41.290Z",
       "updatedBy": "Nguyễn Quốc Huy",
       "avatar": "assets/avatars/de-xuat-DX-20261217-133829-670KF-688.jpg"
+    },
+    {
+      "id": 689,
+      "name": "Nguyễn Hữu Đức",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh",
+      "unit": "Xã Tây Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0385690499",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:56:45.210Z",
+      "updatedBy": "Nguyễn Quốc Huy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-134605-UE4K6-689.jpg"
     },
     {
       "id": 492,
@@ -8445,5 +8462,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:56:24.123Z"
+  "updatedAt": "2026-12-17T06:56:45.210Z"
 }
