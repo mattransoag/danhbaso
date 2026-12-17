@@ -110,3 +110,5 @@ html.dialog-open,body.dialog-open{overflow:hidden}
 .dialog-btn:disabled{opacity:.75;cursor:wait}
 .proposal.is-processing{border-color:var(--gold);background:#fff8e6}
 .proposal.is-processing .proposal-actions button{cursor:wait}
+
+.proposal-avatars{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.proposal-avatar{display:flex;align-items:center;gap:8px}.proposal-avatar img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #d9a441}

@@ -79,3 +79,5 @@ html.dialog-open,body.dialog-open{overflow:hidden}
 #submitBtn[aria-busy="true"]{opacity:.85;cursor:wait}
 
 .title-combobox{margin-top:7px}.title-combobox-input{margin-top:0}
+
+.avatar-choice{display:flex;align-items:center;gap:10px}.avatar-choice img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #d9a441}

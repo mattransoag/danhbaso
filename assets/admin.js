@@ -656,7 +656,10 @@
     var pr = null;
     proposals.forEach(function (x) { if (x.id === id) pr = x; });
     if (!pr) return;
-    var details = '<dl class="dialog-meta">' +
+    var avatarDetails = (pr.avatarPreviews || []).map(function (a) {
+        return '<div class="proposal-avatar"><img src="' + a.avatarData + '" alt=""><span>' + esc(a.name) + '</span></div>';
+      }).join("");
+      var details = (avatarDetails ? '<div class="proposal-avatars">' + avatarDetails + '</div>' : "") + '<dl class="dialog-meta">' +
       "<div><dt>Đơn vị</dt><dd>" + esc(pr.unit) + "</dd></div>" +
       "<div><dt>Người gửi</dt><dd>" + esc(pr.senderName) + " · " + esc(pr.senderPhone) + "</dd></div>" +
       "<div><dt>Thời gian gửi</dt><dd>" + esc(fmtTime(pr.submittedAt)) + "</dd></div>" +

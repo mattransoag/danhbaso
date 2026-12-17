@@ -144,7 +144,9 @@ function initCapNhat(data) {
         '<label>Chức vụ *<input data-field="title" data-title-suggestions value="' + esc(c.title) + '" autocomplete="off" placeholder="Chọn chức vụ hoặc tự nhập"></label>' +
         '<label>Số điện thoại *<input data-field="phone" inputmode="tel" value="' + esc(c.phone) + '" autocomplete="off"></label>' +
         '<label>Email<input data-field="email" type="email" value="' + esc(c.email || "") + '" autocomplete="off"></label>' +
-        '<label class="wide">Ghi chú<input data-field="note" value="' + esc(c.note || "") + '" autocomplete="off"></label>' +
+         '<label class="wide">Ghi chú<input data-field="note" value="' + esc(c.note || "") + '" autocomplete="off"></label>' +
+        '<label>Ảnh chân dung<input type="file" accept="image/*" data-avatar="' + i + '"></label>' +
+        (c.avatarData ? '<div class="avatar-choice"><img src="' + c.avatarData + '" alt="Ảnh chân dung chờ duyệt"><span>Ảnh mới sẽ chờ tỉnh duyệt</span></div>' : (c.avatar ? '<div class="avatar-choice"><img src="' + esc(c.avatar) + '" alt="Ảnh chân dung hiện tại"><span>Ảnh hiện tại</span></div>' : '')) +
         '</div><div class="row-actions"><button type="button" class="delete-btn" data-delete="' + i + '">Xóa người này</button></div></div>';
     }).join("") || '<p class="muted">Đơn vị chưa có người trong danh bạ. Bấm Thêm người.</p>';
     if (window.TitleSuggestions) window.TitleSuggestions.attachAll(rowsEl);
@@ -159,7 +161,9 @@ function initCapNhat(data) {
         title: String(c.title || "").trim(),
         phone: cleanPhone(c.phone),
         email: String(c.email || "").trim(),
-        note: String(c.note || "").trim()
+        note: String(c.note || "").trim(),
+        avatar: c.avatar || "",
+        avatarData: c.avatarData || ""
       };
     });
   }
@@ -170,7 +174,7 @@ function initCapNhat(data) {
     original.forEach(function (c) { oldById[c.id] = c; });
     now.forEach(function (c) { if (c.id) nowById[c.id] = c; });
     now.forEach(function (c) {
-      if (!c.id) { lines.push("+ Thêm: " + c.name + " — " + c.title + " — " + c.phone); return; }
+      if (!c.id) { lines.push("+ Thêm: " + c.name + " — " + c.title + " — " + c.phone + (c.avatarData ? " — có ảnh chân dung chờ duyệt" : "")); return; }
       var o = oldById[c.id];
       if (!o) return;
       var changes = [];
@@ -179,6 +183,7 @@ function initCapNhat(data) {
       if (cleanPhone(o.phone) !== c.phone) changes.push("số điện thoại: " + o.phone + " → " + c.phone);
       if ((o.email || "") !== c.email) changes.push("email: " + (o.email || "(trống)") + " → " + (c.email || "(trống)"));
       if ((o.note || "") !== c.note) changes.push("ghi chú thay đổi");
+      if (c.avatarData) changes.push("thêm/thay ảnh chân dung chờ duyệt");
       if (changes.length) lines.push("• Sửa " + c.name + ": " + changes.join("; "));
     });
     original.forEach(function (o) {
@@ -198,6 +203,23 @@ function initCapNhat(data) {
     var row = e.target.closest(".row");
     rows[Number(row.dataset.index)][input.dataset.field] = input.value;
     renderPreview();
+  });
+  rowsEl.addEventListener("change", function (e) {
+    var input = e.target.closest("[data-avatar]");
+    if (!input || !input.files || !input.files[0]) return;
+    var index = Number(input.dataset.avatar), file = input.files[0];
+    if (!/^image\//.test(file.type)) { showNotice("Ảnh chưa đúng", "Chọn file ảnh chân dung."); return; }
+    var img = new Image(), url = URL.createObjectURL(file);
+    img.onload = function () {
+      var size = 256, canvas = document.createElement("canvas");
+      canvas.width = size; canvas.height = size;
+      var side = Math.min(img.width, img.height);
+      canvas.getContext("2d").drawImage(img, (img.width-side)/2, (img.height-side)/2, side, side, 0, 0, size, size);
+      rows[index].avatarData = canvas.toDataURL("image/jpeg", 0.72);
+      URL.revokeObjectURL(url); renderRows();
+    };
+    img.onerror = function () { URL.revokeObjectURL(url); showNotice("Chưa đọc được ảnh", "Chọn ảnh khác giúp đơn vị."); };
+    img.src = url;
   });
   rowsEl.addEventListener("click", function (e) {
     var btn = e.target.closest("[data-delete]");
