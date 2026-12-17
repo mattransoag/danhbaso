@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 758,
+  "totalContacts": 759,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 691
+      "count": 692
     }
   ],
   "units": [
@@ -204,7 +204,7 @@
     {
       "name": "Xã Châu Phú",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Châu Thành",
@@ -3864,8 +3864,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985262325",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 108
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 108,
+      "email": "nhkhang01@angiang.gov.vn",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-239.jpg"
     },
     {
       "id": 240,
@@ -3875,8 +3879,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0907382058",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 109
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 109,
+      "email": "thaithikimcuong2008@gmail.com",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-240.jpg"
     },
     {
       "id": 241,
@@ -3886,19 +3894,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0965529456",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 110
-    },
-    {
-      "id": 242,
-      "name": "Trần Cẩm Nhung",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Châu Phú, Chủ tịch Hội Nông dân xã Châu Phú",
-      "unit": "Xã Châu Phú",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0987151946",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 111
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 110,
+      "email": "nguyenduc260196@gmail.com",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-241.jpg"
     },
     {
       "id": 243,
@@ -3908,8 +3909,40 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0976686576",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 112
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 112,
+      "email": "thaivantoibp@gmail.com",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-243.jpg"
+    },
+    {
+      "id": 782,
+      "name": "Trần Quốc Thiện",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Châu Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0948911300",
+      "email": "tranquocthien@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-782.jpg"
+    },
+    {
+      "id": 783,
+      "name": "Nguyễn Thanh Sử",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Xã Châu Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949936123",
+      "email": "nguyenlens@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:39:22.487Z",
+      "updatedBy": "Phạm Hữu Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-165759-HYVBG-783.jpg"
     },
     {
       "id": 244,
@@ -10027,5 +10060,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T09:59:10.776Z"
+  "updatedAt": "2026-12-17T10:39:22.487Z"
 }
