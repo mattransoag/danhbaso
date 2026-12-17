@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 759,
+  "totalContacts": 760,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 692
+      "count": 693
     }
   ],
   "units": [
@@ -424,7 +424,7 @@
     {
       "name": "Xã Tân Hội",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Tân Thạnh",
@@ -7711,14 +7711,17 @@
     },
     {
       "id": 478,
-      "name": "Phan Trọng Nghĩa",
+      "name": "Đặng Phước Vũ",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Tân Hội, Chủ tịch Hội Nông dân xã Tân Hội",
       "unit": "Xã Tân Hội",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0326580017",
+      "phone": "0838937900",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 463
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 463,
+      "updatedAt": "2026-12-17T10:41:22.828Z",
+      "updatedBy": "Trương Văn Nhiều",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-173215-P2G1S-478.jpg"
     },
     {
       "id": 479,
@@ -7741,6 +7744,19 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 465
+    },
+    {
+      "id": 784,
+      "name": "Phan Thanh Tùng",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Tân Hội, Chủ tịch Hội Cựu chiến binh xã Tân Hội",
+      "unit": "Xã Tân Hội",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939178449",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T10:41:22.828Z",
+      "updatedBy": "Trương Văn Nhiều"
     },
     {
       "id": 481,
@@ -10078,5 +10094,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T10:41:09.350Z"
+  "updatedAt": "2026-12-17T10:41:22.828Z"
 }
