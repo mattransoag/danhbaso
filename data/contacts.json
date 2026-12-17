@@ -9106,17 +9106,6 @@
       "sourceRow": 64
     },
     {
-      "id": 615,
-      "name": "Nguyễn Thế Nhân",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Xương, Chủ tịch Hội Nông dân xã Vĩnh Xương",
-      "unit": "Xã Vĩnh Xương",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0394031114",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 65
-    },
-    {
       "id": 616,
       "name": "Nguyễn Đăng Khoa",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Xương, Bí thư Đoàn Thanh niên xã Vĩnh Xương",
@@ -9148,7 +9137,20 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 68
+    },
+    {
+      "id": 729,
+      "name": "Phạm Phi Phong",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0989119200",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:27:50.618Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân"
     }
   ],
-  "updatedAt": "2026-12-17T08:27:29.517Z"
+  "updatedAt": "2026-12-17T08:27:50.618Z"
 }
