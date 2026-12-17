@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 709,
+  "totalContacts": 711,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 643
+      "count": 645
     }
   ],
   "units": [
@@ -344,7 +344,7 @@
     {
       "name": "Xã Mỹ Thuận",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Xã Ngọc Chúc",
@@ -5780,8 +5780,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0912222240",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 519
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 519,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-389.jpg"
     },
     {
       "id": 390,
@@ -5791,8 +5794,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985622959",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 520
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 520,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-390.jpg"
     },
     {
       "id": 391,
@@ -5802,8 +5808,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0984767050",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 521
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 521,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-391.jpg"
     },
     {
       "id": 392,
@@ -5813,30 +5822,67 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977464131",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 522
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 522,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-392.jpg"
     },
     {
       "id": 393,
-      "name": "Phan Văn Sỹ",
+      "name": "Phan Văn Sỷ",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Thuận, Chủ tịch Hội Cựu chiến binh xã Mỹ Thuận",
       "unit": "Xã Mỹ Thuận",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0386621277",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 523
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 523,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-393.jpg"
     },
     {
       "id": 394,
-      "name": "Trần Thị Thuý",
+      "name": "Trần Thị Thu Thuý",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Thuận, Bí thư Đoàn Thanh niên xã Mỹ Thuận",
       "unit": "Xã Mỹ Thuận",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0363863182",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 524
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 524,
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-394.jpg"
+    },
+    {
+      "id": 727,
+      "name": "Ngô Văn Định",
+      "title": "Chuyên viên",
+      "unit": "Xã Mỹ Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917053222",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-727.jpg"
+    },
+    {
+      "id": 728,
+      "name": "Huỳnh Thị Kim Hiểu",
+      "title": "Chuyên viên",
+      "unit": "Xã Mỹ Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0355130498",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T08:27:29.517Z",
+      "updatedBy": "Trần Thị Thu Thúy",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-152116-4R67C-728.jpg"
     },
     {
       "id": 395,
@@ -9104,5 +9150,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T08:27:17.412Z"
+  "updatedAt": "2026-12-17T08:27:29.517Z"
 }
