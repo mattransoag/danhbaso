@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 673,
+  "totalContacts": 679,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 607
+      "count": 613
     }
   ],
   "units": [
@@ -394,7 +394,7 @@
     {
       "name": "Xã Phú Lâm",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 11
     },
     {
       "name": "Xã Phú Tân",
@@ -6122,8 +6122,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945599881",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 102
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 102,
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-444.jpg"
     },
     {
       "id": 445,
@@ -6133,8 +6136,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949512538",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 103
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 103,
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-445.jpg"
     },
     {
       "id": 446,
@@ -6144,8 +6150,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946199869",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 104
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 104,
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-446.jpg"
     },
     {
       "id": 447,
@@ -6155,8 +6164,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911502361",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 105
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 105,
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-447.jpg"
     },
     {
       "id": 448,
@@ -6166,8 +6178,95 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913354644",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 106
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 106,
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-448.jpg"
+    },
+    {
+      "id": 690,
+      "name": "Cao Thị Kim",
+      "title": "Công chức",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0948247743",
+      "email": "",
+      "note": "PCT. Hội Liên hiệp Phụ Nữ xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-690.jpg"
+    },
+    {
+      "id": 691,
+      "name": "Dương Thị Hồng Tâm",
+      "title": "Công chức",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0941940201",
+      "email": "",
+      "note": "PBT. Đoàn thanh niên xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-691.jpg"
+    },
+    {
+      "id": 692,
+      "name": "Hồ Phước Cường",
+      "title": "Công chức",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0817994243",
+      "email": "",
+      "note": "PCT. Hội Cựu Chiến binh xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-692.jpg"
+    },
+    {
+      "id": 693,
+      "name": "Trần Thị Phấn",
+      "title": "Công chức",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0826113506",
+      "email": "",
+      "note": "PCT. Hội Nông dân xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-693.jpg"
+    },
+    {
+      "id": 694,
+      "name": "Trần Văn Thông",
+      "title": "Công chức",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0363447730",
+      "email": "",
+      "note": "Kế toán xã",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-694.jpg"
+    },
+    {
+      "id": 695,
+      "name": "Võ Thanh Trung",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ Việt Nam xã Phú Lâm",
+      "unit": "Xã Phú Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917914828",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-17T06:57:09.833Z",
+      "updatedBy": "Dương Thị Hồng Tâm",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-135412-IH043-695.jpg"
     },
     {
       "id": 449,
@@ -8462,5 +8561,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T06:56:45.210Z"
+  "updatedAt": "2026-12-17T06:57:09.833Z"
 }
