@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 661,
+  "totalContacts": 660,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 595
+      "count": 594
     }
   ],
   "units": [
@@ -49,7 +49,7 @@
     {
       "name": "Đặc khu Kiên Hải",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Đặc khu Phú Quốc",
@@ -1354,20 +1354,6 @@
       "email": "",
       "updatedAt": "2026-12-17T03:58:44.520Z",
       "updatedBy": "Nguyễn Thị Nương"
-    },
-    {
-      "id": 619,
-      "name": "Vũ Khánh",
-      "title": "Chuyên viên",
-      "unit": "Đặc khu Kiên Hải",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0946771313",
-      "email": "",
-      "note": "",
-      "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T03:58:44.520Z",
-      "updatedBy": "Nguyễn Thị Nương",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-093515-W9179-619.jpg"
     },
     {
       "id": 628,
@@ -8256,5 +8242,5 @@
       "sourceRow": 68
     }
   ],
-  "updatedAt": "2026-12-17T04:45:12.579Z"
+  "updatedAt": "2026-12-17T04:48:32.383Z"
 }
