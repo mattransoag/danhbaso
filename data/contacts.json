@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 841,
+  "totalContacts": 847,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 774
+      "count": 780
     }
   ],
   "units": [
@@ -554,7 +554,7 @@
     {
       "name": "Xã Vĩnh Xương",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 11
     },
     {
       "name": "",
@@ -11509,8 +11509,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911505506",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 64
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 64,
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-614.jpg"
     },
     {
       "id": 616,
@@ -11520,8 +11523,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0365733905",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 66
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 66,
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-616.jpg"
     },
     {
       "id": 617,
@@ -11531,8 +11537,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917113557",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 67
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 67,
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-617.jpg"
     },
     {
       "id": 618,
@@ -11542,8 +11551,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0867318728",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 68
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 68,
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-618.jpg"
     },
     {
       "id": 729,
@@ -11555,8 +11567,93 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T08:27:50.618Z",
-      "updatedBy": "Nguyễn Thị Kim Ngân"
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-729.jpg"
+    },
+    {
+      "id": 883,
+      "name": "Đoàn Phú Dư",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917354277",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-883.jpg"
+    },
+    {
+      "id": 884,
+      "name": "Nguyễn Thị Kim Ngân",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919904887",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-884.jpg"
+    },
+    {
+      "id": 885,
+      "name": "Đặng Thị Chúc Xuân",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939644690",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-885.jpg"
+    },
+    {
+      "id": 886,
+      "name": "Nguyễn Văn Sang",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977064272",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-886.jpg"
+    },
+    {
+      "id": 887,
+      "name": "Huỳnh Thị Cẩm Tú",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0989202338",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-887.jpg"
+    },
+    {
+      "id": 888,
+      "name": "Huỳnh Thị Hiền Lương",
+      "title": "Chuyên viên",
+      "unit": "Xã Vĩnh Xương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0389696540",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:51:14.882Z",
+      "updatedBy": "Nguyễn Thị Kim Ngân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095102-R30UT-888.jpg"
     },
     {
       "id": "cmxre00fi6cd5x",
@@ -11570,5 +11667,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:44:26.855Z"
+  "updatedAt": "2026-12-18T02:51:14.882Z"
 }
