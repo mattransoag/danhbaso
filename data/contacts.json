@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 780,
+  "totalContacts": 785,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 713
+      "count": 718
     }
   ],
   "units": [
@@ -369,7 +369,7 @@
     {
       "name": "Xã Óc Eo",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 11
     },
     {
       "name": "Xã Ô Lâm",
@@ -6921,9 +6921,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 266,
-      "email": "",
-      "updatedAt": "2026-12-17T03:53:28.353Z",
-      "updatedBy": "Đào Văn Thắng"
+      "email": "tatuannuisap@gmail.com",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-418.jpg"
     },
     {
       "id": 419,
@@ -6935,9 +6936,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 267,
-      "email": "",
-      "updatedAt": "2026-12-17T03:53:28.353Z",
-      "updatedBy": "Đào Văn Thắng"
+      "email": "thieuvananangiang@gmail.com",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-419.jpg"
     },
     {
       "id": 420,
@@ -6950,8 +6952,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 268,
       "email": "",
-      "updatedAt": "2026-12-17T03:53:28.353Z",
-      "updatedBy": "Đào Văn Thắng"
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-420.jpg"
     },
     {
       "id": 421,
@@ -6988,11 +6991,82 @@
       "unit": "Xã Óc Eo",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0932105428",
-      "email": "",
+      "email": "dtnguyet.oceo@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T03:53:28.353Z",
-      "updatedBy": "Đào Văn Thắng"
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-622.jpg"
+    },
+    {
+      "id": 808,
+      "name": "Đào Văn Thắng",
+      "title": "Chuyên viên",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0942494924",
+      "email": "thang0799555332@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-808.jpg"
+    },
+    {
+      "id": 809,
+      "name": "Nguyễn Thị Bích",
+      "title": "Chuyên viên",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0962268645",
+      "email": "nguyenthibich7098@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-809.jpg"
+    },
+    {
+      "id": 810,
+      "name": "Võ Thanh Hùng",
+      "title": "Chuyên viên",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949744077",
+      "email": "vothanhhung077@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-810.jpg"
+    },
+    {
+      "id": 811,
+      "name": "Mai Thị Hoài Ngân",
+      "title": "Chuyên viên",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0774555505",
+      "email": "maithihoaingantsag@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-811.jpg"
+    },
+    {
+      "id": 812,
+      "name": "Trần Thị Mỹ Hoa",
+      "title": "Chuyên viên",
+      "unit": "Xã Óc Eo",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0349518794",
+      "email": "tranhoa9491@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:44:38.781Z",
+      "updatedBy": "Đào Văn Thắng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082808-QL43N-812.jpg"
     },
     {
       "id": 423,
@@ -10578,5 +10652,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:44:24.449Z"
+  "updatedAt": "2026-12-18T01:44:38.781Z"
 }
