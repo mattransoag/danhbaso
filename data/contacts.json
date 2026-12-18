@@ -9490,11 +9490,11 @@
       "unit": "Xã Tân Hiệp",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919867885",
-      "note": "",
+      "note": "Bổ sung mới",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 469,
       "email": "lethixuanloc82@gmail.com",
-      "updatedAt": "2026-12-18T05:57:40.637Z",
+      "updatedAt": "2026-12-18T05:58:29.855Z",
       "updatedBy": "Trần Thị Thuý An"
     },
     {
@@ -9504,9 +9504,12 @@
       "unit": "Xã Tân Hiệp",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919697799",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 470
+      "note": "Bổ sung mới",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 470,
+      "email": "tranganh0285@gmail.com",
+      "updatedAt": "2026-12-18T05:58:29.855Z",
+      "updatedBy": "Trần Thị Thuý An"
     },
     {
       "id": 474,
@@ -12561,5 +12564,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T05:58:18.293Z"
+  "updatedAt": "2026-12-18T05:58:29.855Z"
 }
