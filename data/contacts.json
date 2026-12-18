@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 812,
+  "totalContacts": 813,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 745
+      "count": 746
     }
   ],
   "units": [
@@ -464,7 +464,7 @@
     {
       "name": "Xã Thoại Sơn",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Xã Tiên Hải",
@@ -9314,14 +9314,16 @@
     },
     {
       "id": 519,
-      "name": "Nguyễn Ngọc Huy",
+      "name": "Nguyễn Thị Mỹ Xuyên",
       "title": "Chủ tịch Ủy ban MTTQ xã Thoại Sơn",
       "unit": "Xã Thoại Sơn",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0918048259",
+      "phone": "0939727875",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 259
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 259,
+      "updatedAt": "2026-12-18T02:00:37.714Z",
+      "updatedBy": "Nguyễn Kim Tho"
     },
     {
       "id": 520,
@@ -9377,6 +9379,19 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 264
+    },
+    {
+      "id": 853,
+      "name": "Nguyễn Tháp Giang",
+      "title": "Chủ tịch Ủy ban MTTQ Việt Nam xã Thoại Sơn",
+      "unit": "Xã Thoại Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0766940244",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:00:37.714Z",
+      "updatedBy": "Nguyễn Kim Tho"
     },
     {
       "id": 525,
@@ -11081,5 +11096,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:56:54.444Z"
+  "updatedAt": "2026-12-18T02:00:37.714Z"
 }
