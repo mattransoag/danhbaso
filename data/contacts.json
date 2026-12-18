@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 879,
+  "totalContacts": 884,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 812
+      "count": 817
     }
   ],
   "units": [
@@ -154,7 +154,7 @@
     {
       "name": "Xã An Phú",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 10
     },
     {
       "name": "Xã Ba Chúc",
@@ -3373,8 +3373,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919538822",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 17
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 17,
+      "email": "thanhvhd85@gmail.com",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
     },
     {
       "id": 182,
@@ -3410,15 +3413,82 @@
       "sourceRow": 20
     },
     {
-      "id": 185,
-      "name": "Trương Tấn Khả",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã An Phú, Chủ tịch Hội Nông dân xã An Phú",
+      "id": 927,
+      "name": "Nguyễn Văn Đấu",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã An Phú",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0918242946",
+      "phone": "0944016333",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 21
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
+    },
+    {
+      "id": 928,
+      "name": "Đoàn Minh Trúc",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977929831",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
+    },
+    {
+      "id": 929,
+      "name": "Nguyễn Văn Thanh",
+      "title": "Cán bộ Văn phòng",
+      "unit": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0377744007",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
+    },
+    {
+      "id": 930,
+      "name": "Huỳnh Thiện Tứ",
+      "title": "Chuyên viên",
+      "unit": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0969691221",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
+    },
+    {
+      "id": 931,
+      "name": "Nguyễn Thị Thanh Trúc",
+      "title": "Chuyên viên",
+      "unit": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0975279989",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
+    },
+    {
+      "id": 932,
+      "name": "Nguyễn Duy Tân",
+      "title": "Chuyên viên",
+      "unit": "Xã An Phú",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0787632308",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:39:11.317Z",
+      "updatedBy": "Nguyễn Văn Thanh"
     },
     {
       "id": 186,
@@ -12263,5 +12333,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:38:56.258Z"
+  "updatedAt": "2026-12-18T03:39:11.317Z"
 }
