@@ -7924,13 +7924,17 @@
     {
       "id": 381,
       "name": "Trịnh Thị Xuân Thảo",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Đức, Bí thư Đoàn Thanh niên xã Mỹ Đức",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Mỹ Đức",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0777330666",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 116
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 116,
+      "email": "trinhthixuanthao@gmail.com",
+      "updatedAt": "2026-12-18T09:04:35.421Z",
+      "updatedBy": "Trịnh Thị Xuân Thảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-142954-L0X3W-381.jpg"
     },
     {
       "id": 382,
@@ -13205,5 +13209,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:03:19.875Z"
+  "updatedAt": "2026-12-18T09:04:35.421Z"
 }
