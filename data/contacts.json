@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 814,
+  "totalContacts": 815,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 747
+      "count": 748
     }
   ],
   "units": [
@@ -334,7 +334,7 @@
     {
       "name": "Xã Mỹ Đức",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Xã Mỹ Hoà Hưng",
@@ -6716,6 +6716,20 @@
       "avatar": "assets/avatars/de-xuat-DX-20261218-085730-XJXRT-854.jpg"
     },
     {
+      "id": 855,
+      "name": "Phan Văn Vấn",
+      "title": "chuyên viên",
+      "unit": "Xã Mỹ Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919094848",
+      "email": "pvvan.myduc@angiang.gov",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:33:39.825Z",
+      "updatedBy": "Phan Văn Vấn",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085712-JJZ61-855.jpg"
+    },
+    {
       "id": 384,
       "name": "Lê Văn Phú",
       "title": "Chủ tịch Ủy ban MTTQ xã Mỹ Hoà Hưng",
@@ -11110,5 +11124,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:00:49.462Z"
+  "updatedAt": "2026-12-18T02:33:39.825Z"
 }
