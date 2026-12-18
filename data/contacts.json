@@ -573,7 +573,8 @@
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
       "sourceRow": 9,
-      "email": ""
+      "email": "",
+      "avatar": "assets/avatars/lam-minh-thanh-1-mxsa7a5n.jpg"
     },
     {
       "id": 2,
@@ -623,7 +624,8 @@
       "phone": "0913885185",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 9
+      "sourceRow": 9,
+      "avatar": "assets/avatars/do-tran-thinh-5-mxsa7wqi.jpg"
     },
     {
       "id": 6,
@@ -634,7 +636,8 @@
       "phone": "0918502888",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 10
+      "sourceRow": 10,
+      "avatar": "assets/avatars/truong-thanh-thuy-6-mxsa84ls.jpg"
     },
     {
       "id": 7,
@@ -645,7 +648,8 @@
       "phone": "0919017411",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 10
+      "sourceRow": 10,
+      "avatar": "assets/avatars/nguyen-van-cop-7-mxsa8oax.jpg"
     },
     {
       "id": 9,
@@ -656,7 +660,8 @@
       "phone": "0973456357",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 10
+      "sourceRow": 10,
+      "avatar": "assets/avatars/phan-duy-bang-9-mxsa8zzr.jpg"
     },
     {
       "id": "cmxqvxeaix6uyq",
@@ -667,7 +672,8 @@
       "phone": "0918412779",
       "email": "",
       "note": "",
-      "source": "Trang quản trị"
+      "source": "Trang quản trị",
+      "avatar": "assets/avatars/le-hoang-vu-cmxqvxeaix6uyq-mxsa96hs.jpg"
     },
     {
       "id": 12,
@@ -678,7 +684,8 @@
       "phone": "0889666833",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/ngo-phuong-vu-12-mxsa9g4r.jpg"
     },
     {
       "id": 13,
@@ -689,7 +696,8 @@
       "phone": "0974174152",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/tran-hoan-kiem-13-mxsa9vlh.jpg"
     },
     {
       "id": 14,
@@ -713,7 +721,8 @@
       "phone": "0968737880",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/le-tuan-15-mxsaa138.jpg"
     },
     {
       "id": 16,
@@ -724,7 +733,8 @@
       "phone": "0918295252",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/mai-anh-nguyet-16-mxsaac66.jpg"
     },
     {
       "id": 17,
@@ -735,7 +745,8 @@
       "phone": "0949943509",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "avatar": "assets/avatars/nguyen-thi-truc-linh-17-mxsaajb1.jpg"
     },
     {
       "id": 18,
@@ -746,7 +757,8 @@
       "phone": "0834000338",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 13
+      "sourceRow": 13,
+      "email": ""
     },
     {
       "id": 19,
@@ -10419,5 +10431,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T00:57:17.999Z"
+  "updatedAt": "2026-12-18T01:03:01.238Z"
 }
