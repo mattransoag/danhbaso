@@ -859,7 +859,8 @@
       "phone": "0886718800",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 14
+      "sourceRow": 14,
+      "avatar": "assets/avatars/lam-son-binh-27-mxsf4vfa.jpg"
     },
     {
       "id": 28,
@@ -12039,5 +12040,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:16:33.533Z"
+  "updatedAt": "2026-12-18T03:18:29.980Z"
 }
