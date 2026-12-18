@@ -4943,47 +4943,56 @@
     },
     {
       "id": 266,
-      "name": "Trần Phan Như Ý",
+      "name": "Trần Hữu Tín",
       "title": "Chủ tịch Ủy ban MTTQ xã Cù Lao Giêng",
       "unit": "Xã Cù Lao Giêng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0913131731",
+      "phone": "0919090297",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 224
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 224,
+      "email": "trungtay09@gmail.com",
+      "updatedAt": "2026-12-18T03:16:33.533Z",
+      "updatedBy": "Nguyễn Trung Tây"
     },
     {
       "id": 267,
-      "name": "Nguyễn Tắn Em",
+      "name": "Huỳnh Thị Hiền",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Cù Lao Giêng, Chủ tịch Hội Nông dân xã Cù Lao Giêng",
       "unit": "Xã Cù Lao Giêng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0975170550",
+      "phone": "0916935976",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 225
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 225,
+      "updatedAt": "2026-12-18T03:16:33.533Z",
+      "updatedBy": "Nguyễn Trung Tây"
     },
     {
       "id": 268,
-      "name": "Nguyễn Thị Bé Thu",
+      "name": "Nguyễn Thị Ngọc Giàu",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Cù Lao Giêng, Chủ tịch Hội Liên hiệp Phụ nữ xã Cù Lao Giêng",
       "unit": "Xã Cù Lao Giêng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0939488033",
+      "phone": "0987157045",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 226
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 226,
+      "updatedAt": "2026-12-18T03:16:33.533Z",
+      "updatedBy": "Nguyễn Trung Tây"
     },
     {
       "id": 269,
-      "name": "Nguyễn Văn Vuông",
+      "name": "Nguyễn Thế Vinh",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Cù Lao Giêng, Bí thư Đoàn Thanh niên xã Cù Lao Giêng",
       "unit": "Xã Cù Lao Giêng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0973843477",
+      "phone": "0946666441",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 227
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 227,
+      "updatedAt": "2026-12-18T03:16:33.533Z",
+      "updatedBy": "Nguyễn Trung Tây"
     },
     {
       "id": 270,
@@ -4998,14 +5007,16 @@
     },
     {
       "id": 271,
-      "name": "Nguyễn Văn Thứ",
+      "name": "Nguyễn Trung Tây",
       "title": "VP Ủy ban MTTQ xã Cù Lao Giêng",
       "unit": "Xã Cù Lao Giêng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0944078935",
+      "phone": "0966647655",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 229
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 229,
+      "updatedAt": "2026-12-18T03:16:33.533Z",
+      "updatedBy": "Nguyễn Trung Tây"
     },
     {
       "id": 272,
@@ -12028,5 +12039,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:13:46.678Z"
+  "updatedAt": "2026-12-18T03:16:33.533Z"
 }
