@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 802,
+  "totalContacts": 812,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 735
+      "count": 745
     }
   ],
   "units": [
@@ -119,7 +119,7 @@
     {
       "name": "Phường Tô Châu",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 15
     },
     {
       "name": "Phường Vĩnh Tế",
@@ -2700,6 +2700,146 @@
       "updatedAt": "2026-12-17T09:53:25.886Z",
       "updatedBy": "Nguyễn Thị Mỹ",
       "avatar": "assets/avatars/de-xuat-DX-20261217-165227-FBZZI-150.jpg"
+    },
+    {
+      "id": 843,
+      "name": "Trần Cát Linh",
+      "title": "Phó Bí thư Đoàn Thanh niên phường",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913994353",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-843.jpg"
+    },
+    {
+      "id": 844,
+      "name": "Trương Thị Tuyết Mai",
+      "title": "Phó Chủ tịch Hội Nông dân phường",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0898153893",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-844.jpg"
+    },
+    {
+      "id": 845,
+      "name": "Ngô Hồng Nhung",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ phường",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0816009919",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-845.jpg"
+    },
+    {
+      "id": 846,
+      "name": "Nguyễn Thị Mỹ",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0778184840",
+      "email": "myhatien09@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-846.jpg"
+    },
+    {
+      "id": 847,
+      "name": "Phan Kim Cương",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0849309396",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-847.jpg"
+    },
+    {
+      "id": 848,
+      "name": "Trần Văn Hén",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988404433",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-848.jpg"
+    },
+    {
+      "id": 849,
+      "name": "Thị Thương",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0859769526",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-849.jpg"
+    },
+    {
+      "id": 850,
+      "name": "Nguyễn Thanh Tuấn",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947995256",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-850.jpg"
+    },
+    {
+      "id": 851,
+      "name": "Hà Quốc Dũng",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0946111724",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-851.jpg"
+    },
+    {
+      "id": 852,
+      "name": "La Thành Sử",
+      "title": "Chuyên viên",
+      "unit": "Phường Tô Châu",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945319822",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:56:54.444Z",
+      "updatedBy": "Nguyễn Thị Mỹ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-085013-1CYCS-852.jpg"
     },
     {
       "id": 151,
@@ -10941,5 +11081,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:48:44.540Z"
+  "updatedAt": "2026-12-18T01:56:54.444Z"
 }
