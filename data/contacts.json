@@ -9741,15 +9741,15 @@
     {
       "id": 853,
       "name": "Nguyễn Tháp Giang",
-      "title": "Chủ tịch Ủy ban MTTQ Việt Nam xã Thoại Sơn",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Thoại Sơn",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0766940244",
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T02:00:37.714Z",
-      "updatedBy": "Nguyễn Kim Tho"
+      "updatedAt": "2026-12-18T02:55:34.830Z",
+      "updatedBy": "Nguyễn Văn Hiệp"
     },
     {
       "id": 861,
@@ -11804,5 +11804,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:55:07.445Z"
+  "updatedAt": "2026-12-18T02:55:34.830Z"
 }
