@@ -2938,8 +2938,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919484234",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 628
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 628,
+      "email": "tbloanrg@gmail.com",
+      "updatedAt": "2026-12-18T03:39:40.102Z",
+      "updatedBy": "Trang Bich Loan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-103156-GRJPJ-156.jpg"
     },
     {
       "id": 157,
@@ -12404,5 +12408,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:39:25.650Z"
+  "updatedAt": "2026-12-18T03:39:40.102Z"
 }
