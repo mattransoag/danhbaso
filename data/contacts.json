@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 897,
+  "totalContacts": 903,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 830
+      "count": 836
     }
   ],
   "units": [
@@ -254,7 +254,7 @@
     {
       "name": "Xã Đông Thái",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 11
     },
     {
       "name": "Xã Giang Thành",
@@ -5787,19 +5787,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0855603617",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 377
-    },
-    {
-      "id": 292,
-      "name": "Nguyễn Thị Ngọc Bích",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Đông Thái, Chủ tịch Hội Liên hiệp Phụ nữ xã Đông Thái",
-      "unit": "Xã Đông Thái",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919002070",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 378
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 377,
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-291.jpg"
     },
     {
       "id": 293,
@@ -5809,8 +5801,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917131010",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 379
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 379,
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-293.jpg"
     },
     {
       "id": 294,
@@ -5820,8 +5815,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0941928292",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 380
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 380,
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-294.jpg"
     },
     {
       "id": 295,
@@ -5831,8 +5829,109 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919974576",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 381
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 381,
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-295.jpg"
+    },
+    {
+      "id": 950,
+      "name": "Bùi Văn To",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917466103",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-950.jpg"
+    },
+    {
+      "id": 951,
+      "name": "Phạm Thanh Nguyên",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0916387014",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-951.jpg"
+    },
+    {
+      "id": 952,
+      "name": "Đặng Quốc Toàn",
+      "title": "Chuyên viên",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0832483478",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-952.jpg"
+    },
+    {
+      "id": 953,
+      "name": "Lê Kim Cương",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0838013640",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-953.jpg"
+    },
+    {
+      "id": 954,
+      "name": "Lê Văn Tiệp",
+      "title": "Chuyên viên",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945941666",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-954.jpg"
+    },
+    {
+      "id": 955,
+      "name": "Trần Thị Triều",
+      "title": "Chuyên viên",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945900141",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-955.jpg"
+    },
+    {
+      "id": 956,
+      "name": "Đoàn Chí Thuần",
+      "title": "Chuyên viên",
+      "unit": "Xã Đông Thái",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977997962",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:10.888Z",
+      "updatedBy": "Nguyễn Việt Anh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141942-7LS5L-956.jpg"
     },
     {
       "id": 296,
@@ -12582,5 +12681,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T08:59:51.340Z"
+  "updatedAt": "2026-12-18T09:00:10.888Z"
 }
