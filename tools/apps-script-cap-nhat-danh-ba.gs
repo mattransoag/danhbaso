@@ -24,7 +24,7 @@ var PROPOSAL_HEADERS = ['Mã đề xuất', 'Thời gian gửi', 'Trạng thái'
   'BaseHash', 'Người duyệt', 'Thời gian duyệt', 'Ghi chú duyệt'];
 
 function doGet() {
-  return jsonOut_({ ok: true, version: '2026-12-17.5', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
+  return jsonOut_({ ok: true, version: '2026-12-18.1', message: 'Dịch vụ đề xuất cập nhật danh bạ MTTQ An Giang đang hoạt động.' });
 }
 
 function doPost(e) {
@@ -111,17 +111,15 @@ function adminApprove_(payload) {
   var contacts = validateContacts_(draft.contacts);
 
   var token = getToken_();
-  // Đọc song song hai file dữ liệu để lấy nội dung + sha trong một lượt chờ.
-  var files = githubGetFiles_(['data/contacts.json', 'assets/contacts-data.js'], token);
-  var file = files[0], jsFile = files[1];
+  // Đọc phiên bản hiện tại; SHA bảo vệ khỏi ghi đè cập nhật đồng thời.
+  var file = githubGetFile_('data/contacts.json', token);
   var data = JSON.parse(file.text);
   var oldUnit = unitContacts_(data, unit);
   if (!oldUnit) throw new Error('Đơn vị không còn trong danh bạ cấp xã.');
   if (proposalMatchesUnit_(contacts, oldUnit, found.proposal.id)) {
     // Lượt ghi trước có thể thành công nhưng cập nhật trạng thái Sheet thất bại.
     // Không ghi lại JSON; chỉ đồng bộ bản dự phòng nếu cần và hoàn tất trạng thái.
-    var fallback = 'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n';
-    if (jsFile.text !== fallback) githubPutFile_('assets/contacts-data.js', fallback, jsFile.sha, 'Đồng bộ bản dự phòng danh bạ', token);
+    syncFallback_(file.text, data, token, 'Đồng bộ bản dự phòng danh bạ');
     updateProposalRow_(found.sheet, found.row, 'Đã duyệt', admin.login, 'Đối chiếu dữ liệu: nội dung đã có trên danh bạ; không ghi trùng.');
     return {ok:true, proposalId:found.proposal.id, status:'approved', unit:unit, totalContacts:data.totalContacts, unitContacts:oldUnit, message:'Nội dung đã có trên danh bạ; đã đồng bộ trạng thái, không ghi trùng.'};
   }
@@ -146,8 +144,7 @@ function adminApprove_(payload) {
   skipIdenticalAvatars_(contacts, oldUnit, token, warnings);
   var warningText = warnings.length ? ' Lưu ý khi duyệt: ' + warnings.join('; ') + '.' : '';
   if (proposalMatchesUnit_(contacts, oldUnit, found.proposal.id)) {
-    var fallback = 'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n';
-    if (jsFile.text !== fallback) githubPutFile_('assets/contacts-data.js', fallback, jsFile.sha, 'Đồng bộ bản dự phòng danh bạ', token);
+    syncFallback_(file.text, data, token, 'Đồng bộ bản dự phòng danh bạ');
     updateProposalRow_(found.sheet, found.row, 'Đã duyệt', admin.login, 'Không cần ghi lại danh bạ.' + warningText);
     return {ok:true, proposalId:found.proposal.id, status:'approved', unit:unit,
       totalContacts:data.totalContacts, unitContacts:oldUnit, message:'Nội dung đã có trên danh bạ; không tạo bản ghi mới.' + warningText};
@@ -203,12 +200,10 @@ function adminApprove_(payload) {
 
   var message = 'Duyệt đề xuất cập nhật danh bạ ' + unit +
     ' (người gửi: ' + found.proposal.senderName + ', duyệt: ' + admin.login + ')';
-  // Ghi hai file tuần tự có chủ đích: mỗi lượt ghi tạo một commit trên cùng
-  // nhánh main, ghi song song dễ xung đột tham chiếu nhánh. Phần đọc ở trên
-  // đã song song nên tổng thời gian chờ vẫn giảm.
-  githubPutFile_('data/contacts.json', JSON.stringify(data, null, 2) + '\n', file.sha, message, token);
-  githubPutFile_('assets/contacts-data.js',
-    'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n', jsFile.sha, message, token);
+  // Kiểm tra SHA trước ghi; đồng bộ bản dự phòng từ đúng phiên bản JSON.
+  var nextText = JSON.stringify(data, null, 2) + '\n';
+  githubPutFile_('data/contacts.json', nextText, file.sha, message, token);
+  syncFallback_(nextText, data, token, message);
 
   updateProposalRow_(found.sheet, found.row, 'Đã duyệt', admin.login, cleanText_(String(payload.note || '') + warningText, 500));
   return { ok: true, proposalId: found.proposal.id, status: 'approved', unit: unit,
@@ -231,26 +226,21 @@ function adminReject_(payload) {
 function verifyAdmin_(adminToken) {
   var tok = String(adminToken || '').trim();
   if (!tok) throw new Error('Chưa đăng nhập quản trị.');
-  // Kiểm tra tài khoản và quyền ghi repo song song trong một lượt chờ.
-  var responses = UrlFetchApp.fetchAll([
-    { url: 'https://api.github.com/user',
-      headers: githubHeaders_(tok), muteHttpExceptions: true },
-    { url: 'https://api.github.com/repos/' + REPO,
-      headers: githubHeaders_(tok), muteHttpExceptions: true }
-  ]);
-  var userRes = responses[0], repoRes = responses[1];
-  if (userRes.getResponseCode() !== 200) {
-    throw new Error('Token quản trị không hợp lệ hoặc đã hết hạn.');
-  }
+  // Không dùng fetchAll cho xác thực: một lỗi mạng tạm thời có thể làm hỏng cả nhóm.
+  var opts = { headers: githubHeaders_(tok), muteHttpExceptions: true };
+  var userRes = githubRead_('https://api.github.com/user', opts);
+  var userCode = userRes.getResponseCode();
+  if (userCode === 401) throw new Error('Token quản trị không hợp lệ hoặc đã hết hạn. Đăng nhập lại.');
+  if (userCode !== 200) throw new Error(githubResponseMessage_('Kiểm tra tài khoản', userRes));
   var user = JSON.parse(userRes.getContentText());
-  if (repoRes.getResponseCode() !== 200) throw new Error('Không kiểm tra được quyền repo.');
+  var repoRes = githubRead_('https://api.github.com/repos/' + REPO, opts);
+  if (repoRes.getResponseCode() !== 200) throw new Error(githubResponseMessage_('Kiểm tra quyền repo', repoRes));
   var perms = (JSON.parse(repoRes.getContentText()) || {}).permissions || {};
-  if (!perms.push && !perms.admin) {
-    throw new Error('Tài khoản ' + user.login + ' chưa có quyền ghi repo ' + REPO + '.');
+  if (!user.login || (!perms.push && !perms.admin)) {
+    throw new Error('Tài khoản chưa có quyền ghi repo ' + REPO + '.');
   }
   return user;
 }
-
 /* ---------- Sheet chờ duyệt ---------- */
 
 function proposalSheet_() {
@@ -378,7 +368,7 @@ function messageAvatar_(unit) { return 'Ảnh chân dung đề xuất cấp xã 
 function githubAvatarFile_(path, token) {
   if (!/^assets\/avatars\/[A-Za-z0-9_.-]+$/.test(String(path || ''))) return null;
   var req = githubFileRequest_(path, token);
-  var res = UrlFetchApp.fetch(req.url, req);
+  var res = githubRead_(req.url, req);
   if (res.getResponseCode() === 404) return null;
   if (res.getResponseCode() !== 200) throw new Error('Không đối chiếu được ảnh trên GitHub (' + res.getResponseCode() + ').');
   var body = JSON.parse(res.getContentText());
@@ -400,16 +390,10 @@ function skipIdenticalAvatars_(contacts, latest, token, warnings) {
 }
 function githubPutBase64_(path, base64, message, token) {
   var file = githubAvatarFile_(path, token);
-  if (file && file.base64 === base64) return; // thử lại sau lượt ghi dở: không ghi trùng
-  var body = { message: message, content: base64, branch: BRANCH };
-  if (file && file.sha) body.sha = file.sha;
-  var res = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/contents/' + path, {
-    method: 'put', contentType: 'application/json', headers: githubHeaders_(token),
-    payload: JSON.stringify(body), muteHttpExceptions: true
-  });
-  if (res.getResponseCode() !== 200 && res.getResponseCode() !== 201) {
-    throw new Error('Không ghi được ảnh chân dung lên GitHub (' + res.getResponseCode() + ').');
-  }
+  if (file && file.base64 === base64) return;
+  // Đường dẫn ảnh gắn với mã đề xuất; không ghi đè ảnh khác khi chạy lại.
+  if (file) throw new Error('Ảnh của đề xuất đã tồn tại nhưng khác nội dung. Cần kiểm tra, không ghi đè.');
+  githubWriteVerified_(path, base64, null, message, token);
 }
 function validateContacts_(contactsIn) {
   if (!Array.isArray(contactsIn) || contactsIn.length < 1 || contactsIn.length > 30) {
@@ -542,14 +526,14 @@ function recoverLegacyBase_(proposal, draft, token) {
   var listUrl = 'https://api.github.com/repos/' + REPO + '/commits?sha=' +
     encodeURIComponent(BRANCH) + '&path=' + encodeURIComponent(path) +
     '&until=' + encodeURIComponent(date.toISOString()) + '&per_page=12';
-  var res = UrlFetchApp.fetch(listUrl, {headers:githubHeaders_(token),muteHttpExceptions:true});
+  var res = githubRead_(listUrl, {headers:githubHeaders_(token),muteHttpExceptions:true});
   if (res.getResponseCode() !== 200) return null;
   var commits = JSON.parse(res.getContentText());
   if (!Array.isArray(commits)) return null;
   for (var i=0;i<commits.length;i++) {
     var sha = String(commits[i].sha || '');
     if (!/^[0-9a-f]{40}$/i.test(sha)) continue;
-    var response = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO +
+    var response = githubRead_('https://api.github.com/repos/' + REPO +
       '/contents/' + path + '?ref=' + sha,
       {headers:githubHeaders_(token),muteHttpExceptions:true});
     if (response.getResponseCode() !== 200) continue;
@@ -699,33 +683,112 @@ function githubFileFromResponse_(res) {
 
 function githubGetFile_(path, token) {
   var req = githubFileRequest_(path, token);
-  return githubFileFromResponse_(UrlFetchApp.fetch(req.url, req));
+  return githubFileFromResponse_(githubRead_(req.url, req));
 }
 
-// Đọc nhiều file song song bằng fetchAll; chỉ dùng cho lượt đọc an toàn.
+// Đọc độc lập, thử lại có giới hạn khi lỗi mạng hoặc lỗi máy chủ.
 function githubGetFiles_(paths, token) {
-  var requests = paths.map(function (path) { return githubFileRequest_(path, token); });
-  return UrlFetchApp.fetchAll(requests).map(githubFileFromResponse_);
+  return paths.map(function(path) { return githubGetFile_(path, token); });
+}
+
+function githubTransient_(code) {
+  return code === 408 || code === 429 || (code >= 500 && code <= 599);
+}
+
+function githubRetryDelay_(res, attempt) {
+  // Tôn trọng Retry-After; không giữ khóa chờ quá lâu khi bị giới hạn.
+  var headers = res && res.getAllHeaders ? res.getAllHeaders() : {};
+  var value = '';
+  Object.keys(headers).forEach(function(k) {
+    if (k.toLowerCase() === 'retry-after') value = String(headers[k]);
+  });
+  if (value) {
+    var seconds = Number(value);
+    var ms = isFinite(seconds) ? seconds * 1000 : Date.parse(value) - Date.now();
+    if (!isFinite(ms) || ms > 5000) return -1;
+    return Math.max(ms, 700);
+  }
+  if (res && res.getResponseCode() === 429) return -1;
+  return attempt === 0 ? 700 : 1600;
+}
+
+function githubReadWithRetry_(url, opts, fetcher, sleeper) {
+  // Chỉ retry GET; không đưa token, URL hoặc nội dung phản hồi vào thông báo lỗi.
+  for (var attempt = 0; attempt < 3; attempt++) {
+    var res;
+    try { res = fetcher(url, opts); }
+    catch (err) {
+      if (attempt === 2) throw new Error('Kết nối GitHub gián đoạn sau 3 lần thử. Giữ nguyên trạng thái đề xuất; thử lại sau.');
+      sleeper(githubRetryDelay_(null, attempt));
+      continue;
+    }
+    if (!githubTransient_(res.getResponseCode()) || attempt === 2) return res;
+    var delay = githubRetryDelay_(res, attempt);
+    if (delay < 0) return res;
+    sleeper(delay);
+  }
+}
+
+function githubRead_(url, opts) {
+  return githubReadWithRetry_(url, opts, function(u, o) {
+    return UrlFetchApp.fetch(u, o);
+  }, function(ms) { Utilities.sleep(ms); });
+}
+
+function githubResponseMessage_(label, res) {
+  var code = res.getResponseCode();
+  if (code === 401) return label + ': token không hợp lệ hoặc hết hạn (401).';
+  if (code === 403 || code === 429) return label + ': GitHub từ chối quyền hoặc giới hạn yêu cầu (' + code + '). Kiểm tra token hoặc chờ rồi thử lại.';
+  if (githubTransient_(code)) return label + ': GitHub tạm thời không phản hồi (' + code + '). Thử lại sau.';
+  return label + ': GitHub trả mã ' + code + '. Kiểm tra lại trước khi thử lại.';
+}
+
+function githubWriteVerified_(path, base64, sha, message, token) {
+  return githubWriteWithVerification_(path, base64, sha, message, token, function(u,o) {
+    return UrlFetchApp.fetch(u,o);
+  }, githubRead_);
+}
+
+function githubWriteWithVerification_(path, base64, sha, message, token, putter, reader) {
+  var body = { message: message, content: base64, branch: BRANCH };
+  if (sha) body.sha = sha;
+  var opts = {
+    method: 'put', contentType: 'application/json', headers: githubHeaders_(token),
+    payload: JSON.stringify(body), muteHttpExceptions: true
+  };
+  var res;
+  try {
+    res = putter('https://api.github.com/repos/' + REPO + '/contents/' + path, opts);
+  } catch (err) { /* Không retry PUT mù; xác minh bản ghi trước. */ }
+  var code = res ? res.getResponseCode() : 0;
+  if (code === 200 || code === 201) return;
+  if (code && !githubTransient_(code) && code !== 409 && code !== 422) {
+    throw new Error(githubResponseMessage_('Ghi ' + path, res));
+  }
+  var req = githubFileRequest_(path, token);
+  try {
+    var check = reader(req.url, req);
+    if (check.getResponseCode() === 200) {
+      var current = JSON.parse(check.getContentText());
+      if (String(current.content || '').replace(/\s/g, '') === base64) return;
+    }
+  } catch (ignore) {}
+  throw new Error('Chưa xác nhận được kết quả ghi ' + path + '. Không tự ghi lại. Tải đề xuất mới nhất rồi thử lại để hệ thống đối chiếu, tránh trùng hoặc ghi đè.');
 }
 
 function githubPutFile_(path, text, sha, message, token) {
-  var res = UrlFetchApp.fetch(
-    'https://api.github.com/repos/' + REPO + '/contents/' + path,
-    {
-      method: 'put',
-      contentType: 'application/json',
-      headers: githubHeaders_(token),
-      payload: JSON.stringify({
-        message: message,
-        content: Utilities.base64Encode(text, Utilities.Charset.UTF_8),
-        sha: sha,
-        branch: BRANCH
-      }),
-      muteHttpExceptions: true
-    }
-  );
-  if (res.getResponseCode() !== 200 && res.getResponseCode() !== 201) {
-    throw new Error('Không ghi được ' + path + ' lên GitHub (' + res.getResponseCode() + '). Kiểm tra quyền token Contents: Read and write.');
+  if (!sha) throw new Error('Thiếu mã phiên bản file; không ghi đè dữ liệu.');
+  githubWriteVerified_(path, Utilities.base64Encode(text, Utilities.Charset.UTF_8), sha, message, token);
+}
+
+// Chỉ đồng bộ bản dự phòng khi nội dung chính vẫn là phiên bản đã kiểm tra.
+function syncFallback_(expectedText, data, token, message) {
+  var fresh = githubGetFiles_(['data/contacts.json', 'assets/contacts-data.js'], token);
+  if (fresh[0].text !== expectedText) throw new Error('Danh bạ vừa thay đổi. Chưa xác nhận duyệt; tải đề xuất mới nhất rồi thử lại.');
+  var fallback = 'window.CONTACTS_DATA = ' + JSON.stringify(data) + ';\n';
+  if (fresh[1].text !== fallback) githubPutFile_('assets/contacts-data.js', fallback, fresh[1].sha, message, token);
+  if (githubGetFile_('data/contacts.json', token).sha !== fresh[0].sha) {
+    throw new Error('Danh bạ thay đổi trong lúc đồng bộ. Đề xuất chưa đánh dấu đã duyệt; tải lại và đối chiếu.');
   }
 }
 
@@ -825,4 +888,62 @@ function testSafeProposalMerge() {
   merged=mergeProposalContacts_([oldPhoto],[replacement],[newPhoto,b],'DX-TEST',warn);
   assert(merged[0].name===a.name && merged[0].avatar===newPhoto.avatar && warn.length===1,'tránh gắn ảnh sai người khi thay định danh');
   Logger.log('PASS: 18 kiểm thử an toàn; không truy cập dữ liệu thật.');
+}
+
+// Kiểm thử mạng giả lập: không gọi GitHub hay Google Sheet.
+function testGitHubConnectionSafety() {
+  function assert(ok, msg) { if (!ok) throw new Error('TEST FAIL: ' + msg); }
+  function response(code, headers) {
+    return {getResponseCode:function(){return code;},getAllHeaders:function(){return headers||{};}};
+  }
+  var calls=0, delays=[];
+  var result=githubReadWithRetry_('test',{},function(){
+    calls++; if(calls===1) throw new Error('offline');
+    return response(calls===2?503:200);
+  },function(ms){delays.push(ms);});
+  assert(calls===3 && delays.length===2 && result.getResponseCode()===200,'retry mạng/503 rồi thành công');
+  calls=0;
+  result=githubReadWithRetry_('test',{},function(){calls++;return response(401);},function(){throw new Error('không retry 401');});
+  assert(calls===1 && result.getResponseCode()===401,'không bỏ qua xác thực');
+  calls=0;
+  result=githubReadWithRetry_('test',{},function(){calls++;return response(429,{'Retry-After':'120'});},function(){throw new Error('không chờ lâu');});
+  assert(calls===1 && result.getResponseCode()===429,'tôn trọng giới hạn');
+  calls=0; var stopped=false;
+  try {githubReadWithRetry_('test',{},function(){calls++;throw new Error('offline');},function(){});} catch(e){stopped=true;}
+  assert(stopped&&calls===3,'giới hạn số lần thử');
+  // Mất phản hồi sau khi PUT thành công: kiểm tra nội dung, chỉ một lần PUT.
+  var writes=0, reads=0;
+  githubWriteWithVerification_('test','AAAA','old','test','TEST',function(){
+    writes++; throw new Error('lost response');
+  },function(){
+    reads++; return {getResponseCode:function(){return 200;},getContentText:function(){return '{"content":"AAAA"}';}};
+  });
+  assert(writes===1 && reads===1,'đã ghi thành công thì không ghi lại');
+  writes=0; reads=0; stopped=false;
+  try {
+    githubWriteWithVerification_('test','AAAA','old','test','TEST',function(){
+      writes++;return response(409);
+    },function(){
+      reads++;return {getResponseCode:function(){return 200;},getContentText:function(){return '{"content":"BBBB"}';}};
+    });
+  } catch(e){stopped=true;}
+  assert(stopped && writes===1 && reads===1,'xung đột khác nội dung thì dừng, không ghi đè');
+  writes=0; reads=0; stopped=false;
+  try {
+    githubWriteWithVerification_('test','AAAA','old','test','TEST',function(){
+      writes++;return response(401);
+    },function(){reads++;return response(200);});
+  } catch(e){stopped=true;}
+  assert(stopped && writes===1 && reads===0,'lỗi quyền ghi thì dừng');
+  testSafeProposalMerge();
+  Logger.log('PASS: 7 kiểm thử kết nối và ghi giả lập + kiểm thử chống trùng hiện có; không ghi dữ liệu thật.');
+}
+
+// Chẩn đoán chỉ đọc kết nối dịch vụ; không ghi repo, không đọc Sheet.
+function testGitHubReadOnlyConnection() {
+  var token = getToken_();
+  verifyAdmin_(token);
+  var data = JSON.parse(githubGetFile_('data/contacts.json', token).text);
+  if (!Array.isArray(data.contacts)) throw new Error('Dữ liệu danh bạ không hợp lệ.');
+  Logger.log('PASS: GitHub xác thực và đọc danh bạ thành công; ' + data.contacts.length + ' liên hệ. Không ghi dữ liệu.');
 }
