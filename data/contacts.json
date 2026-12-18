@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 936,
+  "totalContacts": 937,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 869
+      "count": 870
     }
   ],
   "units": [
@@ -54,7 +54,7 @@
     {
       "name": "Đặc khu Phú Quốc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Đặc khu Thổ Châu",
@@ -1510,6 +1510,19 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "updatedAt": "2026-12-18T09:03:19.875Z",
       "updatedBy": "Trương Minh Tâm"
+    },
+    {
+      "id": 993,
+      "name": "Nguyễn Hoàng Vương",
+      "title": "Phó Bí thư Đoàn Thanh niên",
+      "unit": "Đặc khu Phú Quốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0932865986",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:29:23.316Z",
+      "updatedBy": "Nguyễn Hoàng Vương"
     },
     {
       "id": 80,
@@ -13216,5 +13229,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:29:06.939Z"
+  "updatedAt": "2026-12-18T09:29:23.316Z"
 }
