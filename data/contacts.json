@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 904,
+  "totalContacts": 909,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 837
+      "count": 842
     }
   ],
   "units": [
@@ -319,7 +319,7 @@
     {
       "name": "Xã Long Điền",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 12
     },
     {
       "name": "Xã Long Kiến",
@@ -7275,8 +7275,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919099306",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 238
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 238,
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-362.jpg"
     },
     {
       "id": 363,
@@ -7286,8 +7289,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939573139",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 239
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 239,
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-363.jpg"
     },
     {
       "id": 364,
@@ -7297,19 +7303,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917671556",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 240
-    },
-    {
-      "id": 365,
-      "name": "Lê Văn Tí",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Long Điền",
-      "unit": "Xã Long Điền",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0339751032",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 241
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 240,
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-364.jpg"
     },
     {
       "id": 366,
@@ -7319,8 +7317,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0978122422",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 242
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 242,
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-366.jpg"
     },
     {
       "id": 367,
@@ -7330,8 +7331,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0976591704",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 243
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 243,
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-367.jpg"
     },
     {
       "id": 881,
@@ -7346,6 +7350,90 @@
       "updatedAt": "2026-12-18T02:43:22.678Z",
       "updatedBy": "Đào Trần Kỳ Quan",
       "avatar": "assets/avatars/de-xuat-DX-20261218-091726-9I1R9-881.jpg"
+    },
+    {
+      "id": 958,
+      "name": "Hồ Thị Thanh Lan",
+      "title": "Chuyên viên",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939770406",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-958.jpg"
+    },
+    {
+      "id": 959,
+      "name": "Nguyễn Thị Thanh Thảo",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913176774",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-959.jpg"
+    },
+    {
+      "id": 960,
+      "name": "Nguyễn Hữu Nhân",
+      "title": "Phó Chủ tịch Hội Nông dân",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0349989943",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-960.jpg"
+    },
+    {
+      "id": 961,
+      "name": "Bùi Duy Điền",
+      "title": "Chuyên viên",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949766969",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-961.jpg"
+    },
+    {
+      "id": 962,
+      "name": "Bùi Thị Diễm Trang",
+      "title": "Chuyên viên",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0387083171",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-962.jpg"
+    },
+    {
+      "id": 963,
+      "name": "Nguyễn Hải Yến",
+      "title": "Chuyên viên",
+      "unit": "Xã Long Điền",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918988558",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:01:14.098Z",
+      "updatedBy": "Đào Trần Kỳ Quan",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-144706-JJ44W-963.jpg"
     },
     {
       "id": 368,
@@ -12699,5 +12787,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:00:57.438Z"
+  "updatedAt": "2026-12-18T09:01:14.098Z"
 }
