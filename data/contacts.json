@@ -6779,17 +6779,6 @@
       "sourceRow": 114
     },
     {
-      "id": 380,
-      "name": "Nguyễn Thị Linh Lam",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Đức, Chủ tịch Hội Liên hiệp Phụ nữ xã Mỹ Đức",
-      "unit": "Xã Mỹ Đức",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0917522784",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 115
-    },
-    {
       "id": 381,
       "name": "Trịnh Thị Xuân Thảo",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Đức, Bí thư Đoàn Thanh niên xã Mỹ Đức",
@@ -6897,6 +6886,20 @@
       "updatedAt": "2026-12-18T02:39:15.089Z",
       "updatedBy": "Nguyễn Văn Tuấn",
       "avatar": "assets/avatars/de-xuat-DX-20261218-091827-0ZZ2J-869.jpg"
+    },
+    {
+      "id": 882,
+      "name": "Phan Văn Lôi",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh",
+      "unit": "Xã Mỹ Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0985067931",
+      "email": "pvloi.myduc@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:44:26.855Z",
+      "updatedBy": "Phan Văn Lôi",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090821-1C1SQ-882.jpg"
     },
     {
       "id": 384,
@@ -11567,5 +11570,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:43:41.247Z"
+  "updatedAt": "2026-12-18T02:44:26.855Z"
 }
