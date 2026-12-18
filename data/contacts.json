@@ -9377,8 +9377,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919867885",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 469
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 469,
+      "email": "lethixuanloc82@gmail.com",
+      "updatedAt": "2026-12-18T05:57:40.637Z",
+      "updatedBy": "Trần Thị Thuý An"
     },
     {
       "id": 473,
@@ -12444,5 +12447,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T05:57:26.761Z"
+  "updatedAt": "2026-12-18T05:57:40.637Z"
 }
