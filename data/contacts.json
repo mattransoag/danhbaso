@@ -903,7 +903,8 @@
       "phone": "0979644324",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/ho-thi-hong-phuong-31-mxse8uma.jpg"
     },
     {
       "id": 32,
@@ -914,7 +915,8 @@
       "phone": "0919720636",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/nguyen-quoc-toan-32-mxse95bo.jpg"
     },
     {
       "id": 33,
@@ -925,7 +927,8 @@
       "phone": "0946164164",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/lu-trung-duy-33-mxse9b9a.jpg"
     },
     {
       "id": 34,
@@ -936,7 +939,8 @@
       "phone": "0906797899",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/truong-hoang-hai-duy-34-mxse9yxt.jpg"
     },
     {
       "id": 35,
@@ -947,7 +951,8 @@
       "phone": "0979247909",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/le-thi-my-hanh-35-mxseac7x.jpg"
     },
     {
       "id": 36,
@@ -958,7 +963,8 @@
       "phone": "0976502109",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/tran-thi-lai-36-mxseaj3y.jpg"
     },
     {
       "id": 37,
@@ -969,7 +975,8 @@
       "phone": "0915754137",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/duong-thi-tho-37-mxseb7ox.jpg"
     },
     {
       "id": 38,
@@ -11667,5 +11674,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:51:14.882Z"
+  "updatedAt": "2026-12-18T02:55:26.883Z"
 }
