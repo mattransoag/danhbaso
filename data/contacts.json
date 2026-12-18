@@ -5562,8 +5562,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0914150021",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 96
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 96,
+      "email": "vothikphuong@gmail.com",
+      "updatedAt": "2026-12-18T00:57:17.999Z",
+      "updatedBy": "Phượng Võ Thị Kim",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-213109-0ZYKI-322.jpg"
     },
     {
       "id": 323,
@@ -10415,5 +10419,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T00:57:06.605Z"
+  "updatedAt": "2026-12-18T00:57:17.999Z"
 }
