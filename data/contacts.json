@@ -7103,8 +7103,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919831353",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 534
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 534,
+      "email": "ntbphuong.kienluong@angiang.gov.vn",
+      "updatedAt": "2026-12-18T08:59:51.340Z",
+      "updatedBy": "thuy nguyen",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-141238-JRJ4R-357.jpg"
     },
     {
       "id": 358,
@@ -7114,8 +7118,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911373636",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 535
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 535,
+      "email": "ntanh.kienluong@angiang.gov.vn",
+      "updatedAt": "2026-12-18T08:59:51.340Z",
+      "updatedBy": "thuy nguyen"
     },
     {
       "id": 359,
@@ -7125,30 +7132,37 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0979052444",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 536
-    },
-    {
-      "id": 360,
-      "name": "Trần Thị Đầm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Kiên Lương, Chủ tịch Hội Liên hiệp Phụ nữ xã Kiên Lương",
-      "unit": "Xã Kiên Lương",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0946234722",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 537
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 536,
+      "email": "nvtruong.kienluong@angiang.gov.vn",
+      "updatedAt": "2026-12-18T08:59:51.340Z",
+      "updatedBy": "thuy nguyen"
     },
     {
       "id": 361,
-      "name": "Vũ Đình Toán",
+      "name": "Lê Văn Tánh",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Kiên Lương, Chủ tịch Hội Cựu chiến binh xã Kiên Lương",
       "unit": "Xã Kiên Lương",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0975935354",
+      "phone": "0919469976",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 538
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 538,
+      "updatedAt": "2026-12-18T08:59:51.340Z",
+      "updatedBy": "thuy nguyen"
+    },
+    {
+      "id": 949,
+      "name": "Trần Thị Đầm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã Kiên Lương",
+      "unit": "Xã Kiên Lương",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0946234722",
+      "email": "ttdam.kienluong@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T08:59:51.340Z",
+      "updatedBy": "thuy nguyen"
     },
     {
       "id": 362,
@@ -12568,5 +12582,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T06:47:05.030Z"
+  "updatedAt": "2026-12-18T08:59:51.340Z"
 }
