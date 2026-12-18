@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 785,
+  "totalContacts": 786,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 718
+      "count": 719
     }
   ],
   "units": [
@@ -409,7 +409,7 @@
     {
       "name": "Xã Sơn Kiên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Xã Tân An",
@@ -7780,28 +7780,6 @@
       "avatar": "assets/avatars/de-xuat-DX-20261217-112723-2AH3L-661.jpg"
     },
     {
-      "id": 459,
-      "name": "Bùi Thị Ngọc Quế",
-      "title": "Chủ tịch Ủy ban MTTQ xã Sơn Kiên",
-      "unit": "Xã Sơn Kiên",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0943654133",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 511
-    },
-    {
-      "id": 460,
-      "name": "Nguyễn Thị Phương",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Sơn Kiên",
-      "unit": "Xã Sơn Kiên",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0979232661",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 512
-    },
-    {
       "id": 461,
       "name": "Đỗ Thị Nguyệt",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Sơn Kiên, Chủ tịch Hội Nông dân xã Sơn Kiên",
@@ -7844,6 +7822,45 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 516
+    },
+    {
+      "id": 813,
+      "name": "Bùi Việt Thái",
+      "title": "Phó Chủ tịch Hội Nông dân",
+      "unit": "Xã Sơn Kiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0975256683",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:30.255Z",
+      "updatedBy": "Mai Phương Nga"
+    },
+    {
+      "id": 814,
+      "name": "Bùi Thị Ngọc Quế",
+      "title": "Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Sơn Kiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0943654133",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:30.255Z",
+      "updatedBy": "Mai Phương Nga"
+    },
+    {
+      "id": 815,
+      "name": "Mai Phương Nga",
+      "title": "Chuyên viên",
+      "unit": "Xã Sơn Kiên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0963779393",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:30.255Z",
+      "updatedBy": "Mai Phương Nga"
     },
     {
       "id": 465,
@@ -10655,5 +10672,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:45:15.277Z"
+  "updatedAt": "2026-12-18T01:45:30.255Z"
 }
