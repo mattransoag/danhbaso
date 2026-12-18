@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 855,
+  "totalContacts": 856,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 788
+      "count": 789
     }
   ],
   "units": [
@@ -114,7 +114,7 @@
     {
       "name": "Phường Tịnh Biên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Phường Tô Châu",
@@ -2602,17 +2602,6 @@
       "sourceRow": 607
     },
     {
-      "id": 142,
-      "name": "Nguyễn Thị Bích",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Tịnh Biên, Chủ tịch Hội Liên hiệp Phụ nữ phường Tịnh Biên",
-      "unit": "Phường Tịnh Biên",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919229400",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 608
-    },
-    {
       "id": 143,
       "name": "Lý Thanh Sang",
       "title": "Phó Chủ tịch Ủy ban MTTQ phường Tịnh Biên, Chủ tịch Hội Cựu chiến binh phường Tịnh Biên",
@@ -2644,6 +2633,32 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 611
+    },
+    {
+      "id": 899,
+      "name": "Đặng Sơn Lang",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ phường",
+      "unit": "Phường Tịnh Biên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0983006669",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:57:51.827Z",
+      "updatedBy": "Phạm Văn Tường"
+    },
+    {
+      "id": 900,
+      "name": "Nguyễn Văn Sắm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường",
+      "unit": "Phường Tịnh Biên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0818082676",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:57:51.827Z",
+      "updatedBy": "Phạm Văn Tường"
     },
     {
       "id": 146,
@@ -11811,5 +11826,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:58:46.695Z"
+  "updatedAt": "2026-12-18T02:57:51.827Z"
 }
