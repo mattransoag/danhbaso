@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 820,
+  "totalContacts": 822,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 753
+      "count": 755
     }
   ],
   "units": [
@@ -464,7 +464,7 @@
     {
       "name": "Xã Thoại Sơn",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Xã Tiên Hải",
@@ -9520,6 +9520,32 @@
       "updatedBy": "Nguyễn Kim Tho"
     },
     {
+      "id": 861,
+      "name": "Nguyễn Văn Hiệp",
+      "title": "Chuyên viên",
+      "unit": "Xã Thoại Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0777577993",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:44.972Z",
+      "updatedBy": "Nguyễn Kim Tho"
+    },
+    {
+      "id": 862,
+      "name": "Nguyễn Văn Thái",
+      "title": "Chuyên viên",
+      "unit": "Xã Thoại Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913879778",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:44.972Z",
+      "updatedBy": "Nguyễn Kim Tho"
+    },
+    {
       "id": 525,
       "name": "Trần Dũng Trí Nhân",
       "title": "Chủ tịch Ủy ban MTTQ xã Tiên Hải",
@@ -11222,5 +11248,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:35:04.222Z"
+  "updatedAt": "2026-12-18T02:35:44.972Z"
 }
