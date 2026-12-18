@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 866,
+  "totalContacts": 868,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 799
+      "count": 801
     }
   ],
   "units": [
@@ -169,7 +169,7 @@
     {
       "name": "Xã Bình Giang",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Xã Bình Hòa",
@@ -3626,24 +3626,28 @@
     {
       "id": 200,
       "name": "Võ Văn Việt",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Bình Giang",
+      "title": "Chuyên viên",
       "unit": "Xã Bình Giang",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0916762040",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 686
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 686,
+      "updatedAt": "2026-12-18T03:27:14.510Z",
+      "updatedBy": "Bùi Thị Kim Tho"
     },
     {
       "id": 201,
       "name": "Phạm Văn Ẩn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Giang, Bí thư Đoàn Thanh niên xã Bình Giang",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Bình Giang",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0388448908",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 687
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 687,
+      "updatedAt": "2026-12-18T03:27:14.510Z",
+      "updatedBy": "Bùi Thị Kim Tho"
     },
     {
       "id": 202,
@@ -3677,6 +3681,32 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 690
+    },
+    {
+      "id": 912,
+      "name": "Bùi Thị Loan",
+      "title": "Chuyên viên",
+      "unit": "Xã Bình Giang",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0984242986",
+      "email": "loanvudangkhoa@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:27:14.510Z",
+      "updatedBy": "Bùi Thị Kim Tho"
+    },
+    {
+      "id": 913,
+      "name": "Bùi Thị Kim Tho",
+      "title": "Chuyên viên",
+      "unit": "Xã Bình Giang",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0942264948",
+      "email": "btktho.binhgiang@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:27:14.510Z",
+      "updatedBy": "Bùi Thị Kim Tho"
     },
     {
       "id": 205,
@@ -12040,5 +12070,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:27:02.379Z"
+  "updatedAt": "2026-12-18T03:27:14.510Z"
 }
