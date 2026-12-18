@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 889,
+  "totalContacts": 890,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 822
+      "count": 823
     }
   ],
   "units": [
@@ -264,7 +264,7 @@
     {
       "name": "Xã Giồng Riềng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Xã Gò Quao",
@@ -6033,8 +6033,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913899811",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 419
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 419,
+      "email": "khuongduyhu@gmail.com",
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-301.jpg"
     },
     {
       "id": 302,
@@ -6044,8 +6048,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0914314838",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 420
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 420,
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-302.jpg"
     },
     {
       "id": 303,
@@ -6055,8 +6062,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917419577",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 421
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 421,
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-303.jpg"
     },
     {
       "id": 304,
@@ -6066,8 +6076,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949803044",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 422
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 422,
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-304.jpg"
     },
     {
       "id": 305,
@@ -6077,8 +6090,26 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0379258119",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 423
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 423,
+      "email": "danhsocphuongccb@gmail.com",
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-305.jpg"
+    },
+    {
+      "id": 940,
+      "name": "Nguyễn Thị Oanh",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ Việt Nam xã Giồng Riềng",
+      "unit": "Xã Giồng Riềng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949753199",
+      "email": "nguyenthioanh.tckh@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:50:18.896Z",
+      "updatedBy": "Ngô Thị Diễm Sương",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-104754-WS784-940.jpg"
     },
     {
       "id": 306,
@@ -12408,5 +12439,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:46:07.134Z"
+  "updatedAt": "2026-12-18T03:50:18.896Z"
 }
