@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 823,
+  "totalContacts": 828,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 756
+      "count": 761
     }
   ],
   "units": [
@@ -349,7 +349,7 @@
     {
       "name": "Xã Ngọc Chúc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 10
     },
     {
       "name": "Xã Nhơn Hội",
@@ -7002,8 +7002,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939100149",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 447
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 447,
+      "email": "Beemphunu@gmail.com",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-395.jpg"
     },
     {
       "id": 396,
@@ -7013,8 +7017,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0876688887",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 448
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 448,
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-396.jpg"
     },
     {
       "id": 397,
@@ -7024,8 +7031,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944223314",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 449
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 449,
+      "email": "minhluan.vo0168@gmail.com",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-397.jpg"
     },
     {
       "id": 398,
@@ -7035,8 +7046,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947899117",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 450
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 450,
+      "email": "ttkrin.1986@gmail.com",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-398.jpg"
     },
     {
       "id": 399,
@@ -7046,8 +7061,82 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917899117",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 451
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 451,
+      "email": "lekhacdinhvan.1986@gmail.com",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-399.jpg"
+    },
+    {
+      "id": 864,
+      "name": "Trần Minh Hùng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919945011",
+      "email": "hungngocthuan@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-864.jpg"
+    },
+    {
+      "id": 865,
+      "name": "Nguyễn Văn Phú",
+      "title": "Chuyên viên",
+      "unit": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919192932",
+      "email": "Phugrkg@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-865.jpg"
+    },
+    {
+      "id": 866,
+      "name": "Trịnh Thị Mỹ Hương",
+      "title": "Chuyên viên",
+      "unit": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0774037334",
+      "email": "myhuongubnd@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-866.jpg"
+    },
+    {
+      "id": 867,
+      "name": "Nguyễn Thị Thu Trang",
+      "title": "Chuyên viên",
+      "unit": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0946503966",
+      "email": "Trangpngr1983@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-867.jpg"
+    },
+    {
+      "id": 868,
+      "name": "Sử Thanh Ngoan",
+      "title": "Chuyên viên",
+      "unit": "Xã Ngọc Chúc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914887609",
+      "email": "suthanhngoan@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:37:37.646Z",
+      "updatedBy": "Trần Minh Hùng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-091255-JWWG9-868.jpg"
     },
     {
       "id": 400,
@@ -11261,5 +11350,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:37:06.951Z"
+  "updatedAt": "2026-12-18T02:37:37.646Z"
 }
