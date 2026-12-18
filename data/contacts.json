@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 903,
+  "totalContacts": 904,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 836
+      "count": 837
     }
   ],
   "units": [
@@ -334,7 +334,7 @@
     {
       "name": "Xã Mỹ Đức",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Xã Mỹ Hoà Hưng",
@@ -7655,6 +7655,20 @@
       "avatar": "assets/avatars/de-xuat-DX-20261218-100556-HLZSU-908.jpg"
     },
     {
+      "id": 957,
+      "name": "Huỳnh Thị Kim Phượng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
+      "unit": "Xã Mỹ Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0986696376",
+      "email": "htkimphuongpn1982@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:00:41.020Z",
+      "updatedBy": "Huỳnh Thị Kim Phượng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-143408-B3QTE-957.jpg"
+    },
+    {
       "id": 384,
       "name": "Lê Văn Phú",
       "title": "Chủ tịch Ủy ban MTTQ xã Mỹ Hoà Hưng",
@@ -12681,5 +12695,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:00:10.888Z"
+  "updatedAt": "2026-12-18T09:00:41.020Z"
 }
