@@ -2456,24 +2456,15 @@
     {
       "id": 137,
       "name": "Lê Thị Kim Thoa",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Thới Sơn, Chủ tịch Liên đoàn Lao động phường Thới Sơn",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Liên hiệp Phụ nữ phường",
       "unit": "Phường Thới Sơn",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919964096",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 615
-    },
-    {
-      "id": 138,
-      "name": "Nguyễn Thị Ngọc Hà",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Thới Sơn, Chủ tịch Hội Liên hiệp Phụ nữ phường Thới Sơn",
-      "unit": "Phường Thới Sơn",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0949960769",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 616
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 615,
+      "updatedAt": "2026-12-18T01:16:06.855Z",
+      "updatedBy": "Võ Thị Bảo Trân"
     },
     {
       "id": 139,
@@ -2496,6 +2487,19 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 618
+    },
+    {
+      "id": 801,
+      "name": "Ngô Thế Trung",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ phường",
+      "unit": "Phường Thới Sơn",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0908987331",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:16:06.855Z",
+      "updatedBy": "Võ Thị Bảo Trân"
     },
     {
       "id": 141,
@@ -10449,5 +10453,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:12:09.213Z"
+  "updatedAt": "2026-12-18T01:16:06.855Z"
 }
