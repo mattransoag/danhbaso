@@ -6030,8 +6030,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917272774",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 440
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 440,
+      "updatedAt": "2026-12-18T03:09:06.050Z",
+      "updatedBy": "Từ Quốc Hưng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100553-GSG0P-317.jpg"
     },
     {
       "id": 318,
@@ -6052,8 +6055,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0774429456",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 442
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 442,
+      "updatedAt": "2026-12-18T03:09:06.050Z",
+      "updatedBy": "Từ Quốc Hưng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100553-GSG0P-319.jpg"
     },
     {
       "id": 320,
@@ -6063,8 +6069,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0776593465",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 443
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 443,
+      "updatedAt": "2026-12-18T03:09:06.050Z",
+      "updatedBy": "Từ Quốc Hưng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100553-GSG0P-320.jpg"
     },
     {
       "id": 321,
@@ -6074,8 +6083,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0706403384",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 444
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 444,
+      "updatedAt": "2026-12-18T03:09:06.050Z",
+      "updatedBy": "Từ Quốc Hưng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100553-GSG0P-321.jpg"
     },
     {
       "id": 322,
@@ -11946,5 +11958,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:08:41.301Z"
+  "updatedAt": "2026-12-18T03:09:06.050Z"
 }
