@@ -5334,8 +5334,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944776088",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 398
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 398,
+      "email": "ltct.goquao@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:12:09.213Z",
+      "updatedBy": "Lương Hoàng Vinh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-080207-DAW74-306.jpg"
     },
     {
       "id": 307,
@@ -5345,8 +5349,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947203671",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 399
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 399,
+      "email": "qtdung.goquao@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:12:09.213Z",
+      "updatedBy": "Lương Hoàng Vinh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-080207-DAW74-307.jpg"
     },
     {
       "id": 308,
@@ -5356,8 +5364,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918786204",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 400
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 400,
+      "updatedAt": "2026-12-18T01:12:09.213Z",
+      "updatedBy": "Lương Hoàng Vinh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-080207-DAW74-308.jpg"
     },
     {
       "id": 309,
@@ -5367,8 +5378,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0886275879",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 401
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 401,
+      "email": "nnthe.goquao@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:12:09.213Z",
+      "updatedBy": "Lương Hoàng Vinh"
     },
     {
       "id": 310,
@@ -5378,8 +5392,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0838477607",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 402
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 402,
+      "email": "dntim.goquao@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:12:09.213Z",
+      "updatedBy": "Lương Hoàng Vinh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-080207-DAW74-310.jpg"
     },
     {
       "id": 311,
@@ -10431,5 +10449,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:03:01.238Z"
+  "updatedAt": "2026-12-18T01:12:09.213Z"
 }
