@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 774,
+  "totalContacts": 777,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 707
+      "count": 710
     }
   ],
   "units": [
@@ -289,7 +289,7 @@
     {
       "name": "Xã Hòa Thuận",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 10
     },
     {
       "name": "Xã Hòn Đất",
@@ -5658,8 +5658,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0774873874",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 454
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 454,
+      "email": "dthoa.hoathuan@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-327.jpg"
     },
     {
       "id": 328,
@@ -5669,8 +5673,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0796936806",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 455
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 455,
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-328.jpg"
     },
     {
       "id": 329,
@@ -5680,8 +5687,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919193226",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 456
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 456,
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-329.jpg"
     },
     {
       "id": 330,
@@ -5691,8 +5701,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947632811",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 457
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 457,
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-330.jpg"
     },
     {
       "id": 331,
@@ -5702,8 +5715,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947312213",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 458
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 458,
+      "email": "ntnghiep.hoathuan@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-331.jpg"
     },
     {
       "id": 332,
@@ -5713,19 +5730,67 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939935703",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 459
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 459,
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-332.jpg"
     },
     {
       "id": 333,
-      "name": "Dương Thị Hòa",
-      "title": "Chủ tịch Ủy ban MTTQ xã Hòa Thuận",
+      "name": "Trương Việt Oanh",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Hòa Thuận",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0948243874",
+      "phone": "0855338848",
       "note": "",
-      "source": "Chủ tịch Mặt trận xã",
-      "sourceRow": 47
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 47,
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-333.jpg"
+    },
+    {
+      "id": 802,
+      "name": "Nguyễn Việt Tràng",
+      "title": "Chuyên viên",
+      "unit": "Xã Hòa Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0947990700",
+      "email": "",
+      "note": "Kế toán",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-802.jpg"
+    },
+    {
+      "id": 803,
+      "name": "Lê Thị Mỹ Hạnh",
+      "title": "Chuyên viên",
+      "unit": "Xã Hòa Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939331883",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-803.jpg"
+    },
+    {
+      "id": 804,
+      "name": "Trần Văn Ghẹ",
+      "title": "Chuyên viên",
+      "unit": "Xã Hòa Thuận",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0858699644",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:16:33.872Z",
+      "updatedBy": "Nguyễn Thành Nghiệp",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-081300-N7BH5-804.jpg"
     },
     {
       "id": 334,
@@ -10455,5 +10520,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:16:18.141Z"
+  "updatedAt": "2026-12-18T01:16:33.872Z"
 }
