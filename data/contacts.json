@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 816,
+  "totalContacts": 820,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 749
+      "count": 753
     }
   ],
   "units": [
@@ -284,7 +284,7 @@
     {
       "name": "Xã Hòa Lạc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Xã Hòa Thuận",
@@ -5895,10 +5895,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 96,
-      "email": "vothikphuong@gmail.com",
-      "updatedAt": "2026-12-18T00:57:17.999Z",
-      "updatedBy": "Phượng Võ Thị Kim",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-213109-0ZYKI-322.jpg"
+      "email": "",
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-322.jpg"
     },
     {
       "id": 323,
@@ -5908,8 +5908,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0911853669",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 97
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 97,
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-323.jpg"
     },
     {
       "id": 324,
@@ -5921,9 +5924,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 98,
-      "updatedAt": "2026-12-17T17:21:25.959Z",
-      "updatedBy": "Phượng Võ Thị Kim",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-213411-1IQNH-324.jpg"
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261217-213411-1IQNH-324.jpg",
+      "email": "vothikphuong@gmail.com"
     },
     {
       "id": 325,
@@ -5933,19 +5937,81 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0914063018",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 99
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 99,
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-325.jpg"
     },
     {
       "id": 326,
-      "name": "Trần Anh Lê",
+      "name": "Đoàn Minh Triết",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Hòa Lạc, Chủ tịch Hội Nông dân xã Hòa Lạc",
       "unit": "Xã Hòa Lạc",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919021822",
+      "phone": "0919271300",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 100
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 100,
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-326.jpg"
+    },
+    {
+      "id": 857,
+      "name": "Nguyễn Văn Quân",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã Hòa Lạc, Bí thư Đoàn thanh niên cộng sản HCM xã Hòa Lạc",
+      "unit": "Xã Hòa Lạc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0399365811",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-857.jpg"
+    },
+    {
+      "id": 858,
+      "name": "Võ Thị Thu Hằng",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Hòa Lạc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0944459669",
+      "email": "vtthang2403@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-858.jpg"
+    },
+    {
+      "id": 859,
+      "name": "Trần Thanh Liêm",
+      "title": "Chuyên viên",
+      "unit": "Xã Hòa Lạc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0982200594",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-859.jpg"
+    },
+    {
+      "id": 860,
+      "name": "Phạm Thị Thùy Dung",
+      "title": "Chuyên viên",
+      "unit": "Xã Hòa Lạc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0383702107",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:35:04.222Z",
+      "updatedBy": "Võ Thị Thu Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090252-UIS9T-860.jpg"
     },
     {
       "id": 327,
@@ -11156,5 +11222,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:34:06.732Z"
+  "updatedAt": "2026-12-18T02:35:04.222Z"
 }
