@@ -3079,8 +3079,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 186,
       "email": "",
-      "updatedAt": "2026-12-17T04:03:48.377Z",
-      "updatedBy": "Đinh Thị Ngọc Hằng"
+      "updatedAt": "2026-12-18T03:11:52.004Z",
+      "updatedBy": "Đinh Thị Ngọc Hằng",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-101035-OK72B-166.jpg"
     },
     {
       "id": 167,
@@ -12027,5 +12028,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:11:36.296Z"
+  "updatedAt": "2026-12-18T03:11:52.004Z"
 }
