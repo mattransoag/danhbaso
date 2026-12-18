@@ -2976,8 +2976,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0772111533",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 631
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 631,
+      "email": "thutrang64927@gmail.com",
+      "updatedAt": "2026-12-18T05:57:26.761Z",
+      "updatedBy": "Dương Thị Thu Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115100-4B8UZ-159.jpg"
     },
     {
       "id": 160,
@@ -12440,5 +12444,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:53:49.940Z"
+  "updatedAt": "2026-12-18T05:57:26.761Z"
 }
