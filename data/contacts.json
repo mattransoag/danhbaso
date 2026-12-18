@@ -10723,8 +10723,9 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 413,
-      "updatedAt": "2026-12-18T01:44:05.085Z",
-      "updatedBy": "Lê Thị Kim Sang"
+      "updatedAt": "2026-12-18T01:47:06.007Z",
+      "updatedBy": "Lê Thị Kim Sang",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083847-4S9M7-610.jpg"
     },
     {
       "id": 611,
@@ -10734,8 +10735,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0848102774",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 414
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 414,
+      "updatedAt": "2026-12-18T01:47:06.007Z",
+      "updatedBy": "Lê Thị Kim Sang",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083847-4S9M7-611.jpg"
     },
     {
       "id": 612,
@@ -10745,8 +10749,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0963884084",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 415
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 415,
+      "updatedAt": "2026-12-18T01:47:06.007Z",
+      "updatedBy": "Lê Thị Kim Sang",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083847-4S9M7-612.jpg"
     },
     {
       "id": 613,
@@ -10756,8 +10763,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0357955962",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 416
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 416,
+      "updatedAt": "2026-12-18T01:47:06.007Z",
+      "updatedBy": "Lê Thị Kim Sang",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083847-4S9M7-613.jpg"
     },
     {
       "id": 614,
@@ -10828,5 +10838,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:46:35.603Z"
+  "updatedAt": "2026-12-18T01:47:06.007Z"
 }
