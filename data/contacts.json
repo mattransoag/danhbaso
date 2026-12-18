@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 796,
+  "totalContacts": 801,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 729
+      "count": 734
     }
   ],
   "units": [
@@ -89,7 +89,7 @@
     {
       "name": "Phường Long Xuyên",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 11
     },
     {
       "name": "Phường Mỹ Thới",
@@ -2070,25 +2070,17 @@
     },
     {
       "id": 112,
-      "name": "Nguyễn Thanh Tuấn",
+      "name": "Dương Thanh Hưng",
       "title": "Chủ tịch Ủy ban MTTQ phường Long Xuyên",
       "unit": "Phường Long Xuyên",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0919304278",
+      "phone": "0919702520",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 555
-    },
-    {
-      "id": 113,
-      "name": "Nguyễn Cẩm Tú",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Long Xuyên, Chủ tịch Liên đoàn Lao động phường Long Xuyên",
-      "unit": "Phường Long Xuyên",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0907599889",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 556
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 555,
+      "email": "Duongthanhhung281177@gmail.com",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
     },
     {
       "id": 114,
@@ -2114,25 +2106,107 @@
     },
     {
       "id": 116,
-      "name": "Lý Tuấn Phong",
+      "name": "Phạm Nguyễn Băng Phương",
       "title": "Phó Chủ tịch Ủy ban MTTQ phường Long Xuyên, Bí thư Đoàn Thanh niên phường Long Xuyên",
       "unit": "Phường Long Xuyên",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0973778004",
+      "phone": "0969661001",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 559
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 559,
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
     },
     {
-      "id": 117,
-      "name": "Trương Thanh Hùng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Long Xuyên, Chủ tịch Hội Cựu chiến binh phường Long Xuyên",
+      "id": 835,
+      "name": "Trương Tuấn Kiệt",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Cựu chiến binh phường",
       "unit": "Phường Long Xuyên",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0983332212",
+      "phone": "0364579638",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 560
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 836,
+      "name": "Hoàng Thị Hà Giang",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Công đoàn phường",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914679084",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 837,
+      "name": "Đoàn Thị Bích Liễu",
+      "title": "Chuyên viên",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913148611",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 838,
+      "name": "Trần Thị Thủy Tiên",
+      "title": "Chuyên viên",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0829498713",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 839,
+      "name": "Tầng Thị Thanh Xuân",
+      "title": "Chuyên viên",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919869197",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 840,
+      "name": "Trần Tố Hương",
+      "title": "Chuyên viên",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0915997838",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
+    },
+    {
+      "id": 841,
+      "name": "Tạ Kim Yến",
+      "title": "Chuyên viên",
+      "unit": "Phường Long Xuyên",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0975877859",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:32.251Z",
+      "updatedBy": "Yen Ta"
     },
     {
       "id": 118,
@@ -10853,5 +10927,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:48:17.158Z"
+  "updatedAt": "2026-12-18T01:48:32.251Z"
 }
