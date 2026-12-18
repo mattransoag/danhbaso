@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 788,
+  "totalContacts": 795,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 721
+      "count": 728
     }
   ],
   "units": [
@@ -379,7 +379,7 @@
     {
       "name": "Xã Phú An",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 12
     },
     {
       "name": "Xã Phú Hòa",
@@ -7184,8 +7184,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949509544",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 76
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 76,
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083833-MQRD6-428.jpg"
     },
     {
       "id": 429,
@@ -7195,41 +7198,144 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0974569570",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 77
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 77,
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083833-MQRD6-429.jpg"
     },
     {
-      "id": 430,
-      "name": "Nguyễn Thị Như Ý",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Phú An, Chủ tịch Hội Liên hiệp Phụ nữ xã Phú An",
-      "unit": "Xã Phú An",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0986593157",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 78
-    },
-    {
-      "id": 431,
+      "id": 824,
       "name": "Ngô Thanh Tú",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Phú An, Chủ tịch Hội Cựu chiến binh xã Phú An",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Phú An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0987008749",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 79
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083833-MQRD6-824.jpg"
     },
     {
-      "id": 432,
+      "id": 825,
+      "name": "Trần Thị Huệ",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Bí thư Đoàn Thanh niên xã",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949894108",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083833-MQRD6-825.jpg"
+    },
+    {
+      "id": 826,
       "name": "Ngô Hồng Phấn",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Phú An, Bí thư Đoàn Thanh niên xã Phú An",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Phú An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0972244414",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 80
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-083833-MQRD6-826.jpg"
+    },
+    {
+      "id": 827,
+      "name": "Phạm Công Trường",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918084843",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 828,
+      "name": "Văng Thị Thúy Oanh",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0764009333",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 829,
+      "name": "Lê Huy Hoàng",
+      "title": "Phó Bí thư Đoàn Thanh niên",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0387225243",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 830,
+      "name": "Lê Đình Huy",
+      "title": "Phó Chủ tịch Hội Nông dân",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949192299",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 831,
+      "name": "Trần Ngọc Thi",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919157778",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 832,
+      "name": "Phan Văn Út",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0813447477",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
+    },
+    {
+      "id": 833,
+      "name": "Lê Thị Ái Nhân",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Phú An",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0946511252",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:46:35.603Z",
+      "updatedBy": "Lê Thị Ái Nhân"
     },
     {
       "id": 433,
@@ -10722,5 +10828,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:46:16.804Z"
+  "updatedAt": "2026-12-18T01:46:35.603Z"
 }
