@@ -1472,7 +1472,9 @@
       "phone": "0939071113",
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 668
+      "sourceRow": 668,
+      "avatar": "assets/avatars/le-viet-anh-78-mxsshavz.jpg",
+      "email": ""
     },
     {
       "id": 79,
@@ -13229,5 +13231,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:29:23.316Z"
+  "updatedAt": "2026-12-18T09:32:05.947Z"
 }
