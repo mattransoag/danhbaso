@@ -4847,8 +4847,9 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 89,
       "email": "",
-      "updatedAt": "2026-12-17T04:33:35.706Z",
-      "updatedBy": "Võ Thị Ngọc Quí"
+      "updatedAt": "2026-12-18T03:38:56.258Z",
+      "updatedBy": "Ngọc Quí Võ Thị",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-103004-9SFCT-254.jpg"
     },
     {
       "id": 255,
@@ -4916,8 +4917,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:10:14.584Z",
-      "updatedBy": "Võ Thị Ngọc Quí"
+      "updatedAt": "2026-12-18T03:38:56.258Z",
+      "updatedBy": "Ngọc Quí Võ Thị",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-103004-9SFCT-639.jpg"
     },
     {
       "id": 909,
@@ -12261,5 +12263,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:38:10.663Z"
+  "updatedAt": "2026-12-18T03:38:56.258Z"
 }
