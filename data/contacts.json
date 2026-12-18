@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 916,
+  "totalContacts": 934,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 849
+      "count": 867
     }
   ],
   "units": [
@@ -124,7 +124,7 @@
     {
       "name": "Phường Vĩnh Tế",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 23
     },
     {
       "name": "Phường Vĩnh Thông",
@@ -2884,8 +2884,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0916216702",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 586
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 586,
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-151.jpg"
     },
     {
       "id": 152,
@@ -2895,19 +2898,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919316265",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 587
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 587,
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-152.jpg"
     },
     {
       "id": 153,
       "name": "Huỳnh Duy Thanh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Vĩnh Tế, Chủ tịch Liên đoàn Lao động phường Vĩnh Tế",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
       "unit": "Phường Vĩnh Tế",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0906717571",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 588
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 588,
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-153.jpg"
     },
     {
       "id": 154,
@@ -2917,8 +2926,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949484628",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 589
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 589,
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-154.jpg"
     },
     {
       "id": 155,
@@ -2928,8 +2940,264 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949319639",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 590
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 590,
+      "email": "lptung1412@gmail.com",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-155.jpg"
+    },
+    {
+      "id": 973,
+      "name": "Trần Xuân Hải",
+      "title": "Phó Chủ tịch Thường trực UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918401656",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-973.jpg"
+    },
+    {
+      "id": 974,
+      "name": "Đoàn Hùng Cường",
+      "title": "Phó Chủ tịch UBMTTQVN phường Vĩnh Tế, Chủ tịch Hội Nông dân phường Vĩnh TếVĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0987005819",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-974.jpg"
+    },
+    {
+      "id": 975,
+      "name": "Dương Thị Hoàng Oanh",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0376813410",
+      "email": "oanhduong1585@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-975.jpg"
+    },
+    {
+      "id": 976,
+      "name": "Trần Lâm Thu Duyên",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917114440",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-976.jpg"
+    },
+    {
+      "id": 977,
+      "name": "Trần Ngọc Hiền",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0945225333",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-977.jpg"
+    },
+    {
+      "id": 978,
+      "name": "Lê Quang Yến Phi",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0834981828",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-978.jpg"
+    },
+    {
+      "id": 979,
+      "name": "Nguyễn Thanh Trang",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918604654",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-979.jpg"
+    },
+    {
+      "id": 980,
+      "name": "Trần Văn Hoàng Khanh",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0988636124",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-980.jpg"
+    },
+    {
+      "id": 981,
+      "name": "Đoàn Thị Thanh Thúy",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0979400556",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-981.jpg"
+    },
+    {
+      "id": 982,
+      "name": "Huỳnh Chánh Huy",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0868465395",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-982.jpg"
+    },
+    {
+      "id": 983,
+      "name": "Huỳnh Văn Việt",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0356005518",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-983.jpg"
+    },
+    {
+      "id": 984,
+      "name": "Huỳnh Khánh Trung",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0372747490",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-984.jpg"
+    },
+    {
+      "id": 985,
+      "name": "Bùi Hữu Đức",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0989442188",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-985.jpg"
+    },
+    {
+      "id": 986,
+      "name": "Đại Minh Thủy",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939290688",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-986.jpg"
+    },
+    {
+      "id": 987,
+      "name": "Ngô Thị Thùy Trang",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913171731",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-987.jpg"
+    },
+    {
+      "id": 988,
+      "name": "Huỳnh Thị Bông",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913178535",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-988.jpg"
+    },
+    {
+      "id": 989,
+      "name": "Trần THị Tường Nhi",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913017237",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-989.jpg"
+    },
+    {
+      "id": 990,
+      "name": "Trần Giang Sang",
+      "title": "Chuyên viên UBMTTQVN phường Vĩnh Tế",
+      "unit": "Phường Vĩnh Tế",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0949333559",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:02:25.031Z",
+      "updatedBy": "Dương Thị Hoàng Oanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-153511-6YKHS-990.jpg"
     },
     {
       "id": 156,
@@ -12907,5 +13175,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:01:55.748Z"
+  "updatedAt": "2026-12-18T09:02:25.031Z"
 }
