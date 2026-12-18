@@ -10443,21 +10443,25 @@
       "title": "Chủ tịch Ủy ban MTTQ xã Vĩnh Tuy",
       "unit": "Xã Vĩnh Tuy",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0353341866",
+      "phone": "0945547049",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 412
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 412,
+      "updatedAt": "2026-12-18T01:44:05.085Z",
+      "updatedBy": "Lê Thị Kim Sang"
     },
     {
       "id": 610,
       "name": "Huỳnh Thị Thế",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Vĩnh Tuy, Chủ tịch Hội Liên hiệp Phụ nữ xã Vĩnh Tuy",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Vĩnh Tuy",
       "unit": "Xã Vĩnh Tuy",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944690946",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 413
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 413,
+      "updatedAt": "2026-12-18T01:44:05.085Z",
+      "updatedBy": "Lê Thị Kim Sang"
     },
     {
       "id": 611,
@@ -10561,5 +10565,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:41:57.717Z"
+  "updatedAt": "2026-12-18T01:44:05.085Z"
 }
