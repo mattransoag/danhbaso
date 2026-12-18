@@ -6388,8 +6388,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973823929",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 117
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 117,
+      "updatedAt": "2026-12-18T01:45:15.277Z",
+      "updatedBy": "Dương Văn Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-082834-P9HQK-382.jpg"
     },
     {
       "id": 383,
@@ -10652,5 +10655,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:44:38.781Z"
+  "updatedAt": "2026-12-18T01:45:15.277Z"
 }
