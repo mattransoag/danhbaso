@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 837,
+  "totalContacts": 840,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 770
+      "count": 773
     }
   ],
   "units": [
@@ -339,7 +339,7 @@
     {
       "name": "Xã Mỹ Hoà Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 8
     },
     {
       "name": "Xã Mỹ Thuận",
@@ -6892,8 +6892,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0979677717",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 678
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 678,
+      "email": "levanphulx@gmail.com",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-384.jpg"
     },
     {
       "id": 385,
@@ -6903,8 +6907,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0909079747",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 679
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 679,
+      "email": "dieutranglx76@gmail.com",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-385.jpg"
     },
     {
       "id": 386,
@@ -6914,8 +6922,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0963454550",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 680
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 680,
+      "email": "phuocbinh2403@gmail.com",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-386.jpg"
     },
     {
       "id": 387,
@@ -6925,19 +6937,69 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0913492707",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 681
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 681,
+      "email": "leminhtuanmhh@gmail.com",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-387.jpg"
     },
     {
       "id": 388,
       "name": "Nguyễn Văn Thạnh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Mỹ Hoà Hưng, Chủ tịch Hội Nông dân xã Mỹ Hoà Hưng",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Mỹ Hoà Hưng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918988003",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 682
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 682,
+      "email": "nguyenthanhmyhoa78@gmail.com",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-388.jpg"
+    },
+    {
+      "id": 878,
+      "name": "Võ Văn Tứ",
+      "title": "Chuyên viên",
+      "unit": "Xã Mỹ Hoà Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0388135626",
+      "email": "vovantulx2021@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-878.jpg"
+    },
+    {
+      "id": 879,
+      "name": "Phan Thị Mỹ Dung",
+      "title": "Chuyên viên",
+      "unit": "Xã Mỹ Hoà Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939484089",
+      "email": "phanthimydung1986@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-879.jpg"
+    },
+    {
+      "id": 880,
+      "name": "Phạm Thị Huỳnh Như",
+      "title": "Chuyên viên",
+      "unit": "Xã Mỹ Hoà Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0941507010",
+      "email": "phamthithuynhu1989@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:40:15.394Z",
+      "updatedBy": "Lê Huỳnh Phúc Bảo",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-093807-JVBTC-880.jpg"
     },
     {
       "id": 389,
@@ -11491,5 +11553,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:39:54.870Z"
+  "updatedAt": "2026-12-18T02:40:15.394Z"
 }
