@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 935,
+  "totalContacts": 936,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 868
+      "count": 869
     }
   ],
   "units": [
@@ -54,7 +54,7 @@
     {
       "name": "Đặc khu Phú Quốc",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Đặc khu Thổ Châu",
@@ -1497,6 +1497,19 @@
       "source": "Đề xuất cấp xã đã duyệt",
       "updatedAt": "2026-12-18T09:03:05.171Z",
       "updatedBy": "Diệp Phú Vĩnh"
+    },
+    {
+      "id": 992,
+      "name": "Trương Minh Tâm",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh",
+      "unit": "Đặc khu Phú Quốc",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0986091765",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T09:03:19.875Z",
+      "updatedBy": "Trương Minh Tâm"
     },
     {
       "id": 80,
@@ -13192,5 +13205,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:03:05.171Z"
+  "updatedAt": "2026-12-18T09:03:19.875Z"
 }
