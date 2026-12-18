@@ -9466,11 +9466,12 @@
       "unit": "Xã Tân An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0336440774",
-      "email": "",
+      "email": "thanhhung678888@gmail.com",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T01:44:24.449Z",
-      "updatedBy": "Trần Văn Phúc"
+      "updatedAt": "2026-12-18T06:47:05.030Z",
+      "updatedBy": "trần Văn Phúc",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-134616-GK1F1-807.jpg"
     },
     {
       "id": 471,
@@ -12567,5 +12568,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T06:46:50.887Z"
+  "updatedAt": "2026-12-18T06:47:05.030Z"
 }
