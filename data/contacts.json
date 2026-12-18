@@ -7705,9 +7705,10 @@
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 53,
-      "updatedAt": "2026-12-17T17:20:34.855Z",
+      "updatedAt": "2026-12-18T00:57:06.605Z",
       "updatedBy": "Trần Văn Phúc",
-      "avatar": "assets/avatars/de-xuat-DX-20261217-203545-QXJAZ-467.jpg"
+      "avatar": "assets/avatars/de-xuat-DX-20261217-203545-QXJAZ-467.jpg",
+      "email": "Xatanan13@gmail.com"
     },
     {
       "id": 468,
@@ -10414,5 +10415,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-17T17:21:39.107Z"
+  "updatedAt": "2026-12-18T00:57:06.605Z"
 }
