@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 801,
+  "totalContacts": 802,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 734
+      "count": 735
     }
   ],
   "units": [
@@ -334,7 +334,7 @@
     {
       "name": "Xã Mỹ Đức",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Xã Mỹ Hoà Hưng",
@@ -6548,6 +6548,20 @@
       "avatar": "assets/avatars/de-xuat-DX-20261218-084504-XR9GR-834.jpg"
     },
     {
+      "id": 842,
+      "name": "Đinh Thanh Bình",
+      "title": "Phó Chủ tịch Hội Nông dân",
+      "unit": "Xã Mỹ Đức",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0369281081",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:48:44.540Z",
+      "updatedBy": "Đinh Thanh Bình",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-084657-B909M-842.jpg"
+    },
+    {
       "id": 384,
       "name": "Lê Văn Phú",
       "title": "Chủ tịch Ủy ban MTTQ xã Mỹ Hoà Hưng",
@@ -10927,5 +10941,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:48:32.251Z"
+  "updatedAt": "2026-12-18T01:48:44.540Z"
 }
