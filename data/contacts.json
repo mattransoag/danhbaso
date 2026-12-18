@@ -999,7 +999,8 @@
       "phone": "0939086666",
       "note": "",
       "source": "PDF Sổ tay MTTQ tỉnh",
-      "sourceRow": 17
+      "sourceRow": 17,
+      "avatar": "assets/avatars/do-tran-phuong-quy-39-mxsgeehc.jpg"
     },
     {
       "id": 40,
@@ -12439,5 +12440,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:50:18.896Z"
+  "updatedAt": "2026-12-18T03:53:49.940Z"
 }
