@@ -2965,8 +2965,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0948989887",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 630
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 630,
+      "email": "truonghoaikhanh2026@gmail.com",
+      "updatedAt": "2026-12-18T09:00:57.438Z",
+      "updatedBy": "Trương Hoài Khanh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-143455-MXVC2-158.jpg"
     },
     {
       "id": 159,
@@ -12695,5 +12699,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:00:41.020Z"
+  "updatedAt": "2026-12-18T09:00:57.438Z"
 }
