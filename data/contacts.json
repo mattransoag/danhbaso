@@ -9963,8 +9963,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0966622775",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 56
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 56,
+      "email": "hvhanh1979@gmail.com",
+      "updatedAt": "2026-12-18T09:05:04.310Z",
+      "updatedBy": "Trần Văn Phúc",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-135707-IWRLV-470.jpg"
     },
     {
       "id": 785,
@@ -13209,5 +13213,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T09:04:35.421Z"
+  "updatedAt": "2026-12-18T09:05:04.310Z"
 }
