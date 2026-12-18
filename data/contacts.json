@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 890,
+  "totalContacts": 897,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 823
+      "count": 830
     }
   ],
   "units": [
@@ -374,7 +374,7 @@
     {
       "name": "Xã Ô Lâm",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 12
     },
     {
       "name": "Xã Phú An",
@@ -8400,15 +8400,108 @@
       "sourceRow": 170
     },
     {
-      "id": 427,
-      "name": "Phạm Hồng Quân",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Ô Lâm, Chủ tịch Hội Nông dân xã Ô Lâm",
+      "id": 941,
+      "name": "Nguyễn Khắc Khoài",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
       "unit": "Xã Ô Lâm",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0837237237",
+      "phone": "0971158678",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 171
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 942,
+      "name": "Chau Ta Điệp A",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0938290590",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 943,
+      "name": "Trịnh Huỳnh Đức Nhân",
+      "title": "Phó Bí thư Đoàn Thanh niên",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0901081097",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 944,
+      "name": "Neáng Sóc Danh",
+      "title": "Phó Chủ tịch Hội Liên hiệp Phụ nữ",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0356060068",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 945,
+      "name": "Chau Sa Mươne",
+      "title": "Chuyên viên",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0373109250",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 946,
+      "name": "Sa Vúth Tha",
+      "title": "Phó Chủ tịch Hội Cựu chiến binh",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0976540117",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 947,
+      "name": "Lê Văn Luận",
+      "title": "Phó Chủ tịch Hội Nông dân",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0979884313",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
+    },
+    {
+      "id": 948,
+      "name": "Phùng Thị Kim Thoa",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Ô Lâm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0983999476",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T05:58:18.293Z",
+      "updatedBy": "Trịnh Huỳnh Đức Nhân"
     },
     {
       "id": 428,
@@ -12468,5 +12561,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T05:57:54.941Z"
+  "updatedAt": "2026-12-18T05:58:18.293Z"
 }
