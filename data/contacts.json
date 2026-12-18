@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 786,
+  "totalContacts": 789,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 719
+      "count": 722
     }
   ],
   "units": [
@@ -179,7 +179,7 @@
     {
       "name": "Xã Bình Mỹ",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 7
+      "count": 10
     },
     {
       "name": "Xã Bình Sơn",
@@ -3467,28 +3467,6 @@
       "sourceRow": 196
     },
     {
-      "id": 210,
-      "name": "Nguyễn Phước Trung",
-      "title": "Chủ tịch Ủy ban MTTQ xã Bình Mỹ",
-      "unit": "Xã Bình Mỹ",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0963999220",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 126
-    },
-    {
-      "id": 211,
-      "name": "Hồ Ngọc Hồ",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Mỹ, Chủ tịch Hội Nông dân xã Bình Mỹ",
-      "unit": "Xã Bình Mỹ",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0985234374",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 127
-    },
-    {
       "id": 212,
       "name": "Dương Thị Hồng Nhị",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Mỹ, Chủ tịch Hội Liên hiệp Phụ nữ xã Bình Mỹ",
@@ -3498,17 +3476,6 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 128
-    },
-    {
-      "id": 213,
-      "name": "Nguyễn Văn Đường",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Bình Mỹ, Chủ tịch Hội Cựu chiến binh xã Bình Mỹ",
-      "unit": "Xã Bình Mỹ",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0966111446",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 129
     },
     {
       "id": 214,
@@ -3522,26 +3489,108 @@
       "sourceRow": 130
     },
     {
-      "id": 215,
-      "name": "Nguyễn Thị Thu Trúc",
-      "title": "VP Ủy ban MTTQ xã Bình Mỹ",
+      "id": 816,
+      "name": "Lư Thị Kim Thùy",
+      "title": "Chủ tịch Ủy ban MTTQ xã",
       "unit": "Xã Bình Mỹ",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0907106062",
+      "phone": "0946866475",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 131
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
     },
     {
-      "id": 216,
-      "name": "Nguyễn Nis San",
-      "title": "VP Ủy ban MTTQ xã Bình Mỹ",
+      "id": 817,
+      "name": "Nguyễn Cao Trí",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Bình Mỹ",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0961929718",
+      "phone": "0988445119",
+      "email": "",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 132
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 818,
+      "name": "Trần Chế Linh",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939429879",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 819,
+      "name": "Phạm Thành Nho",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0985744454",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 820,
+      "name": "Nguyễn Hữu Kinl",
+      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0918165222",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 821,
+      "name": "Võ Thị Cẩm Vương",
+      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939462544",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 822,
+      "name": "Nguyễn Thị Huỳnh Như",
+      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0982606580",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
+    },
+    {
+      "id": 823,
+      "name": "Trần Thị Bích Tuyền",
+      "title": "Ủy viên Ban Thường trực Ủy ban MTTQ xã",
+      "unit": "Xã Bình Mỹ",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0979396792",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:45:54.067Z",
+      "updatedBy": "Nguyễn Hữu Kinl"
     },
     {
       "id": 217,
@@ -10672,5 +10721,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:45:30.255Z"
+  "updatedAt": "2026-12-18T01:45:54.067Z"
 }
