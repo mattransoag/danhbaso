@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 815,
+  "totalContacts": 816,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 748
+      "count": 749
     }
   ],
   "units": [
@@ -224,7 +224,7 @@
     {
       "name": "Xã Cô Tô",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Xã Cù Lao Giêng",
@@ -4704,19 +4704,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0986188682",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 173
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 173,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-260.jpg"
     },
     {
       "id": 261,
       "name": "Huỳnh Thanh Phong",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Cô Tô, Chủ tịch Hội Nông dân xã Cô Tô",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Cô Tô",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0916554099",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 174
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 174,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-261.jpg"
     },
     {
       "id": 262,
@@ -4726,8 +4732,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0327333799",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 175
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 175,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-262.jpg"
     },
     {
       "id": 263,
@@ -4737,8 +4746,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0987780200",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 176
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 176,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-263.jpg"
     },
     {
       "id": 264,
@@ -4748,8 +4760,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0336119881",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 177
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 177,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-264.jpg"
     },
     {
       "id": 265,
@@ -4759,8 +4774,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0907666722",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 178
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 178,
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-265.jpg"
+    },
+    {
+      "id": 856,
+      "name": "Phạm Minh Tùng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã",
+      "unit": "Xã Cô Tô",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0983777206",
+      "email": "minhtungp77@gmail.com",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:34:06.732Z",
+      "updatedBy": "Lê Thanh Phong",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-090247-1W7FZ-856.jpg"
     },
     {
       "id": 266,
@@ -11124,5 +11156,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:33:39.825Z"
+  "updatedAt": "2026-12-18T02:34:06.732Z"
 }
