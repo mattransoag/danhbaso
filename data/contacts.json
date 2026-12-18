@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 829,
+  "totalContacts": 831,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 762
+      "count": 764
     }
   ],
   "units": [
@@ -174,7 +174,7 @@
     {
       "name": "Xã Bình Hòa",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Xã Bình Mỹ",
@@ -3635,8 +3635,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949824031",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 192
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 192,
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-205.jpg"
     },
     {
       "id": 206,
@@ -3646,8 +3649,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0388715655",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 193
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 193,
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-206.jpg"
     },
     {
       "id": 207,
@@ -3657,8 +3663,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949940949",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 194
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 194,
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-207.jpg"
     },
     {
       "id": 208,
@@ -3668,8 +3677,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0969886687",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 195
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 195,
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-208.jpg"
     },
     {
       "id": 209,
@@ -3679,8 +3691,39 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0814567937",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 196
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 196,
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-209.jpg"
+    },
+    {
+      "id": 870,
+      "name": "Nguyễn Văn Quyền",
+      "title": "Phó Chủ tịch Thường trực",
+      "unit": "Xã Bình Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0977925052",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-870.jpg"
+    },
+    {
+      "id": 871,
+      "name": "Nguyễn Thành Tâm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Công đoàn xã",
+      "unit": "Xã Bình Hòa",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0907214555",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T02:39:28.555Z",
+      "updatedBy": "Bùi Thị Thúy Huỳnh",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-092103-YZRE6-871.jpg"
     },
     {
       "id": 212,
@@ -11364,5 +11407,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:39:15.089Z"
+  "updatedAt": "2026-12-18T02:39:28.555Z"
 }
