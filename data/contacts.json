@@ -2655,15 +2655,15 @@
     {
       "id": 900,
       "name": "Nguyễn Văn Sắm",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Nông dân phường",
       "unit": "Phường Tịnh Biên",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0818082676",
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T02:57:51.827Z",
-      "updatedBy": "Phạm Văn Tường"
+      "updatedAt": "2026-12-18T03:27:02.379Z",
+      "updatedBy": "Tống Văn Bình"
     },
     {
       "id": 146,
@@ -12040,5 +12040,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:18:29.980Z"
+  "updatedAt": "2026-12-18T03:27:02.379Z"
 }
