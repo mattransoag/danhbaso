@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 777,
+  "totalContacts": 779,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 710
+      "count": 712
     }
   ],
   "units": [
@@ -449,7 +449,7 @@
     {
       "name": "Xã Thạnh Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Xã Thạnh Lộc",
@@ -8547,8 +8547,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0898827737",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 426
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 426,
+      "email": "dhvu.thanhhung@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
     },
     {
       "id": 504,
@@ -8558,8 +8561,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939878544",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 427
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 427,
+      "email": "chnhan.thanhhung@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
     },
     {
       "id": 505,
@@ -8569,8 +8575,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0979876485",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 428
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 428,
+      "email": "vtthang.thanhhung@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
     },
     {
       "id": 506,
@@ -8580,19 +8589,51 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0782977077",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 429
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 429,
+      "email": "tnphuong.thanhhung@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
     },
     {
       "id": 507,
-      "name": "Nguyễn Minh Thế",
+      "name": "Nguyễn Văn Phường",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Thạnh Hưng, Chủ tịch Hội Cựu chiến binh xã Thạnh Hưng",
       "unit": "Xã Thạnh Hưng",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0777852545",
+      "phone": "0916976566",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 430
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 430,
+      "email": "nvphuong.thanhhung@angiang.gov.vn",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
+    },
+    {
+      "id": 805,
+      "name": "Nguyễn Thanh Nhàn",
+      "title": "Chuyên viên",
+      "unit": "Xã Thạnh Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919192604",
+      "email": "ntnhan.thanhhung@angiang,gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
+    },
+    {
+      "id": 806,
+      "name": "Nguyễn Văn Lượng",
+      "title": "Chuyên viên",
+      "unit": "Xã Thạnh Hưng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0939174810",
+      "email": "nvluong.thanhhung@angiang.gov.vn",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T01:41:57.717Z",
+      "updatedBy": "Nhàn Nguyễn Thanh"
     },
     {
       "id": 508,
@@ -10520,5 +10561,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:41:43.700Z"
+  "updatedAt": "2026-12-18T01:41:57.717Z"
 }
