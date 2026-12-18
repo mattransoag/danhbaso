@@ -3296,8 +3296,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947567939",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 356
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 356,
+      "updatedAt": "2026-12-18T02:58:45.282Z",
+      "updatedBy": "Lê Thị Thơ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095756-52PEM-176.jpg"
     },
     {
       "id": 177,
@@ -3307,19 +3310,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946558007",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 357
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 357,
+      "updatedAt": "2026-12-18T02:58:45.282Z",
+      "updatedBy": "Lê Thị Thơ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095756-52PEM-177.jpg"
     },
     {
       "id": 178,
-      "name": "Võ Thanh Tiến",
+      "name": "Nguyễn Văn Phước",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã An Minh, Chủ tịch Hội Nông dân xã An Minh",
       "unit": "Xã An Minh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0916424357",
+      "phone": "0988040066",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 358
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 358,
+      "updatedAt": "2026-12-18T02:58:45.282Z",
+      "updatedBy": "Lê Thị Thơ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095756-52PEM-178.jpg"
     },
     {
       "id": 179,
@@ -3329,8 +3338,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947159950",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 359
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 359,
+      "updatedAt": "2026-12-18T02:58:45.282Z",
+      "updatedBy": "Lê Thị Thơ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095756-52PEM-179.jpg"
     },
     {
       "id": 180,
@@ -3340,8 +3352,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0854560092",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 360
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 360,
+      "updatedAt": "2026-12-18T02:58:45.282Z",
+      "updatedBy": "Lê Thị Thơ",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-095756-52PEM-180.jpg"
     },
     {
       "id": 181,
@@ -11826,5 +11841,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T02:57:51.827Z"
+  "updatedAt": "2026-12-18T02:58:45.282Z"
 }
