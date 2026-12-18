@@ -6803,8 +6803,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919461868",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 231
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 231,
+      "email": "lhson.hoian@angiang.gov.vn",
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-345.jpg"
     },
     {
       "id": 347,
@@ -6814,8 +6818,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947377373",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 233
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 233,
+      "email": "lkttuyen.hoian@angiang.gov.vn",
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-347.jpg"
     },
     {
       "id": 348,
@@ -6825,8 +6833,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0915051290",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 234
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 234,
+      "email": "ltttrang.hoian@angiang.gov.vn",
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-348.jpg"
     },
     {
       "id": 349,
@@ -6836,8 +6848,12 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977347766",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 235
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 235,
+      "email": "hvcuong.hoian@angiang.gov.vn",
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-349.jpg"
     },
     {
       "id": 933,
@@ -6860,11 +6876,12 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0972322502",
-      "email": "",
+      "email": "vqduong.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:39:25.650Z",
-      "updatedBy": "Bùi Ngọc Thủy"
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-934.jpg"
     },
     {
       "id": 935,
@@ -6873,11 +6890,12 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0358262138",
-      "email": "",
+      "email": "ntynhi.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:39:25.650Z",
-      "updatedBy": "Bùi Ngọc Thủy"
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-935.jpg"
     },
     {
       "id": 936,
@@ -6886,11 +6904,12 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0989979654",
-      "email": "",
+      "email": "ptphuong.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:39:25.650Z",
-      "updatedBy": "Bùi Ngọc Thủy"
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-936.jpg"
     },
     {
       "id": 937,
@@ -6899,11 +6918,12 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0977537595",
-      "email": "",
+      "email": "lttai.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:39:25.650Z",
-      "updatedBy": "Bùi Ngọc Thủy"
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-937.jpg"
     },
     {
       "id": 938,
@@ -6912,11 +6932,11 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0765681449",
-      "email": "",
+      "email": "dtktien.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:39:25.650Z",
-      "updatedBy": "Bùi Ngọc Thủy",
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
       "avatar": "assets/avatars/de-xuat-DX-20261218-103650-AXHRI-938.jpg"
     },
     {
@@ -6926,11 +6946,12 @@
       "unit": "Xã Hội An",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939292211",
-      "email": "",
+      "email": "vqquoi.hoian@angiang.gov.vn",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:46:07.134Z",
-      "updatedBy": "Bùi Ngọc Thủy"
+      "updatedAt": "2026-12-18T05:57:54.941Z",
+      "updatedBy": "Đặng Thị Kiều Tiên",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-115728-G4ZVX-939.jpg"
     },
     {
       "id": 351,
@@ -12447,5 +12468,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T05:57:40.637Z"
+  "updatedAt": "2026-12-18T05:57:54.941Z"
 }
