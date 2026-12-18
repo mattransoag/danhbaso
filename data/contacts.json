@@ -8586,14 +8586,16 @@
     },
     {
       "id": 513,
-      "name": "Ngô Thị Ngọc Thi",
+      "name": "Lưu Hoàng Ý",
       "title": "VP Ủy ban MTTQ xã Thạnh Lộc",
       "unit": "Xã Thạnh Lộc",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0356252341",
+      "phone": "0939291948",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 487
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 487,
+      "updatedAt": "2026-12-18T01:16:18.141Z",
+      "updatedBy": "Lưu Hoàng Ý"
     },
     {
       "id": 514,
@@ -10453,5 +10455,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T01:16:06.855Z"
+  "updatedAt": "2026-12-18T01:16:18.141Z"
 }
