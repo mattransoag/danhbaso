@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 863,
+  "totalContacts": 866,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 796
+      "count": 799
     }
   ],
   "units": [
@@ -219,7 +219,7 @@
     {
       "name": "Xã Chợ Vàm",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 9
     },
     {
       "name": "Xã Cô Tô",
@@ -4738,8 +4738,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917230637",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 90
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 90,
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-255.jpg"
     },
     {
       "id": 256,
@@ -4749,8 +4752,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0944458811",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 91
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 91,
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-256.jpg"
     },
     {
       "id": 257,
@@ -4760,8 +4766,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0949996645",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 92
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 92,
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-257.jpg"
     },
     {
       "id": 258,
@@ -4771,21 +4780,66 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0969999467",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 93
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 93,
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-258.jpg"
     },
     {
       "id": 639,
       "name": "Nguyễn Tự Trọng",
-      "title": "Phó Chủ tịch Ủy ban MTTQ xã Chợ Vàm",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ xã",
       "unit": "Xã Chợ Vàm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0942272482",
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-17T04:33:35.706Z",
+      "updatedAt": "2026-12-18T03:10:14.584Z",
       "updatedBy": "Võ Thị Ngọc Quí"
+    },
+    {
+      "id": 909,
+      "name": "Huỳnh Ngọc Ánh",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Vàm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0974203004",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-909.jpg"
+    },
+    {
+      "id": 910,
+      "name": "Võ Thị Ngọc Quí",
+      "title": "Văn phòng Ủy ban MTTQ xã",
+      "unit": "Xã Chợ Vàm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0914773646",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-910.jpg"
+    },
+    {
+      "id": 911,
+      "name": "Trần Văn Khôn",
+      "title": "Chuyên viên",
+      "unit": "Xã Chợ Vàm",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0366562610",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:10:14.584Z",
+      "updatedBy": "Võ Thị Ngọc Quí",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-911.jpg"
     },
     {
       "id": 260,
@@ -11972,5 +12026,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:10:00.636Z"
+  "updatedAt": "2026-12-18T03:10:14.584Z"
 }
