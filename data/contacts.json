@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 872,
+  "totalContacts": 874,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 805
+      "count": 807
     }
   ],
   "units": [
@@ -429,7 +429,7 @@
     {
       "name": "Xã Tân Thạnh",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Xã Tây Phú",
@@ -9227,14 +9227,16 @@
     },
     {
       "id": 482,
-      "name": "Trần Ly Kha",
+      "name": "Thái Minh Đủ",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã Tân Thạnh, Chủ tịch Hội Nông dân xã Tân Thạnh",
       "unit": "Xã Tân Thạnh",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0853381114",
+      "phone": "0913031778",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 343
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 343,
+      "updatedAt": "2026-12-18T03:27:56.271Z",
+      "updatedBy": "Trần Văn Thừa"
     },
     {
       "id": 483,
@@ -9268,6 +9270,32 @@
       "note": "",
       "source": "Mặt trận tỉnh - Ban Công tác xã",
       "sourceRow": 346
+    },
+    {
+      "id": 918,
+      "name": "Trần Văn Thừa",
+      "title": "Chuyên viên, Ủy ban MTTQ Việt Nam xã Tân Thạnh",
+      "unit": "Xã Tân Thạnh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0982997971",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:27:56.271Z",
+      "updatedBy": "Trần Văn Thừa"
+    },
+    {
+      "id": 919,
+      "name": "Hồ Thị Lẹ",
+      "title": "Chuyên viên, Ủy ban MTTQ Việt Nam xã Tân Thạnh",
+      "unit": "Xã Tân Thạnh",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0911877413",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-18T03:27:56.271Z",
+      "updatedBy": "Trần Văn Thừa"
     },
     {
       "id": 486,
@@ -12146,5 +12174,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T03:27:29.197Z"
+  "updatedAt": "2026-12-18T03:27:56.271Z"
 }
