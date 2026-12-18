@@ -1438,8 +1438,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0973333343",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 665
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 665,
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-75.jpg"
     },
     {
       "id": 76,
@@ -1449,8 +1452,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0916173170",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 666
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 666,
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-76.jpg"
     },
     {
       "id": 77,
@@ -1460,8 +1466,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0985350005",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 667
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 667,
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-77.jpg"
     },
     {
       "id": 78,
@@ -1484,8 +1493,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0914446592",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 669
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 669,
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-79.jpg"
     },
     {
       "id": 991,
@@ -1510,8 +1522,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T09:03:19.875Z",
-      "updatedBy": "Trương Minh Tâm"
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-992.jpg"
     },
     {
       "id": 993,
@@ -1523,8 +1536,9 @@
       "email": "",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T09:29:23.316Z",
-      "updatedBy": "Nguyễn Hoàng Vương"
+      "updatedAt": "2026-12-18T11:32:22.943Z",
+      "updatedBy": "Nguyễn Thị Lê",
+      "avatar": "assets/avatars/de-xuat-DX-20261218-174856-JYNGZ-993.jpg"
     },
     {
       "id": 80,
@@ -13245,5 +13259,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-18T11:32:02.316Z"
+  "updatedAt": "2026-12-18T11:32:22.943Z"
 }
