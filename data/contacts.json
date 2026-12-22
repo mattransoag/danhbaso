@@ -1776,68 +1776,86 @@
     {
       "id": 96,
       "name": "Chau Thị Thu Thủy",
-      "title": "Chủ tịch Ủy ban MTTQ phường Chi Lăng",
+      "title": "Chủ tịch Ủy ban MTTQ phường",
       "unit": "Phường Chi Lăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0966947803",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 621
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 621,
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-96.jpg"
     },
     {
       "id": 97,
       "name": "Nguyễn Thị Kiều Oanh",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Chi Lăng, Chủ tịch Hội Liên hiệp Phụ nữ phường Chi Lăng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Liên hiệp Phụ nữ phường",
       "unit": "Phường Chi Lăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0387585466",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 622
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 622,
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-97.jpg"
     },
     {
       "id": 98,
       "name": "Nguyễn Huy Cường",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Chi Lăng, Chủ tịch Liên đoàn Lao động phường Chi Lăng",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ phường",
       "unit": "Phường Chi Lăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0943996299",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 623
-    },
-    {
-      "id": 99,
-      "name": "Lâm Thành Được",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Chi Lăng, Chủ tịch Hội Cựu chiến binh phường Chi Lăng",
-      "unit": "Phường Chi Lăng",
-      "level": "Cấp xã, phường, đặc khu",
-      "phone": "0938130165",
-      "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 624
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 623,
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-98.jpg"
     },
     {
       "id": 100,
       "name": "Lâm Anh Đức",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Chi Lăng, Bí thư Đoàn Thanh niên phường Chi Lăng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Bí thư Đoàn Thanh niên phường",
       "unit": "Phường Chi Lăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0901221512",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 625
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 625,
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-100.jpg"
     },
     {
       "id": 101,
       "name": "Phạm Văn Tha",
-      "title": "VP Ủy ban MTTQ phường Chi Lăng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Cựu chiến binh phường",
       "unit": "Phường Chi Lăng",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0767287385",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 626
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 626,
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-101.jpg"
+    },
+    {
+      "id": 995,
+      "name": "Lê Minh Phụng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ phường, Chủ tịch Hội Nông dân phường",
+      "unit": "Phường Chi Lăng",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0388040388",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:03:22.025Z",
+      "updatedBy": "Phan Lâm Vủ",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-090442-ERVV3-995.jpg"
     },
     {
       "id": 102,
@@ -13259,5 +13277,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:03:07.489Z"
+  "updatedAt": "2026-12-22T02:03:22.025Z"
 }
