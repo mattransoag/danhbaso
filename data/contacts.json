@@ -5404,15 +5404,15 @@
     {
       "id": 255,
       "name": "Đỗ Thị Cẩm Nhi",
-      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ xã Chợ Vàm, Chủ tịch Hội Liên hiệp Phụ nữ xã Chợ Vàm",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Chợ Vàm",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917230637",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
       "sourceRow": 90,
-      "updatedAt": "2026-12-18T03:10:14.584Z",
-      "updatedBy": "Võ Thị Ngọc Quí",
+      "updatedAt": "2026-12-22T02:29:05.393Z",
+      "updatedBy": "Võ Thị ngọc Quí",
       "avatar": "assets/avatars/de-xuat-DX-20261218-100721-K47FK-255.jpg"
     },
     {
@@ -13408,5 +13408,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:28:30.012Z"
+  "updatedAt": "2026-12-22T02:29:05.393Z"
 }
