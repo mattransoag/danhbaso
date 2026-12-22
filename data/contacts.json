@@ -5730,7 +5730,7 @@
     },
     {
       "id": 901,
-      "name": "Lý Hồng Anh",
+      "name": "Lý Thị Hồng Anh",
       "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Liên hiệp Phụ nữ xã",
       "unit": "Xã Định Hòa",
       "level": "Cấp xã, phường, đặc khu",
@@ -5738,7 +5738,7 @@
       "email": "lyhonganh1982@gmail.com",
       "note": "",
       "source": "Đề xuất cấp xã đã duyệt",
-      "updatedAt": "2026-12-18T03:08:41.301Z",
+      "updatedAt": "2026-12-22T02:28:05.582Z",
       "updatedBy": "Danh Minh Chí",
       "avatar": "assets/avatars/de-xuat-DX-20261218-100149-RZKWL-901.jpg"
     },
@@ -13390,5 +13390,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:27:48.622Z"
+  "updatedAt": "2026-12-22T02:28:05.582Z"
 }
