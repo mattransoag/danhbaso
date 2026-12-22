@@ -4,7 +4,7 @@
     "DANH_BA_DIEN_THO_I_BTT_-_MTTQ.pdf",
     "DANH_B___I_N_THO_I_L_NH___O_MTTQ_V__C_C_C__S__TR_C_THU_C.xlsx"
   ],
-  "totalContacts": 938,
+  "totalContacts": 944,
   "levels": [
     {
       "name": "Cấp tỉnh",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cấp xã, phường, đặc khu",
-      "count": 871
+      "count": 877
     }
   ],
   "units": [
@@ -94,7 +94,7 @@
     {
       "name": "Phường Mỹ Thới",
       "level": "Cấp xã, phường, đặc khu",
-      "count": 6
+      "count": 12
     },
     {
       "name": "Phường Rạch Giá",
@@ -2313,19 +2313,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918277209",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 571
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 571,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-118.jpg"
     },
     {
       "id": 119,
       "name": "Dương Trùng Dương",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Mỹ Thới, Chủ tịch Liên đoàn Lao động phường Mỹ Thới",
+      "title": "Phó Chủ tịch Thường trực Ủy ban MTTQ phường Mỹ Thới, Chủ tịch Liên đoàn Lao động phường Mỹ Thới",
       "unit": "Phường Mỹ Thới",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919572577",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 572
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 572,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-119.jpg"
     },
     {
       "id": 120,
@@ -2335,8 +2341,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0946797389",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 573
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 573,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-120.jpg"
     },
     {
       "id": 121,
@@ -2346,8 +2355,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0939900149",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 574
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 574,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-121.jpg"
     },
     {
       "id": 122,
@@ -2357,8 +2369,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918999741",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 575
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 575,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-122.jpg"
     },
     {
       "id": 123,
@@ -2368,8 +2383,95 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0988942707",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 576
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 576,
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-123.jpg"
+    },
+    {
+      "id": 996,
+      "name": "Khưu Thuỳ Trang",
+      "title": "Phó Chủ tịch Uỷ ban MTTQ phường Mỹ Thới, Chủ tịch Công Đoàn Phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917650123",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-996.jpg"
+    },
+    {
+      "id": 997,
+      "name": "Nguyễn Trường Giang",
+      "title": "Chuyên viên Uỷ ban MTTQ phường, Phó Chủ tịch Hội CCB phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0917203811",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-997.jpg"
+    },
+    {
+      "id": 998,
+      "name": "Trần Thị Kim Nết",
+      "title": "Chuyên viên Uỷ ban MTTQ phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0913369849",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-998.jpg"
+    },
+    {
+      "id": 999,
+      "name": "Nguyễn Thị Kim Loan",
+      "title": "Chuyên viên Uỷ ban MTTQ phường Mỹ Thới, Phó Chủ tịch Công Đoàn phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0987687576",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-999.jpg"
+    },
+    {
+      "id": 1000,
+      "name": "Lê Thị Bích Phượng",
+      "title": "Chuyên viên Uỷ ban MTTQ phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0377372765",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-1000.jpg"
+    },
+    {
+      "id": 1001,
+      "name": "Mai Xuân Bình",
+      "title": "Chuyên viên Uỷ ban MTTQ phường Mỹ Thới",
+      "unit": "Phường Mỹ Thới",
+      "level": "Cấp xã, phường, đặc khu",
+      "phone": "0919424432",
+      "email": "",
+      "note": "",
+      "source": "Đề xuất cấp xã đã duyệt",
+      "updatedAt": "2026-12-22T02:25:26.733Z",
+      "updatedBy": "NGUYỄN TRƯỜNG GIANG",
+      "avatar": "assets/avatars/de-xuat-DX-20261221-143244-0XQOP-1001.jpg"
     },
     {
       "id": 124,
@@ -13277,5 +13379,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:03:22.025Z"
+  "updatedAt": "2026-12-22T02:25:26.733Z"
 }
