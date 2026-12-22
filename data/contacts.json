@@ -4086,8 +4086,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0947997772",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 496
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 496,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-193.jpg"
     },
     {
       "id": 194,
@@ -4097,8 +4100,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0917492207",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 497
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 497,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-194.jpg"
     },
     {
       "id": 195,
@@ -4108,8 +4114,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919109910",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 498
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 498,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-195.jpg"
     },
     {
       "id": 196,
@@ -4119,8 +4128,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0919201552",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 499
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 499,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-196.jpg"
     },
     {
       "id": 197,
@@ -4130,19 +4142,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0945065222",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 500
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 500,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-197.jpg"
     },
     {
       "id": 198,
-      "name": "Huỳnh Phi Hải",
-      "title": "Chủ tịch Ủy ban MTTQ xã Bình An",
+      "name": "Lưu Khải Dũng",
+      "title": "Phó Chủ tịch Ủy ban MTTQ xã, Chủ tịch Hội Nông dân xã Bình An",
       "unit": "Xã Bình An",
       "level": "Cấp xã, phường, đặc khu",
-      "phone": "0983997772",
+      "phone": "0915753806",
       "note": "",
-      "source": "Chủ tịch Mặt trận xã",
-      "sourceRow": 38
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 38,
+      "updatedAt": "2026-12-22T02:28:30.012Z",
+      "updatedBy": "Chung Thị Bé Trang",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-090130-8CHJB-198.jpg"
     },
     {
       "id": 199,
@@ -13390,5 +13408,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:28:05.582Z"
+  "updatedAt": "2026-12-22T02:28:30.012Z"
 }
