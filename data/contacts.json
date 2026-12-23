@@ -1617,8 +1617,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0903011033",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 563
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 563,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-84.jpg"
     },
     {
       "id": 85,
@@ -1628,8 +1631,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918309795",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 564
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 564,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-85.jpg"
     },
     {
       "id": 86,
@@ -1639,8 +1645,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0796141279",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 565
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 565,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-86.jpg"
     },
     {
       "id": 87,
@@ -1650,8 +1659,11 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0943515101",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 566
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 566,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-87.jpg"
     },
     {
       "id": 88,
@@ -1661,19 +1673,25 @@
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0918663661",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 567
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 567,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-88.jpg"
     },
     {
       "id": 89,
       "name": "Nguyễn Văn Đẹp",
-      "title": "Phó Chủ tịch Ủy ban MTTQ phường Bình Đức, Chủ tịch Hội Nông dân phường Bình Đức",
+      "title": "Phó Chủ tịch chuyên trách Ủy ban MTTQ phường",
       "unit": "Phường Bình Đức",
       "level": "Cấp xã, phường, đặc khu",
       "phone": "0983372994",
       "note": "",
-      "source": "Mặt trận tỉnh - Ban Công tác xã",
-      "sourceRow": 568
+      "source": "Đề xuất cấp xã đã duyệt",
+      "sourceRow": 568,
+      "updatedAt": "2026-12-23T02:14:23.023Z",
+      "updatedBy": "Hồ Kim Xoàn",
+      "avatar": "assets/avatars/de-xuat-DX-20261222-102822-9ROI7-89.jpg"
     },
     {
       "id": 90,
@@ -13408,5 +13426,5 @@
       "source": "Trang quản trị"
     }
   ],
-  "updatedAt": "2026-12-22T02:29:05.393Z"
+  "updatedAt": "2026-12-23T02:14:23.023Z"
 }
